@@ -1,0 +1,859 @@
+brand,model,price,rating,is_dual_sim,is_5G,is_irBlaster,is_nfc,is_eSim,processor_name,core,processor_speed,ram_size,internal_memory,battery_capacity,max_chrg_pwr,fast_charging,screen_size,resolution,refresh_rate,screen_spec,back_camera,front_camera,no_of_rear,no_of_front,extended_memory_available,extend_upto,os,os_version
+vivo,Vivo S2 5G,39999,67.0,True,True,False,False,False,Dimensity 7360 Turbo,8.0,2.5,8.0,128.0,7050.0,44.0,True,6.83,1260 x 2800 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,16.0
+oneplus,OnePlus N6x,18999,,True,True,False,False,False,Dimensity 6360 Apex,8.0,,4.0,64.0,7000.0,15.0,True,6.8,720 x 1570 ,120.0, Punch Hole,13.0,5.0,1,1.0,True,2048.0,Android,16.0
+samsung,Samsung Galaxy F70 Pro 5G,23999,67.0,True,True,False,False,False,Snapdragon 6 Gen3,8.0,2.4,6.0,128.0,6000.0,45.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,True,1024.0,Android,16.0
+poco,Poco M8 Power,24999,63.0,True,True,True,False,False,Snapdragon 4 Gen4,8.0,2.3,6.0,128.0,8000.0,45.0,True,6.99,2396 x 1080 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,1024.0,Android,16.0
+vivo,Vivo T4 Pro 5G (8GB RAM + 256GB),29999,72.0,True,True,True,False,False,Snapdragon 7 Gen4,8.0,2.8,8.0,256.0,6500.0,90.0,True,6.77,1080 x 2392 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,15.0
+motorola,Motorola Edge 70 Fusion,27795,70.0,True,True,False,True,False,Snapdragon 7s Gen4,8.0,2.7,8.0,128.0,7000.0,68.0,True,6.78,1272 x 2772 ,144.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,16.0
+motorola,Motorola Moto G64 5G (12GB RAM + 256GB),16889,62.0,True,True,False,False,False,Dimensity 7025,8.0,2.5,12.0,256.0,6000.0,33.0,True,6.5,1080 x 2400 ,120.0, Punch Hole,50.0,16.0,2,1.0,True,1024.0,Android,14.0
+realme,Realme P2 Pro 5G,17999,63.0,True,True,False,False,False,Snapdragon 7s Gen 2,8.0,2.4,8.0,128.0,5200.0,80.0,True,6.7,1080 x 2412 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,14.0
+xiaomi,Xiaomi Redmi Note 17 5G,27999,61.0,True,True,True,False,False,Snapdragon 4 Gen4,8.0,2.3,6.0,128.0,8000.0,45.0,True,6.99,1080 x 2396 ,120.0, Punch Hole,50.0,8.0,1,1.0,False,,Android,16.0
+vivo,Vivo V60 5G (8GB RAM + 256GB),33994,77.0,True,True,True,True,False,Snapdragon 7 Gen4,8.0,2.8,8.0,256.0,6500.0,90.0,True,6.77,1080 x 2392 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,15.0
+poco,Poco X7 Pro 5G,23999,70.0,True,True,True,True,False,Dimensity 8400 Ultra,8.0,3.25,8.0,256.0,6550.0,90.0,True,6.67,1220 x 2712 ,120.0, Punch Hole,50.0,20.0,2,1.0,False,,Android,15.0
+vivo,Vivo T5x 5G,24999,66.0,True,True,True,False,False,Dimensity 7400 Turbo,8.0,2.6,6.0,128.0,7200.0,44.0,True,6.76,1080 x 2344 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,16.0
+oneplus,OnePlus Nord 5 5G,33999,75.0,True,True,True,True,False,Snapdragon 8s Gen3,8.0,3.0,8.0,256.0,6800.0,80.0,True,6.83,1272 x 2800 ,144.0, Punch Hole,50.0,50.0,2,1.0,False,,Android,15.0
+xiaomi,Xiaomi Redmi 13 5G,12499,58.0,True,True,True,False,False,Snapdragon 4 Gen 2 AE,8.0,2.3,6.0,128.0,5030.0,33.0,True,6.79,1080 x 2460 ,120.0, Punch Hole,108.0,13.0,2,1.0,True,1024.0,Android,14.0
+samsung,Samsung Galaxy S25 Ultra,94999,,True,True,False,True,True,Snapdragon 8 Elite for Galaxy,8.0,4.47,12.0,256.0,5000.0,45.0,True,6.9,1440 x 3120 ,120.0, Punch Hole,200.0,12.0,4,1.0,False,,Android,15.0
+motorola,Motorola Edge 70 5G,28900,75.0,True,True,False,True,False,Snapdragon 7 Gen4,8.0,2.8,8.0,256.0,5000.0,68.0,True,6.7,1220 x 2712 ,120.0, Punch Hole,50.0,50.0,2,1.0,False,,Android,16.0
+nothing,Nothing Phone 3a,24999,67.0,True,True,False,True,False,Snapdragon 7s Gen3,8.0,2.5,8.0,128.0,5000.0,50.0,True,6.77,1080 x 2392 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,15.0
+vivo,Vivo V60e (8GB RAM + 256GB),29494,76.0,True,True,True,True,False,Dimensity 7360 Turbo,8.0,2.5,8.0,256.0,6500.0,90.0,True,6.77,1080 x 2392 ,120.0, Punch Hole,200.0,50.0,2,1.0,False,,Android,15.0
+vivo,Vivo T4x 5G (8GB RAM + 128GB),18999,57.0,True,True,True,False,False,Dimensity 7300,8.0,2.5,8.0,128.0,6500.0,44.0,True,6.72,1080 x 2408 ,120.0, Punch Hole,50.0,8.0,2,1.0,False,,Android,15.0
+realme,Realme P4x 5G,19999,62.0,True,True,False,False,False,Dimensity 7400 Ultra,8.0,2.6,6.0,128.0,7000.0,45.0,True,6.72,1080 x 2400 ,144.0, Punch Hole,50.0,8.0,2,1.0,False,,Android,15.0
+oppo,Oppo K13 Turbo Pro,30999,71.0,True,True,True,False,False,Snapdragon 8s Gen4,8.0,3.2,8.0,256.0,7000.0,80.0,True,6.8,1280 x 2800 ,120.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,15.0
+oneplus,OnePlus N6,22998,59.0,True,True,False,True,False,Dimensity 6360 Apex,8.0,,4.0,128.0,8000.0,45.0,True,6.8,720 x 1570 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,2048.0,Android,16.0
+samsung,Samsung Galaxy S25 FE,46391,75.0,True,True,False,True,True,Exynos 2400,10.0,3.2,8.0,128.0,4900.0,45.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,16.0
+apple,Apple iPhone 17,81900,76.0,True,True,False,True,True,Apple A19,6.0,,8.0,256.0,3692.0,,True,6.3,1206 x 2622 ,120.0, Small Notch,48.0,18.0,2,1.0,False,,iOS,26.0
+oneplus,OnePlus Nord 6,44499,,True,True,True,True,False,Snapdragon 8s Gen4,8.0,3.2,8.0,256.0,9000.0,80.0,True,6.78,1272 x 2772 ,165.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,16.0
+poco,Poco M7 Pro 5G,14999,61.0,True,True,True,False,False,Dimensity 7025 Ultra,8.0,2.5,6.0,128.0,5110.0,45.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,50.0,20.0,2,1.0,True,1024.0,Android,14.0
+motorola,Motorola Moto G45 5G (8GB RAM + 128GB),12269,53.0,True,True,False,False,False,Snapdragon 6s Gen3,8.0,2.3,8.0,128.0,5000.0,18.0,True,6.5,720 x 1600 ,120.0, Punch Hole,50.0,16.0,2,1.0,True,1024.0,Android,14.0
+samsung,Samsung Galaxy M47 5G,25999,67.0,True,True,False,True,False,Snapdragon 6 Gen3,8.0,2.4,6.0,128.0,6000.0,45.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,True,1024.0,Android,16.0
+vivo,Vivo V70 5G,59999,,True,True,True,True,False,Snapdragon 7 Gen4,8.0,2.8,8.0,256.0,6500.0,90.0,True,6.59,1260 x 2750 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,16.0
+motorola,Motorola Edge 60 Pro,31089,76.0,True,True,False,True,False,Dimensity 8350 Extreme,8.0,3.35,8.0,256.0,6000.0,90.0,True,6.7,1220 x 2712 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,15.0
+xiaomi,Xiaomi Redmi Note 14,16499,63.0,True,True,True,False,False,Dimensity 7025 Ultra,8.0,2.5,6.0,128.0,5110.0,45.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,50.0,20.0,3,1.0,True,1024.0,Android,14.0
+oppo,OPPO Reno 14 5G,38890,76.0,True,True,True,False,False,Dimensity 8350,8.0,3.35,8.0,256.0,6000.0,80.0,True,6.59,1256 x 2760 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,15.0
+samsung,Samsung Galaxy A36 5G,26990,64.0,True,True,False,True,False,Snapdragon 6 Gen3,8.0,2.4,8.0,128.0,5000.0,45.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,15.0
+motorola,Motorola Moto G85 5G,17840,61.0,True,True,False,False,False,Snapdragon 6s Gen3,8.0,2.3,8.0,128.0,5000.0,33.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,50.0,32.0,2,1.0,True,1024.0,Android,14.0
+motorola,Motorola Edge 60 Fusion,24999,67.0,True,True,False,False,False,Dimensity 7400,8.0,2.5,8.0,256.0,5500.0,68.0,True,6.7,1220 x 2712 ,120.0, Punch Hole,50.0,32.0,2,1.0,True,1024.0,Android,15.0
+oneplus,OnePlus N6x (4GB RAM + 128GB),20999,50.0,True,True,False,False,False,Dimensity 6360 Apex,8.0,,4.0,128.0,7000.0,15.0,True,6.8,720 x 1570 ,120.0, Punch Hole,13.0,5.0,1,1.0,True,2048.0,Android,16.0
+vivo,Vivo T4 5G,24999,67.0,True,True,True,False,False,Snapdragon 7s Gen3,8.0,2.5,8.0,128.0,7300.0,90.0,True,6.77,1080 x 2392 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,15.0
+samsung,Samsung Galaxy F16 5G,12499,54.0,True,True,False,True,False,Dimensity 6300,8.0,2.4,4.0,128.0,5000.0,25.0,True,6.7,1080 x 2340 ,90.0, Punch Hole,50.0,13.0,3,1.0,True,1536.0,Android,15.0
+motorola,Motorola Moto G86 Power 5G,24299,66.0,True,True,False,False,False,Dimensity 7400,8.0,2.6,8.0,128.0,6720.0,33.0,True,6.7,1220 x 2712 ,120.0, Punch Hole,50.0,32.0,2,1.0,True,1024.0,Android,15.0
+samsung,Samsung Galaxy F70 Pro 5G (8GB RAM + 256GB),32999,70.0,True,True,False,False,False,Snapdragon 6 Gen3,8.0,2.4,8.0,256.0,6000.0,45.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,True,1024.0,Android,16.0
+vivo,Vivo X200T,59999,,True,True,True,True,True,Dimensity 9400 Plus,8.0,3.63,12.0,256.0,6200.0,90.0,True,6.67,1260 x 2800 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,16.0
+oneplus,OnePlus Nord CE 6 5G,34999,74.0,True,True,True,False,False,Snapdragon 7s Gen4,8.0,2.7,8.0,128.0,8000.0,80.0,True,6.78,1272 x 2772 ,144.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,16.0
+motorola,Motorola Edge 70 Pro,37569,,True,True,False,True,False,Dimensity 8500 Extreme,8.0,3.4,8.0,256.0,6500.0,90.0,True,6.8,1272 x 2772 ,144.0, Punch Hole,50.0,50.0,2,1.0,False,,Android,16.0
+realme,Realme P4 Power 5G,27999,72.0,True,True,True,False,False,Dimensity 7400 Ultra,8.0,2.6,8.0,128.0,10001.0,80.0,True,6.8,1280 x 2800 ,144.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,16.0
+oppo,Oppo K13 (8GB RAM + 256GB),23999,63.0,True,True,True,False,False,Snapdragon 6 Gen4,8.0,2.3,8.0,256.0,7000.0,80.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,15.0
+samsung,Samsung Galaxy F05,6499,,True,False,False,False,False,Helio G85,8.0,2.0,4.0,64.0,5000.0,25.0,True,6.74,720 x 1600 ,60.0,,50.0,8.0,2,1.0,True,1024.0,Android,14.0
+poco,Poco M8 Power 5G (8GB RAM + 128GB),27999,64.0,True,True,True,False,False,Snapdragon 4 Gen4,8.0,2.3,8.0,128.0,8000.0,45.0,True,6.99,2396 x 1080 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,1024.0,Android,16.0
+vivo,Vivo S2 5G (8GB RAM + 256GB),44999,68.0,True,True,False,False,False,Dimensity 7360 Turbo,8.0,2.5,8.0,256.0,7050.0,44.0,True,6.83,1260 x 2800 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,16.0
+realme,Realme C100x,14999,52.0,True,False,False,False,False,Unisoc T7250,8.0,1.8,4.0,64.0,8000.0,45.0,True,6.81,720 x 1570 ,120.0, Water Drop Notch,50.0,5.0,1,1.0,True,,Android,16.0
+motorola,Motorola Edge 60 Stylus,20560,67.0,True,True,False,True,True,Snapdragon 7s Gen2,8.0,2.4,8.0,256.0,5000.0,68.0,True,6.7,1220 x 2712 ,120.0, Punch Hole,50.0,32.0,2,1.0,True,1024.0,Android,15.0
+vivo,Vivo V70 FE,41999,77.0,True,True,True,True,False,Dimensity 7360 Turbo,8.0,2.5,8.0,128.0,7000.0,90.0,True,6.83,1260 x 2800 ,120.0, Punch Hole,200.0,50.0,2,1.0,False,,Android,16.0
+samsung,Samsung Galaxy A17 5G,19499,58.0,True,True,False,True,False,Exynos 1330,8.0,2.4,6.0,128.0,5000.0,25.0,True,6.7,1080 x 2340 ,90.0, Water Drop Notch,50.0,13.0,3,1.0,True,2048.0,Android,15.0
+tecno,Tecno Spark Go 5G,9999,52.0,True,True,True,False,False,Dimensity 6400,8.0,2.5,4.0,128.0,6000.0,18.0,True,6.74,720 x 1600 ,120.0, Punch Hole,50.0,5.0,1,1.0,True,,Android,15.0
+samsung,Samsung Galaxy F16 5G (6GB RAM + 128GB),13999,55.0,True,True,False,True,False,Dimensity 6300,8.0,2.4,6.0,128.0,5000.0,25.0,True,6.7,1080 x 2340 ,90.0, Punch Hole,50.0,13.0,3,1.0,True,1536.0,Android,15.0
+samsung,Samsung Galaxy S25 5G,68820,77.0,True,True,False,True,True,Snapdragon 8 Elite,8.0,4.47,12.0,256.0,4000.0,25.0,True,6.2,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,15.0
+oppo,OPPO K14,19999,62.0,True,True,True,True,False,Dimensity 6300,8.0,2.4,6.0,128.0,7000.0,45.0,True,6.75,720 x 1570 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,,Android,15.0
+xiaomi,Xiaomi Redmi Turbo 5,37998,76.0,True,True,True,True,False,Dimensity 8500 Ultra,8.0,3.4,8.0,256.0,7540.0,100.0,True,6.59,1268 x 2756 ,120.0, Punch Hole,50.0,20.0,2,1.0,False,,Android,16.0
+realme,Realme GT 7T,32999,76.0,True,True,True,True,False,Dimensity 8400-MAX,8.0,3.25,8.0,256.0,7000.0,120.0,True,6.8,1280 x 2800 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,15.0
+poco,Poco X7 5G,17999,64.0,True,True,True,True,False,Dimensity 7300 Ultra,8.0,2.5,8.0,128.0,5500.0,45.0,True,6.67,1220 x 2712 ,120.0, Punch Hole,50.0,20.0,3,1.0,False,,Android,14.0
+vivo,Vivo Y28e 5G (4GB RAM + 64GB),9999,,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,64.0,5000.0,15.0,True,6.56,720 x 1612 ,90.0, Water Drop Notch,13.0,5.0,2,1.0,True,1024.0,Android,14.0
+vivo,Vivo T5x 5G (8GB RAM + 128GB),24999,67.0,True,True,True,False,False,Dimensity 7400 Turbo,8.0,2.6,8.0,128.0,7200.0,44.0,True,6.76,1080 x 2344 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,16.0
+motorola,Motorola Signature,54749,,True,True,False,True,False,Snapdragon 8 Gen5,8.0,3.8,12.0,256.0,5200.0,90.0,True,6.8,1264 x 2780 ,165.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,16.0
+apple,Apple iPhone 16,65749,70.0,True,True,False,True,True,Bionic A18,6.0,4.04,8.0,128.0,3561.0,,True,6.1,1179 x 2556 ,60.0,,48.0,12.0,2,1.0,False,,iOS,18.0
+xiaomi,Xiaomi Redmi 14C 5G (6GB RAM + 128GB),11999,54.0,True,True,False,False,False,Snapdragon 4 Gen2,8.0,2.2,6.0,128.0,5160.0,18.0,True,6.88,720 x 1640 ,120.0, Water Drop Notch,50.0,8.0,2,1.0,True,1024.0,Android,14.0
+vivo,Vivo X300 FE,86999,,True,True,True,True,True,Snapdragon 8 Gen5,8.0,3.8,12.0,256.0,6500.0,90.0,True,6.31,1216 x 2640 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,16.0
+samsung,Samsung Galaxy S26 Ultra 5G,139999,,True,True,False,True,True,Snapdragon 8 Elite Gen 5 for Galaxy,8.0,4.74,12.0,256.0,5000.0,60.0,True,6.9,1440 x 3120 ,120.0, Punch Hole,200.0,12.0,4,1.0,False,,Android,16.0
+realme,Realme P4 Pro 5G,28999,71.0,True,True,True,False,False,Snapdragon 7 Gen 4,8.0,,8.0,128.0,7000.0,80.0,True,6.8,1280 x 2800 ,144.0, Punch Hole,50.0,50.0,2,1.0,False,,Android,15.0
+samsung,Samsung Galaxy F36 5G,19790,62.0,True,True,False,True,False,Exynos 1380,8.0,2.4,6.0,128.0,5000.0,25.0,True,6.7,1080 x 2340 ,120.0, Water Drop Notch,50.0,13.0,3,1.0,True,2048.0,Android,15.0
+iqoo,iQOO 15R,49998,,True,True,True,True,False,Snapdragon 8 Gen5,8.0,3.8,8.0,256.0,7600.0,100.0,True,6.59,1260 x 2750 ,144.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,16.0
+vivo,Vivo X300,75999,,True,True,True,True,True,Dimensity 9500,8.0,4.21,12.0,256.0,6040.0,90.0,True,6.31,1216 x 2640 ,120.0, Punch Hole,200.0,50.0,3,1.0,False,,Android,16.0
+apple,Apple iPhone 17 Pro Max,141900,,True,True,False,True,True,Apple A19 Pro,6.0,,12.0,256.0,4832.0,,True,6.9,1320 x 2868 ,120.0, Dynamic Island,48.0,18.0,3,1.0,False,,iOS,26.0
+motorola,Motorola Moto G35 5G,12499,57.0,True,True,False,False,False,Unisoc T760,8.0,2.2,4.0,128.0,5000.0,18.0,True,6.72,1080 x 2400 ,120.0, Punch Hole,50.0,16.0,2,1.0,True,1024.0,Android,14.0
+oppo,Oppo F31 Pro 5G,25999,66.0,True,True,False,False,False,Dimensity 7300 Energy,8.0,2.5,8.0,128.0,7000.0,80.0,True,6.57,1080 x 2372 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,15.0
+samsung,Samsung Galaxy F70 Pro 5G (8GB RAM + 128GB),27999,68.0,True,True,False,False,False,Snapdragon 6 Gen3,8.0,2.4,8.0,128.0,6000.0,45.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,True,1024.0,Android,16.0
+vivo,Vivo T5 Pro,35480,72.0,True,True,True,False,False,Snapdragon 7s Gen4,8.0,2.7,8.0,128.0,9020.0,90.0,True,6.83,1260 x 2800 ,144.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,16.0
+vivo,Vivo T5 Lite 5G,19999,55.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,6500.0,44.0,True,6.74,720 x 1600 ,120.0, Water Drop Notch,50.0,5.0,2,1.0,True,2048.0,Android,16.0
+motorola,Motorola Edge 70 Fusion 5G (8GB RAM + 256 GB),32749,71.0,True,True,False,True,False,Snapdragon 7s Gen4,8.0,2.7,8.0,256.0,7000.0,68.0,True,6.78,1272 x 2772 ,144.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,16.0
+iqoo,iQOO 15,76998,,True,True,True,True,False,Snapdragon 8 Elite Gen 5,8.0,4.6,12.0,256.0,7000.0,100.0,True,6.85,1440 x 3168 ,144.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,16.0
+realme,Realme P4R 5G,18950,57.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,8000.0,45.0,True,6.81,720 x 1570 ,144.0, Punch Hole,50.0,8.0,1,1.0,False,,Android,16.0
+apple,Apple iPhone 15,55749,66.0,True,True,False,True,True,Bionic A16,6.0,3.46,6.0,128.0,3349.0,,True,6.1,1179 x 2556 ,60.0,,48.0,12.0,2,1.0,False,,iOS,17.0
+oppo,OPPO Reno 16 5G,61999,79.0,True,True,True,False,False,Snapdragon 7 Gen4,8.0,2.8,8.0,256.0,6700.0,80.0,True,6.32,1216 x 2640 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,16.0
+vivo,Vivo T4R 5G,22999,66.0,True,True,False,False,False,Dimensity 7400,8.0,2.6,8.0,128.0,5700.0,44.0,True,6.77,1080 x 2392 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,15.0
+oppo,OPPO K13,21999,62.0,True,True,True,False,False,Snapdragon 6 Gen4,8.0,2.3,8.0,128.0,7000.0,80.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,15.0
+infinix,Infinix Note 50X 5G,13499,55.0,True,True,True,False,False,Dimensity 7300 Ultimate,8.0,2.5,6.0,128.0,5500.0,45.0,True,6.67,720 x 1600 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,,Android,15.0
+poco,Poco X7 Pro (12GB RAM + 256GB),25999,71.0,True,True,True,True,False,Dimensity 8400 Ultra,8.0,3.25,12.0,256.0,6550.0,90.0,True,6.67,1220 x 2712 ,120.0, Punch Hole,50.0,20.0,2,1.0,False,,Android,15.0
+oneplus,OnePlus 15,85999,,True,True,True,True,True,Snapdragon 8 Elite Gen 5,8.0,4.6,12.0,256.0,7300.0,120.0,True,6.78,1272 x 2772 ,165.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,16.0
+moto,Moto G96 5G,17950,63.0,True,True,False,False,False,Snapdragon 7s Gen2,8.0,2.4,8.0,128.0,5500.0,33.0,True,6.67,1080 x 2400 ,144.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,15.0
+samsung,Samsung Galaxy M56 5G,27999,58.0,True,True,False,False,False,Exynos 1480,8.0,2.7,8.0,128.0,5000.0,45.0,True,6.74,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,15.0
+poco,Poco X7 5G (8GB RAM + 256GB),19999,66.0,True,True,True,True,False,Dimensity 7300 Ultra,8.0,2.5,8.0,256.0,5500.0,45.0,True,6.67,1220 x 2712 ,120.0, Punch Hole,50.0,20.0,3,1.0,False,,Android,14.0
+oneplus,OnePlus N6 5G (6GB RAM + 128GB),24998,61.0,True,True,False,True,False,Dimensity 6360 Apex,8.0,,6.0,128.0,8000.0,45.0,True,6.8,720 x 1570 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,2048.0,Android,16.0
+realme,Realme P4 5G,26999,64.0,True,True,True,False,False,Dimensity 7400 Ultra,8.0,2.6,6.0,128.0,7000.0,80.0,True,6.77,1080 x 2392 ,144.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,15.0
+samsung,Samsung Galaxy Z Fold 8 Ultra,199999,,True,True,False,True,True,Snapdragon 8 Elite Gen 5,8.0,4.74,12.0,256.0,5000.0,45.0,True,8.0,2256 x 2504 ,120.0, Punch Hole,200.0,10.0,3,2.0,False,,Android,17.0
+poco,Poco F7 5G,35999,76.0,True,True,True,True,False,Snapdragon 8s Gen4,8.0,3.2,12.0,256.0,7550.0,90.0,True,6.83,1280 x 2772 ,120.0, Punch Hole,50.0,20.0,2,1.0,False,,Android,15.0
+honor,Honor 200,29999,66.0,True,True,False,True,False,Snapdragon 7 Gen3,8.0,2.63,8.0,256.0,5200.0,100.0,True,6.7,1200 x 2664 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,14.0
+oneplus,OnePlus Nord CE 6 Lite,24999,63.0,True,True,True,False,False,Dimensity 7400 Apex,8.0,2.6,6.0,128.0,7000.0,45.0,True,6.72,1080 x 2400 ,144.0, Punch Hole,50.0,8.0,2,1.0,True,2048.0,Android,16.0
+nothing,Nothing Phone 4a,35335,71.0,True,True,False,False,False,Snapdragon 7s Gen4,8.0,2.7,8.0,128.0,5400.0,50.0,True,6.78,1224 x 2720 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,16.0
+samsung,Samsung Galaxy F70e 5G (6GB RAM + 128GB),17229,58.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,6000.0,25.0,True,6.7,720 x 1600 ,120.0, Water Drop Notch,50.0,8.0,2,1.0,True,2048.0,Android,16.0
+moto,Moto G57 Power,19999,57.0,True,True,False,False,True,Snapdragon 6s Gen4,8.0,2.4,8.0,128.0,7000.0,33.0,True,6.72,1080 x 2400 ,120.0, Punch Hole,50.0,8.0,2,1.0,False,,Android,16.0
+iqoo,iQOO Z11 Lite 5G,19499,55.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,6500.0,44.0,True,6.74,720 x 1600 ,120.0, Water Drop Notch,50.0,5.0,2,1.0,True,2048.0,Android,16.0
+google,Google Pixel 10 5G,67318,75.0,True,True,False,True,True,Tensor G5,8.0,3.78,12.0,256.0,4970.0,30.0,True,6.3,1080 x 2424 ,120.0, Punch Hole,48.0,10.5,3,1.0,False,,Android,16.0
+oneplus,OnePlus Nord 6 5G (12GB RAM +256GB),50499,,True,True,True,True,False,Snapdragon 8s Gen4,8.0,3.2,12.0,256.0,9000.0,80.0,True,6.78,1272 x 2772 ,165.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,16.0
+motorola,Motorola Moto G67 Power 5G,21960,61.0,True,True,False,False,False,Snapdragon 7s Gen2,8.0,2.4,8.0,128.0,7000.0,30.0,True,6.7,1080 x 2400 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,15.0
+samsung,Samsung Galaxy S24 5G (Snapdragon),49999,72.0,True,True,False,True,True,Snapdragon 8 Gen3,8.0,3.3,8.0,256.0,4000.0,25.0,True,6.2,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,15.0
+vivo,Vivo X200 FE (16GB RAM + 512GB),59999,,True,True,True,True,False,Dimensity 9300 Plus,8.0,3.25,16.0,512.0,6500.0,90.0,True,6.31,1216 x 2640 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,15.0
+realme,Realme GT 7,39999,,True,True,True,True,False,Dimensity 9400e,8.0,3.4,8.0,256.0,7000.0,120.0,True,6.78,1264 x 2780 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,15.0
+nothing,Nothing Phone 2a (8GB RAM + 256GB),24999,70.0,True,True,False,True,False,Dimensity 7200 Pro,8.0,2.8,8.0,256.0,5000.0,45.0,True,6.7,1084 x 2412 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,14.0
+oppo,Oppo Reno 15 Pro Mini,59999,,True,True,True,False,False,Dimensity 8450,8.0,3.25,12.0,256.0,6200.0,80.0,True,6.32,1216 x 2640 ,120.0, Punch Hole,200.0,50.0,3,1.0,False,,Android,16.0
+oneplus,OnePlus Nord CE 5 5G,33500,71.0,True,True,True,False,False,Dimensity 8350 Apex,8.0,3.35,8.0,128.0,7100.0,80.0,True,6.77,1080 x 2392 ,120.0, Punch Hole,50.0,16.0,2,1.0,True,1024.0,Android,15.0
+samsung,Samsung Galaxy A56 5G,31999,66.0,True,True,False,True,True,Exynos 1580,8.0,2.9,8.0,128.0,5000.0,45.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,15.0
+oneplus,OnePlus 13,59999,,True,True,True,True,True,Snapdragon 8 Elite,8.0,4.32,12.0,256.0,6000.0,100.0,True,6.82,1440 x 3168 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,15.0
+motorola,Motorola Edge 50 Fusion (12GB RAM + 256GB),22790,68.0,True,True,False,True,False,Snapdragon 7s Gen2,8.0,2.4,12.0,256.0,5000.0,68.0,True,6.67,1080 x 2400 ,144.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,14.0
+xiaomi,Xiaomi Redmi Note 17 5G (8GB RAM + 128GB),30999,62.0,True,True,True,False,False,Snapdragon 4 Gen4,8.0,2.3,8.0,128.0,8000.0,45.0,True,6.99,1080 x 2396 ,120.0, Punch Hole,50.0,8.0,1,1.0,False,,Android,16.0
+samsung,SAMSUNG Galaxy S26 5G,77999,,True,True,False,True,True,Exynos 2600,10.0,3.8,12.0,256.0,4300.0,25.0,True,6.3,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,16.0
+xiaomi,Xiaomi Redmi Note 15 5G,24999,70.0,True,True,True,True,False,Snapdragon 6 Gen3,8.0,2.4,8.0,128.0,5520.0,45.0,True,6.77,1080 x 2392 ,120.0, Punch Hole,108.0,20.0,2,1.0,True,1024.0,Android,15.0
+infinix,Infinix Hot 50 5G,9999,52.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,5000.0,18.0,True,6.7,720 x 1600 ,120.0, Punch Hole,48.0,8.0,2,1.0,True,1024.0,Android,14.0
+motorola,Motorola Moto G34 5G (8GB RAM + 128GB),14999,55.0,True,True,False,False,False,Snapdragon 695,8.0,2.2,8.0,128.0,5000.0,18.0,True,6.5,720 x 1600 ,120.0, Punch Hole,50.0,16.0,2,1.0,True,1024.0,Android,14.0
+motorola,Motorola Moto G37 Power 5G (4GB RAM + 64GB),15359,55.0,True,True,False,False,False,Dimensity 6400,8.0,2.5,4.0,64.0,7000.0,30.0,True,6.67,1604 x 720 ,120.0, Punch Hole,50.0,8.0,1,1.0,True,1024.0,Android,16.0
+xiaomi,Xiaomi Redmi Note 15 5G Special Edition,24249,64.0,True,True,True,False,False,Snapdragon 6 Gen3,8.0,2.4,6.0,128.0,5800.0,45.0,True,6.77,2392 x 1080 ,120.0, Punch Hole,50.0,20.0,2,1.0,True,1024.0,Android,15.0
+oppo,OPPO Reno 16C,46999,75.0,True,True,False,False,False,Dimensity 7300 Energy,8.0,2.5,8.0,128.0,7000.0,80.0,True,6.57,2372 x 1080 ,120.0, Punch Hole,50.0,50.0,3,1.0,True,,Android,16.0
+oppo,OPPO A6x 5G,17999,50.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,64.0,6500.0,45.0,True,6.75,720 x 1570 ,120.0, Punch Hole,13.0,5.0,1,1.0,True,,Android,15.0
+realme,Realme 15x 5G,18999,59.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,7000.0,60.0,True,6.81,720 x 1570 ,144.0, Punch Hole,50.0,50.0,2,1.0,True,,Android,15.0
+apple,Apple iPhone 17 Pro,126900,75.0,True,True,False,True,True,Apple A19 Pro,6.0,,12.0,256.0,3988.0,,True,6.3,1206 x 2622 ,120.0, Dynamic Island,48.0,18.0,3,1.0,False,,iOS,26.0
+vivo,Vivo T4 Pro 5G (12GB RAM + 256GB),31999,74.0,True,True,True,False,False,Snapdragon 7 Gen4,8.0,2.8,12.0,256.0,6500.0,90.0,True,6.77,1080 x 2392 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,15.0
+realme,Realme 15 Pro 5G (8GB RAM + 256GB),32999,74.0,True,True,False,False,False,Snapdragon 7 Gen4,8.0,2.8,8.0,256.0,7000.0,80.0,True,6.8,1280 x 2800 ,144.0, Punch Hole,50.0,50.0,2,1.0,False,,Android,15.0
+oppo,OPPO Reno 14 Pro 5G,49999,,True,True,True,True,True,Dimensity 8450,8.0,3.25,12.0,256.0,6200.0,80.0,True,6.83,1272 x 2800 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,15.0
+poco,Poco M7 Pro 5G (8GB RAM + 256GB),16999,62.0,True,True,True,False,False,Dimensity 7025 Ultra,8.0,2.5,8.0,256.0,5110.0,45.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,50.0,20.0,2,1.0,True,1024.0,Android,14.0
+motorola,Motorola Edge 70 Pro Plus 5G,46839,,True,True,False,True,False,Dimensity 8500 Extreme,8.0,3.4,12.0,256.0,6500.0,90.0,True,6.78,1272 x 2772 ,144.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,16.0
+iqoo,iQOO Z11x,24999,64.0,True,True,True,False,False,Dimensity 7400 Turbo,8.0,2.6,6.0,128.0,7200.0,44.0,True,6.76,1080 x 2344 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,16.0
+google,Google Pixel 10A,49999,76.0,True,True,False,True,True,Tensor G4,8.0,3.1,8.0,256.0,5100.0,30.0,True,6.3,1080 x 2424 ,120.0, Punch Hole,48.0,13.0,2,1.0,False,,Android,16.0
+iqoo,iQOO Neo 10 (8GB RAM + 256GB),41999,,True,True,True,True,False,Snapdragon 8s Gen4,8.0,3.2,8.0,256.0,7000.0,120.0,True,6.78,1260 x 2800 ,144.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,15.0
+motorola,Motorola Edge 60 Pro (12GB RAM + 256GB),32590,77.0,True,True,False,True,False,Dimensity 8350 Extreme,8.0,3.35,12.0,256.0,6000.0,90.0,True,6.7,1220 x 2712 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,15.0
+nothing,Nothing Phone 3a Pro,27999,66.0,True,True,False,True,False,Snapdragon 7s Gen 3,8.0,2.5,8.0,128.0,5000.0,50.0,True,6.77,1080 x 2392 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,15.0
+poco,Poco M7 5G,12499,53.0,True,True,False,False,False,Snapdragon 4 Gen2,8.0,2.2,6.0,128.0,5160.0,18.0,True,6.88,720 x 1640 ,120.0, Water Drop Notch,50.0,8.0,1,1.0,True,1024.0,Android,14.0
+samsung,Samsung Galaxy S24 Ultra,119999,,True,True,False,True,True,Snapdragon 8 Gen3,8.0,3.3,12.0,256.0,5000.0,45.0,True,6.8,1440 x 3120 ,120.0, Punch Hole,200.0,12.0,4,1.0,False,,Android,14.0
+oneplus,OnePlus Nord CE 6 5G (8GB RAM + 256GB),38999,75.0,True,True,True,False,False,Snapdragon 7s Gen4,8.0,2.7,8.0,256.0,8000.0,80.0,True,6.78,1272 x 2772 ,144.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,16.0
+samaung,Samaung Galaxy F70e,14440,57.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,6000.0,25.0,True,6.7,720 x 1600 ,120.0, Water Drop Notch,50.0,8.0,2,1.0,True,2048.0,Android,16.0
+vivo,Vivo Y400 5G,25999,64.0,True,True,False,False,False,Snapdragon 4 Gen2,8.0,2.2,8.0,128.0,6000.0,90.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,15.0
+motorola,Motorola Edge 70 Fusion 5G (12GB RAM + 512GB),36999,74.0,True,True,False,True,False,Snapdragon 7s Gen4,8.0,2.7,12.0,512.0,7000.0,68.0,True,6.78,1272 x 2772 ,144.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,16.0
+vivo,Vivo X300 Ultra,159999,,True,True,True,True,False,Snapdragon 8 Elite Gen 5,8.0,4.6,16.0,512.0,6600.0,100.0,True,6.82,1440 x 3168 ,144.0, Punch Hole,200.0,50.0,3,1.0,False,,Android,16.0
+vivo,Vivo T5x 5G (8GB RAM + 256GB),30999,67.0,True,True,True,False,False,Dimensity 7400 Turbo,8.0,2.6,8.0,256.0,7200.0,44.0,True,6.76,1080 x 2344 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,16.0
+poco,Poco X8 Pro 5G,37800,76.0,True,True,True,False,False,Dimensity 8500 Ultra,8.0,3.4,8.0,256.0,6500.0,100.0,True,6.59,2756 x 1268 ,120.0, Punch Hole,50.0,20.0,2,1.0,False,,Android,16.0
+samsung,Samsung Galaxy S25 FE (8GB RAM + 256GB),52999,76.0,True,True,False,True,True,Exynos 2400,10.0,3.2,8.0,256.0,4900.0,45.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,16.0
+realme,Realme 16 Pro 5G,34999,77.0,True,True,False,False,False,Dimensity 7300 Max,8.0,2.5,8.0,128.0,7000.0,80.0,True,6.78,1272 x 2772 ,144.0, Punch Hole,200.0,50.0,2,1.0,False,,Android,16.0
+samsung,Samsung Galaxy A27 5G,30000,63.0,True,True,False,True,False,Snapdragon 6 Gen3,8.0,2.4,6.0,128.0,5000.0,25.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,True,2048.0,Android,16.0
+nothing,Nothing Phone 3 5G,79999,,True,True,False,True,True,Snapdragon 8s Gen4,8.0,3.2,12.0,256.0,5500.0,65.0,True,6.67,1260 x 2800 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,15.0
+motorola,Motorola Moto G37 Power (8GB RAM + 128GB),19604,58.0,True,True,False,False,False,Dimensity 6400,8.0,2.5,8.0,128.0,7000.0,30.0,True,6.67,1604 x 720 ,120.0, Punch Hole,50.0,8.0,1,1.0,True,1024.0,Android,16.0
+realme,Realme Narzo 100x 5G,19499,58.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,8000.0,45.0,True,6.81,720 x 1570 ,144.0, Punch Hole,50.0,8.0,2,1.0,True,,Android,16.0
+nothing,Nothing Phone (4a) Pro,43234,75.0,True,True,False,True,False,Snapdragon 7 Gen 4,8.0,2.8,8.0,128.0,5400.0,50.0,True,6.83,1260 x 2800 ,144.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,16.0
+vivo,Vivo V70 5G (12GB RAM + 256GB),64999,,True,True,True,True,False,Snapdragon 7 Gen4,8.0,2.8,12.0,256.0,6500.0,90.0,True,6.59,1260 x 2750 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,16.0
+oppo,OPPO K14x 5G,16999,54.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,6500.0,45.0,True,6.75,720 x 1570 ,120.0, Punch Hole,50.0,5.0,2,1.0,True,,Android,15.0
+xiaomi,Xiaomi Redmi Note 15 Pro 5G,31998,72.0,True,True,True,False,True,Dimensity 7400 Ultra,8.0,2.6,8.0,128.0,6580.0,45.0,True,6.83,1280 x 2772 ,120.0, Punch Hole,200.0,20.0,2,1.0,False,,Android,15.0
+xiaomi,Xiaomi Redmi Note 14 Pro Plus,26999,70.0,True,True,True,False,False,Snapdragon 7s Gen3,8.0,2.5,8.0,128.0,6200.0,90.0,True,6.67,1220 x 2712 ,120.0, Punch Hole,50.0,20.0,3,1.0,False,,Android,14.0
+realme,Realme P4 Power 5G (8GB RAM + 256GB),29999,74.0,True,True,True,False,False,Dimensity 7400 Ultra,8.0,2.6,8.0,256.0,10001.0,80.0,True,6.8,1280 x 2800 ,144.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,16.0
+oneplus,OnePlus 15R 5G,59998,,True,True,True,True,False,Snapdragon 8 Gen5,8.0,3.84,12.0,256.0,7400.0,80.0,True,6.83,1272 x 2800 ,165.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,16.0
+xiaomi,Xiaomi Redmi 15 5G,21498,61.0,True,True,True,False,False,Snapdragon 6s Gen3,8.0,2.3,6.0,128.0,7000.0,33.0,True,6.9,1080 x 2340 ,144.0, Punch Hole,50.0,8.0,2,1.0,True,1024.0,Android,15.0
+oppo,Oppo K13 Turbo Pro (12GB+256GB),32999,72.0,True,True,True,False,False,Snapdragon 8s Gen4,8.0,3.2,12.0,256.0,7000.0,80.0,True,6.8,1280 x 2800 ,120.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,15.0
+oneplus,OnePlus 13s 5G,51999,,True,True,True,True,False,Snapdragon 8 Elite,8.0,4.32,12.0,256.0,5850.0,80.0,True,6.32,1216 x 2640 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,15.0
+infinix,Infinix Note 50X 5G (8GB RAM + 128 GB),14999,57.0,True,True,True,False,False,Dimensity 7300 Ultimate,8.0,2.5,8.0,128.0,5500.0,45.0,True,6.67,720 x 1600 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,,Android,15.0
+lava,Lava Virat V1 5G,12999,,True,True,False,False,False,Unisoc T8200,8.0,,4.0,64.0,6000.0,10.0,True,6.75,720 x 1600 ,120.0, Punch Hole,13.0,5.0,2,1.0,True,1024.0,Android,16.0
+oppo,OPPO Reno 15 5G,47999,79.0,True,True,True,False,False,Snapdragon 7 Gen4,8.0,2.8,8.0,256.0,6500.0,80.0,True,6.59,1256 x 2760 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,16.0
+nothing,Nothing Phone 3a Lite,22999,63.0,True,True,False,True,False,Dimensity 7300 Pro,8.0,2.5,8.0,128.0,5000.0,33.0,True,6.77,1084 x 2392 ,120.0, Punch Hole,50.0,16.0,3,1.0,True,2048.0,Android,15.0
+poco,POCO C71 (6GB RAM + 128GB),9999,,True,False,False,False,False,Unisoc T7250,8.0,1.8,6.0,128.0,5200.0,15.0,True,6.88,720 x 1640 ,120.0, Water Drop Notch,32.0,8.0,2,1.0,True,2048.0,Android,15.0
+samsung,Samsung Galaxy S24 FE 5G,39999,70.0,True,True,False,True,True,Exynos 2400e,10.0,3.11,8.0,128.0,4700.0,25.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,10.0,3,1.0,False,,Android,14.0
+infinix,Infinix Hot 50 5G (8 GB RAM + 128 GB),10999,53.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,8.0,128.0,5000.0,18.0,True,6.7,720 x 1600 ,120.0, Punch Hole,48.0,8.0,2,1.0,True,1024.0,Android,14.0
+motorola,Motorola Moto G77 Power (4GB RAM + 128GB),22999,64.0,True,True,False,False,False,Dimensity 6400,8.0,2.5,4.0,128.0,7000.0,30.0,True,6.72,1080 x 2400 ,120.0, Punch Hole,50.0,32.0,2,1.0,True,1024.0,Android,16.0
+realme,Realme P4 Lite 5G,15499,,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,64.0,7000.0,15.0,True,6.81,720 x 1570 ,144.0, Punch Hole,13.0,5.0,1,1.0,True,,Android,16.0
+samsung,Samsung Galaxy M17e 5G,14999,54.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,6000.0,25.0,True,6.7,720 x 1600 ,120.0, Water Drop Notch,50.0,8.0,2,1.0,True,2048.0,Android,16.0
+motorola,Motorola Edge 70 Fusion 5G (12GB RAM + 256 GB),34199,72.0,True,True,False,True,False,Snapdragon 7s Gen4,8.0,2.7,12.0,256.0,7000.0,68.0,True,6.78,1272 x 2772 ,144.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,16.0
+samsung,Samsung Galaxy Z Fold 8 5G,179999,,True,True,False,True,True,Snapdragon 8 Elite Gen 5,8.0,4.74,12.0,256.0,4800.0,45.0,True,7.6,1828 x 2448 ,120.0, Punch Hole,50.0,10.0,2,2.0,False,,Android,17.0
+realme,Realme P4x 5G (8GB RAM + 128GB),21499,62.0,True,True,False,False,False,Dimensity 7400 Ultra,8.0,2.6,8.0,128.0,7000.0,45.0,True,6.72,1080 x 2400 ,144.0, Punch Hole,50.0,8.0,2,1.0,False,,Android,15.0
+samsung,Samsung Galaxy M17 5G,16999,54.0,True,True,False,True,False,Exynos 1330,8.0,2.4,4.0,128.0,5000.0,25.0,True,6.7,1080 x 2340 ,90.0, Water Drop Notch,50.0,13.0,3,1.0,True,2048.0,Android,15.0
+oppo,Oppo K13 Turbo (8GB RAM + 256GB),30995,70.0,True,True,True,False,False,Dimensity 8450,8.0,3.25,8.0,256.0,7000.0,80.0,True,6.8,1280 x 2800 ,120.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,15.0
+nothing,Nothing Phone 3 (16GB RAM + 512GB),54999,,True,True,False,True,True,Snapdragon 8s Gen4,8.0,3.2,16.0,512.0,5500.0,65.0,True,6.67,1260 x 2800 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,15.0
+samsung,Samsung Galaxy F16 5G (8GB RAM + 128GB),15499,55.0,True,True,False,True,False,Dimensity 6300,8.0,2.4,8.0,128.0,5000.0,25.0,True,6.7,1080 x 2340 ,90.0, Punch Hole,50.0,13.0,3,1.0,True,1536.0,Android,15.0
+vivo,Vivo Y11 5G,16991,,True,True,True,False,False,Dimensity 6300,8.0,2.4,4.0,64.0,6500.0,15.0,True,6.74,720 x 1600 ,120.0, Water Drop Notch,13.0,5.0,2,1.0,True,2048.0,Android,16.0
+poco,Poco M7 Plus 5G (4GB RAM + 128GB),15990,58.0,True,True,True,False,False,Snapdragon 6s Gen3,8.0,2.3,4.0,128.0,7000.0,33.0,True,6.9,1080 x 2340 ,144.0, Punch Hole,50.0,8.0,1,1.0,True,2048.0,Android,15.0
+vivo,Vivo Y31 5G,18999,58.0,True,True,False,False,False,Snapdragon 4 Gen2,8.0,2.2,4.0,128.0,6500.0,44.0,True,6.68,720 x 1608 ,120.0, Water Drop Notch,50.0,8.0,1,1.0,True,,Android,15.0
+samsung,Samsung Galaxy M36 5G,19999,58.0,True,True,False,False,False,Exynos 1380,8.0,2.4,6.0,128.0,5000.0,25.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,13.0,3,1.0,True,,Android,15.0
+infinix,Infinix GT 30 Pro,29999,75.0,True,True,True,True,False,Dimensity 8350 Ultimate,8.0,3.35,8.0,256.0,5500.0,45.0,True,6.78,1224 x 2720 ,144.0, Punch Hole,108.0,13.0,2,1.0,False,,Android,15.0
+infinix,Infinix Note 40X 5G (12GB RAM +256GB),15999,62.0,True,True,False,True,False,Dimensity 6300,8.0,2.4,12.0,256.0,5000.0,18.0,True,6.78,1080 x 2406 ,120.0, Punch Hole,108.0,8.0,3,1.0,True,1024.0,Android,14.0
+motorola,Motorola Edge 50 5G,22990,70.0,True,True,False,True,False,Snapdragon 7 Gen1 AE,8.0,2.5,8.0,256.0,5000.0,68.0,True,6.67,1220 x 2712 ,120.0,,50.0,32.0,3,1.0,False,,Android,14.0
+oneplus,OnePlus Nord 4 5G (8GB RAM + 256GB),29999,70.0,True,True,True,True,False,Snapdragon 7+ Gen3,8.0,2.8,8.0,256.0,5500.0,100.0,True,6.74,1240 x 2772 ,120.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,14.0
+apple,Apple iPhone 13,45690,55.0,True,True,False,True,True,Bionic A15,6.0,3.22,4.0,128.0,3240.0,,True,6.1,1170 x 2532 ,60.0,,12.0,12.0,2,1.0,False,,iOS,15.0
+motorola,Motorola Edge 70 Max,53399,,True,True,False,True,True,Snapdragon 8 Gen5,8.0,3.8,8.0,256.0,7100.0,90.0,True,6.8,1440 x 3168 ,144.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,16.0
+motorola,Motorola Moto G37,14795,54.0,True,True,False,False,False,Dimensity 6400,8.0,2.5,4.0,64.0,5200.0,20.0,True,6.67,1604 x 720 ,120.0, Punch Hole,50.0,8.0,1,1.0,True,1024.0,Android,16.0
+realme,Realme 16 5G,31999,68.0,True,True,False,False,False,Dimensity 6400 Turbo,8.0,2.5,8.0,128.0,7000.0,60.0,True,6.57,1080 x 2372 ,120.0, Punch Hole,50.0,50.0,2,1.0,True,,Android,16.0
+samsung,Samsung Galaxy A37 5G,34999,66.0,True,True,False,True,False,Exynos 1480,8.0,2.7,8.0,128.0,5000.0,45.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,16.0
+samsung,Samsung Galaxy A07 5G,15999,57.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,6000.0,25.0,True,6.74,720 x 1600 ,120.0, Water Drop Notch,50.0,8.0,2,1.0,True,2048.0,Android,16.0
+poco,Poco M8,21499,61.0,True,True,True,False,False,Snapdragon 6 Gen3,8.0,,6.0,128.0,5520.0,45.0,True,6.77,1080 x 2392 ,120.0, Punch Hole,50.0,20.0,2,1.0,True,1024.0,Android,15.0
+vivo,Vivo T5 Pro 5G (12GB RAM + 256GB),39999,76.0,True,True,True,False,False,Snapdragon 7s Gen4,8.0,2.7,12.0,256.0,9020.0,90.0,True,6.83,1260 x 2800 ,144.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,16.0
+vivo,Vivo Y21 5G,18991,58.0,True,True,True,True,False,Dimensity 6300,8.0,2.4,4.0,128.0,6500.0,44.0,True,6.74,720 x 1600 ,120.0, Water Drop Notch,50.0,5.0,2,1.0,True,,Android,16.0
+samsung,Samsung Galaxy A57 5G,50999,74.0,True,True,False,True,True,Exynos 1680,8.0,2.9,8.0,256.0,5000.0,45.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,16.0
+motorola,Motorola Signature (16GB RAM + 1TB),71990,,True,True,False,True,False,Snapdragon 8 Gen5,8.0,3.8,16.0,1024.0,5200.0,90.0,True,6.8,1264 x 2780 ,165.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,16.0
+xiaomi,Xiaomi Redmi Note 15 Pro Plus,39998,79.0,True,True,True,True,True,Snapdragon 7s Gen4,8.0,2.7,8.0,256.0,6500.0,100.0,True,6.83,1280 x 2772 ,120.0, Punch Hole,200.0,32.0,2,1.0,False,,Android,15.0
+apple,Apple iPhone 16 Pro Max,134900,,True,True,False,True,True,Bionic A18 Pro,6.0,4.05,8.0,256.0,4685.0,,True,6.9,1320 x 2868 ,120.0, Dynamic Island,48.0,12.0,3,1.0,False,,iOS,18.0
+apple,Apple iPhone 15 Plus,69900,67.0,True,True,False,True,True,Bionic A16,6.0,3.46,6.0,128.0,4383.0,,True,6.7,1290 x 2796 ,60.0,,48.0,12.0,2,1.0,False,,iOS,17.0
+xiaomi,Xiaomi Redmi A7 Pro 5G,14499,54.0,True,True,False,False,False,Unisoc T8300,8.0,2.2,4.0,64.0,6300.0,15.0,True,6.9,720 x 1600 ,120.0, Water Drop Notch,32.0,8.0,2,1.0,True,2048.0,Android,16.0
+vivo,Vivo V70 FE 5G (12GB RAM + 256GB),51999,,True,True,True,True,False,Dimensity 7360 Turbo,8.0,2.5,12.0,256.0,7000.0,90.0,True,6.83,1260 x 2800 ,120.0, Punch Hole,200.0,50.0,2,1.0,False,,Android,16.0
+poco,Poco X8 Pro Max,49990,,True,True,True,False,False,Dimensity 9500s,8.0,3.73,12.0,256.0,9000.0,100.0,True,6.83,1280 x 2772 ,120.0, Punch Hole,50.0,20.0,2,1.0,False,,Android,16.0
+xiaomi,Xiaomi 17 5G,89998,,True,True,True,True,True,Snapdragon 8 Elite Gen 5,8.0,4.6,12.0,512.0,6330.0,100.0,True,6.3,1220 x 2656 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,16.0
+vivo,Vivo V70 Elite 5G (12GB RAM + 256GB),71999,,True,True,True,True,False,Snapdragon 8s Gen3,8.0,3.0,12.0,256.0,6500.0,90.0,True,6.59,1260 x 2750 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,16.0
+motorola,Motorola Moto G77 Power,25348,66.0,True,True,False,False,False,Dimensity 6400,8.0,2.5,8.0,128.0,7000.0,30.0,True,6.72,1080 x 2400 ,120.0, Punch Hole,50.0,32.0,2,1.0,True,1024.0,Android,16.0
+google,Google Pixel 8A,36999,66.0,True,True,False,True,False,Tensor G3,9.0,3.0,8.0,128.0,4492.0,,True,6.1,1080 x 2400 ,120.0, Punch Hole,64.0,13.0,2,1.0,False,,Android,14.0
+peace,Peace I17 Pro,8499,,True,False,False,False,False,Helio MT8125,,,6.0,128.0,5000.0,,False,6.6,1440 x 720 ,60.0,,20.0,8.0,1,1.0,True,128.0,Android,12.0
+oppo,Oppo A6c 4G,14999,,True,False,False,False,False,Unisoc T7250,8.0,1.8,4.0,64.0,7000.0,15.0,True,6.75,720 x 1570 ,120.0, Water Drop Notch,13.0,5.0,1,1.0,True,,Android,15.0
+vivo,Vivo T5e,13999,,True,False,False,False,False,Unisoc T7225,8.0,1.8,4.0,64.0,5500.0,15.0,True,6.74,1600 x 720 ,90.0, Water Drop Notch,8.0,5.0,1,1.0,True,2048.0,Android,16.0
+motorola,Motorola Edge 70 Pro 5G (12GB RAM + 256GB),41835,,True,True,False,True,False,Dimensity 8500 Extreme,8.0,3.4,12.0,256.0,6500.0,90.0,True,6.8,1272 x 2772 ,144.0, Punch Hole,50.0,50.0,2,1.0,False,,Android,16.0
+infinix,Infinix Note 60 Pro 5G,34999,74.0,True,True,True,True,True,Snapdragon 7s Gen4,8.0,2.4,8.0,128.0,6500.0,90.0,True,6.78,1208 x 2644 ,144.0, Punch Hole,50.0,13.0,2,1.0,True,1024.0,Android,16.0
+oppo,Oppo A6 5G,23999,58.0,True,True,False,True,False,Dimensity 6300,8.0,2.4,4.0,128.0,7000.0,45.0,True,6.75,720 x 1570 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,,Android,15.0
+realme,Realme GT 8 Pro,72999,,True,True,True,True,False,Snapdragon 8 Elite Gen 5,8.0,4.6,12.0,256.0,7000.0,120.0,True,6.79,1440 x 3136 ,144.0, Punch Hole,200.0,32.0,3,1.0,False,,Android,16.0
+oneplus,OnePlus 15 5G (16GB RAM + 512GB),93998,,True,True,True,True,True,Snapdragon 8 Elite Gen 5,8.0,4.6,16.0,512.0,7300.0,120.0,True,6.78,1272 x 2772 ,165.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,16.0
+vivo,Vivo V60 5G,50302,77.0,True,True,True,True,False,Snapdragon 7 Gen4,8.0,2.8,8.0,128.0,6500.0,90.0,True,6.77,1080 x 2392 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,15.0
+vivo,Vivo T4R 5G (8GB RAM + 256GB),24999,66.0,True,True,False,False,False,Dimensity 7400,8.0,2.6,8.0,256.0,5700.0,44.0,True,6.77,1080 x 2392 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,15.0
+samsung,Samsung Galaxy S25 Edge,64999,,True,True,False,True,True,Snapdragon 8 Elite,8.0,4.47,12.0,256.0,3900.0,25.0,True,6.7,1440 x 3120 ,120.0, Punch Hole,200.0,12.0,2,1.0,False,,Android,15.0
+motorola,Motorola Edge 60 Fusion 5G (12GB RAM + 256GB),27747,68.0,True,True,False,False,False,Dimensity 7400,8.0,2.5,12.0,256.0,5500.0,68.0,True,6.7,1220 x 2712 ,120.0, Punch Hole,50.0,32.0,2,1.0,True,1024.0,Android,15.0
+realme,Realme P3 Ultra,31999,67.0,True,True,True,False,False,Dimensity 8350 Ultra,8.0,3.35,8.0,128.0,6000.0,80.0,True,6.83,1272 x 2800 ,120.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,15.0
+nothing,Nothing Phone 3a Pro (8GB RAM + 256GB),29999,67.0,True,True,False,True,False,Snapdragon 7s Gen 3,8.0,2.5,8.0,256.0,5000.0,50.0,True,6.77,1080 x 2392 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,15.0
+oneplus,OnePlus 13R 5G,54499,79.0,True,True,True,True,False,Snapdragon 8 Gen3,8.0,3.3,12.0,256.0,6000.0,80.0,True,6.78,1264 x 2780 ,120.0, Punch Hole,50.0,16.0,3,1.0,False,,Android,15.0
+realme,Realme 14x (8GB RAM + 128GB),15999,57.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,8.0,128.0,6000.0,45.0,True,6.67,720 x 1604 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,,Android,14.0
+samsung,Samsung Galaxy A16 5G (6GB RAM + 128GB),15999,57.0,True,True,False,True,False,Dimensity 6300,8.0,2.4,6.0,128.0,5000.0,25.0,True,6.7,1080 x 2340 ,90.0, Water Drop Notch,50.0,13.0,3,1.0,True,1536.0,Android,14.0
+infinix,Infinix Smart 8 (8GB RAM + 128 GB),8999,,True,False,False,False,False,Helio G36,8.0,2.2,8.0,128.0,5000.0,10.0,True,6.6,720 x 1612 ,90.0, Punch Hole,50.0,8.0,2,1.0,True,2048.0,Android,13.0
+tecno,Tecno Camon 50 Ultra,39999,70.0,True,True,True,True,False,Dimensity 7400 Ultimate,8.0,2.6,8.0,256.0,6500.0,45.0,True,6.78,1208 x 2644 ,144.0,,50.0,50.0,3,1.0,False,,Android,16.0
+xiaomi,Xiaomi 17T 5G,64999,,True,True,True,True,True,Dimensity 8500 Ultra,8.0,3.4,12.0,256.0,6500.0,67.0,True,6.59,1268 x 2756 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,16.0
+realme,Realme 16T 5G,26499,63.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,8000.0,45.0,True,6.8,720 x 1570 ,144.0, Punch Hole,50.0,16.0,2,1.0,True,2048.0,Android,16.0
+oppo,OPPO K14 5G (6GB RAM + 256GB),21999,62.0,True,True,True,True,False,Dimensity 6300,8.0,2.4,6.0,256.0,7000.0,45.0,True,6.75,720 x 1570 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,,Android,15.0
+motorola,Motorola Signature (16GB RAM + 512GB),62490,,True,True,False,True,False,Snapdragon 8 Gen5,8.0,3.8,16.0,512.0,5200.0,90.0,True,6.8,1264 x 2780 ,165.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,16.0
+oppo,Oppo A6 Pro 5G,26999,62.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,8.0,128.0,7000.0,80.0,True,6.75,720 x 1570 ,120.0, Punch Hole,50.0,16.0,2,1.0,True,,Android,15.0
+vivo,Vivo X300 Pro 5G,119999,,True,True,True,True,False,Dimensity 9500,8.0,4.21,16.0,512.0,6510.0,90.0,True,6.78,1260 x 2800 ,120.0, Punch Hole,200.0,50.0,3,1.0,False,,Android,16.0
+oppo,Oppo Find X9 5G,84999,,True,True,True,True,False,Dimensity 9500,8.0,4.21,12.0,256.0,7025.0,80.0,True,6.59,1256 x 2760 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,16.0
+samsung,Samsung Galaxy A17 5G (8GB RAM + 128GB),23499,59.0,True,True,False,True,False,Exynos 1330,8.0,2.4,8.0,128.0,5000.0,25.0,True,6.7,1080 x 2340 ,90.0, Water Drop Notch,50.0,13.0,3,1.0,True,2048.0,Android,15.0
+oppo,OPPO K13x 5G (6GB RAM +128GB),16999,54.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,6000.0,45.0,True,6.67,720 x 1604 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,2048.0,Android,15.0
+realme,Realme GT 7T (12GB RAM + 256GB),34499,77.0,True,True,True,True,False,Dimensity 8400-MAX,8.0,3.25,12.0,256.0,7000.0,120.0,True,6.8,1280 x 2800 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,15.0
+realme,Realme GT 7T (12GB RAM + 512GB),37499,79.0,True,True,True,True,False,Dimensity 8400-MAX,8.0,3.25,12.0,512.0,7000.0,120.0,True,6.8,1280 x 2800 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,15.0
+google,Google Pixel 9A,47990,68.0,True,True,False,True,True,Tensor G4,8.0,3.1,8.0,256.0,5100.0,23.0,True,6.3,1080 x 2424 ,120.0, Punch Hole,48.0,13.0,2,1.0,False,,Android,15.0
+poco,Poco M7 5G (8GB RAM + 128GB),13499,53.0,True,True,False,False,False,Snapdragon 4 Gen2,8.0,2.2,8.0,128.0,5160.0,18.0,True,6.88,720 x 1640 ,120.0, Water Drop Notch,50.0,8.0,1,1.0,True,1024.0,Android,14.0
+samsung,Samsung Galaxy S25 Ultra (12GB RAM + 512GB),109999,,True,True,False,True,True,Snapdragon 8 Elite for Galaxy,8.0,4.47,12.0,512.0,5000.0,45.0,True,6.9,1440 x 3120 ,120.0, Punch Hole,200.0,12.0,4,1.0,False,,Android,15.0
+vivo,Vivo V40 5G,34999,70.0,True,True,False,False,False,Snapdragon 7 Gen3,8.0,2.63,8.0,128.0,5500.0,80.0,True,6.78,1260 x 2800 ,120.0, Punch Hole,50.0,50.0,2,1.0,False,,Android,14.0
+vivo,Vivo Y28e 5G,11499,,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,5000.0,15.0,True,6.56,720 x 1612 ,90.0, Water Drop Notch,13.0,5.0,2,1.0,True,1024.0,Android,14.0
+motorola,Motorola Edge 50 Fusion,20849,67.0,True,True,False,True,False,Snapdragon 7s Gen2,8.0,2.4,8.0,128.0,5000.0,68.0,True,6.67,1080 x 2400 ,144.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,14.0
+oppo,Oppo F33,33990,63.0,True,True,True,False,False,Dimensity 6360 MAX,8.0,,6.0,128.0,7000.0,80.0,True,6.57,1080 x 2372 ,120.0, Punch Hole,50.0,16.0,2,1.0,True,,Android,16.0
+xiaomi,Xiaomi Redmi 15A 5G,15380,58.0,True,True,True,False,False,Unisoc T8300,8.0,2.2,4.0,64.0,6300.0,33.0,True,6.9,720 x 1600 ,120.0, Punch Hole,32.0,8.0,1,1.0,True,1024.0,Android,16.0
+vivo,Vivo V70 FE 5G (8GB RAM + 256GB),46990,79.0,True,True,True,True,False,Dimensity 7360 Turbo,8.0,2.5,8.0,256.0,7000.0,90.0,True,6.83,1260 x 2800 ,120.0, Punch Hole,200.0,50.0,2,1.0,False,,Android,16.0
+vivo,Vivo Y51 Pro,29999,62.0,True,True,True,False,False,Dimensity 7360 Turbo,8.0,2.5,8.0,128.0,7200.0,44.0,True,6.75,720 x 1570 ,120.0, Punch Hole,50.0,8.0,2,1.0,False,,Android,16.0
+oppo,OPPO Reno 16 5G BABYMONSTER Limited,61999,79.0,True,True,True,False,False,Snapdragon 7 Gen4,8.0,2.8,8.0,256.0,6700.0,80.0,True,6.32,1216 x 2640 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,16.0
+oppo,OPPO Reno 15 Pro 5G,62500,,True,True,True,True,False,Dimensity 8450,8.0,3.25,12.0,256.0,6500.0,80.0,True,6.78,1272 x 2772 ,120.0, Punch Hole,200.0,50.0,3,1.0,False,,Android,16.0
+nothing,Nothing Phone 3a Lite (8GB RAM + 256GB),24999,64.0,True,True,False,True,False,Dimensity 7300 Pro,8.0,2.5,8.0,256.0,5000.0,33.0,True,6.77,1084 x 2392 ,120.0, Punch Hole,50.0,16.0,3,1.0,True,2048.0,Android,15.0
+realme,Realme GT 8 Pro (16GB RAM + 512GB),78999,,True,True,True,True,False,Snapdragon 8 Elite Gen 5,8.0,4.6,16.0,512.0,7000.0,120.0,True,6.79,1440 x 3136 ,144.0, Punch Hole,200.0,32.0,3,1.0,False,,Android,16.0
+vivo,Vivo Y31 5G (6GB RAM + 128GB),19999,58.0,True,True,False,False,False,Snapdragon 4 Gen2,8.0,2.2,6.0,128.0,6500.0,44.0,True,6.68,720 x 1608 ,120.0, Water Drop Notch,50.0,8.0,1,1.0,True,,Android,15.0
+google,Google Pixel 10 Pro XL,116850,,True,True,False,True,True,Tensor G5,8.0,3.78,16.0,256.0,5200.0,45.0,True,6.8,1344 x 2992 ,120.0, Punch Hole,50.0,42.0,3,1.0,False,,Android,16.0
+vivo,Vivo T4 5G (12GB RAM + 256GB),28999,68.0,True,True,True,False,False,Snapdragon 7s Gen3,8.0,2.5,12.0,256.0,7300.0,90.0,True,6.77,1080 x 2392 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,15.0
+realme,Realme Narzo 80 Pro 5G (8GB RAM + 256GB),27999,64.0,True,True,False,False,False,Dimensity 7400,8.0,2.6,8.0,256.0,6000.0,80.0,True,6.72,1080 x 2392 ,120.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,15.0
+samsung,Samsung Galaxy A06 5G (6GB RAM + 128GB),14499,53.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,5000.0,25.0,True,6.7,720 x 1600 ,90.0, Water Drop Notch,50.0,8.0,2,1.0,True,1024.0,Android,15.0
+poco,Poco C75 5G,10999,50.0,True,True,False,False,False,Snapdragon 4s Gen2,8.0,2.0,4.0,64.0,5160.0,18.0,True,6.88,720 x 1650 ,120.0, Water Drop Notch,50.0,5.0,2,1.0,True,1024.0,Android,14.0
+apple,Apple iPhone 16 (256GB),75749,70.0,True,True,False,True,True,Bionic A18,6.0,4.04,8.0,256.0,3561.0,,True,6.1,1179 x 2556 ,60.0,,48.0,12.0,2,1.0,False,,iOS,18.0
+ringme,Ringme Bold 17 Mini,5989,,True,False,False,False,False,Helio,4.0,1.8,3.0,32.0,2000.0,,False,3.75,412 x 960 ,60.0,,8.0,,1,,False,,Android,10.0
+samsung,Samsung Galaxy M47 5G (8GB RAM + 256GB),33999,70.0,True,True,False,True,False,Snapdragon 6 Gen3,8.0,2.4,8.0,256.0,6000.0,45.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,True,1024.0,Android,16.0
+ai+,Ai+ Nova 2 Pro,15999,55.0,True,True,False,False,False,Dimensity 7100,8.0,2.4,6.0,128.0,6000.0,18.0,True,6.9,2340 x 1080 ,144.0, Punch Hole,48.0,13.0,2,1.0,True,2048.0,Android,16.0
+realme,Realme P4R 5G (6GB RAM + 256GB),22999,58.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,256.0,8000.0,45.0,True,6.81,720 x 1570 ,144.0, Punch Hole,50.0,8.0,1,1.0,False,,Android,16.0
+vivo,Vivo T5 Lite 5G (6GB RAM + 128GB),21999,57.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,6500.0,44.0,True,6.74,720 x 1600 ,120.0, Water Drop Notch,50.0,5.0,2,1.0,True,2048.0,Android,16.0
+motorola,Motorola Moto G37 Power 5G,16673,55.0,True,True,False,False,False,Dimensity 6400,8.0,2.5,4.0,128.0,7000.0,30.0,True,6.67,1604 x 720 ,120.0, Punch Hole,50.0,8.0,1,1.0,True,1024.0,Android,16.0
+ai+,Ai+ Nova 2 Ultra,17999,59.0,True,True,False,False,False,Dimensity 7400,8.0,2.6,6.0,128.0,6000.0,,True,6.78,2772 x 1272 ,120.0, Punch Hole,50.0,13.0,2,1.0,True,1024.0,Android,16.0
+xiaomi,Xiaomi Redmi Note 15 SE 5G (8GB RAM + 128GB),24825,66.0,True,True,True,False,False,Snapdragon 6 Gen3,8.0,2.4,8.0,128.0,5800.0,45.0,True,6.77,2392 x 1080 ,120.0, Punch Hole,50.0,20.0,2,1.0,True,1024.0,Android,15.0
+lava,Lava Bold 2 5G,16999,57.0,True,True,False,False,False,Dimensity 7060,8.0,2.6,6.0,128.0,5000.0,33.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,,Android,15.0
+samsung,Samsung Galaxy M17e 5G (6GB RAM + 128GB),16999,54.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,6000.0,25.0,True,6.7,720 x 1600 ,120.0, Water Drop Notch,50.0,8.0,2,1.0,True,2048.0,Android,16.0
+apple,Apple iPhone 17e,62490,63.0,True,True,False,True,True,Apple A19,6.0,,8.0,256.0,4005.0,,True,6.1,1170 x 2532 ,60.0,,48.0,12.0,1,1.0,False,,iOS,26.3
+vivo,Vivo V70 Elite,66999,,True,True,True,True,False,Snapdragon 8s Gen3,8.0,3.0,8.0,256.0,6500.0,90.0,True,6.59,1260 x 2750 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,16.0
+oppo,OPPO K14x 5G  (6GB RAM + 128GB),18999,55.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,6500.0,45.0,True,6.75,720 x 1570 ,120.0, Punch Hole,50.0,5.0,2,1.0,True,,Android,15.0
+vivo,Vivo X200T (12 GB RAM + 512 GB),69999,,True,True,True,True,True,Dimensity 9400 Plus,8.0,3.63,12.0,512.0,6200.0,90.0,True,6.67,1260 x 2800 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,16.0
+xiaomi,Xiaomi Redmi 15C 5G,18498,55.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,6000.0,33.0,True,6.9,720 x 1600 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,1024.0,Android,15.0
+oppo,Oppo F31 5G,26999,64.0,True,True,True,False,False,Dimensity 6300,8.0,2.4,8.0,128.0,7000.0,80.0,True,6.57,1080 x 2412 ,120.0, Punch Hole,50.0,16.0,2,1.0,True,,Android,15.0
+samsung,Samsung Galaxy F17 5G,18699,57.0,True,True,False,True,False,Exynos 1330,8.0,2.4,4.0,128.0,5000.0,25.0,True,6.7,1080 x 2340 ,90.0, Water Drop Notch,50.0,13.0,3,1.0,True,2048.0,Android,15.0
+realme,Realme P4 Pro 5G (8GB RAM + 256GB),30799,72.0,True,True,True,False,False,Snapdragon 7 Gen 4,8.0,,8.0,256.0,7000.0,80.0,True,6.8,1280 x 2800 ,144.0, Punch Hole,50.0,50.0,2,1.0,False,,Android,15.0
+lava,Lava Play Ultra 5G,15998,64.0,True,True,False,False,False,Dimensity 7300,8.0,2.5,6.0,128.0,5000.0,33.0,True,6.67,1080 x 1920 ,120.0, Punch Hole,64.0,13.0,2,1.0,True,1024.0,Android,15.0
+iqoo,iQOO Z10R (8GB RAM + 256GB),32999,66.0,True,True,False,False,False,Dimensity 7400,8.0,2.6,8.0,256.0,5700.0,44.0,True,6.77,1080 x 2392 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,15.0
+samsung,Samsung Galaxy F36 5G (8GB RAM + 128GB),22990,63.0,True,True,False,True,False,Exynos 1380,8.0,2.4,8.0,128.0,5000.0,25.0,True,6.7,1080 x 2340 ,120.0, Water Drop Notch,50.0,13.0,3,1.0,True,2048.0,Android,15.0
+realme,Realme P3 Ultra (8GB RAM + 256GB),28999,67.0,True,True,True,False,False,Dimensity 8350 Ultra,8.0,3.35,8.0,256.0,6000.0,80.0,True,6.83,1272 x 2800 ,120.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,15.0
+samsung,Samsung Galaxy S25 (12GB RAM + 128GB),58979,77.0,True,True,False,True,True,Snapdragon 8 Elite,8.0,4.47,12.0,128.0,4000.0,25.0,True,6.2,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,15.0
+samsung,Samsung Galaxy A36 5G (8GB RAM + 256GB),30999,66.0,True,True,False,True,False,Snapdragon 6 Gen3,8.0,2.4,8.0,256.0,5000.0,45.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,15.0
+samsung,Samsung Galaxy A56 5G (8GB RAM + 256GB),35999,67.0,True,True,False,True,True,Exynos 1580,8.0,2.9,8.0,256.0,5000.0,45.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,15.0
+samsung,Samsung Galaxy S25 Plus,69999,79.0,True,True,False,True,True,Snapdragon 8 Elite,8.0,4.47,12.0,256.0,4900.0,45.0,True,6.7,1440 x 3120 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,15.0
+xiaomi,Xiaomi Redmi Note 14 Pro 5G,23595,62.0,True,True,True,False,False,Dimensity 7300 Ultra,8.0,2.5,8.0,128.0,5500.0,45.0,True,6.67,1220 x 2712 ,120.0, Punch Hole,50.0,20.0,3,1.0,False,,Android,14.0
+apple,Apple iPhone 16 Plus,76990,70.0,True,True,False,True,True,Bionic A18,6.0,4.04,,128.0,4674.0,,True,6.7,1290 x 2796 ,60.0,,48.0,12.0,2,1.0,False,,iOS,18.0
+samsung,Samsung Galaxy A35 5G,25998,63.0,True,True,False,True,False,Exynos 1380,8.0,2.4,8.0,128.0,5000.0,25.0,True,6.6,1080 x 2340 ,120.0, Punch Hole,50.0,13.0,3,1.0,True,1024.0,Android,14.0
+samsung,Samsung Galaxy F15 5G,13499,53.0,True,True,False,False,False,Dimensity 6100 Plus,8.0,2.2,4.0,128.0,6000.0,25.0,True,6.45,1080 x 2340 ,90.0, Water Drop Notch,50.0,13.0,3,1.0,True,1024.0,Android,14.0
+google,Google Pixel 8 Pro,49999,74.0,True,True,False,True,False,Tensor G3,9.0,3.0,12.0,128.0,5050.0,30.0,True,6.7,1344 x 2992 ,120.0, Punch Hole,50.0,10.5,3,1.0,False,,Android,14.0
+apple,Apple iPhone 15 (256GB),65749,66.0,True,True,False,True,True,Bionic A16,6.0,3.46,6.0,256.0,3349.0,,True,6.1,1179 x 2556 ,60.0,,48.0,12.0,2,1.0,False,,iOS,17.0
+xiaomi,Xiaomi Redmi Turbo 5 5G (12GB RAM + 256GB),40998,77.0,True,True,True,True,False,Dimensity 8500 Ultra,8.0,3.4,12.0,256.0,7540.0,100.0,True,6.59,1268 x 2756 ,120.0, Punch Hole,50.0,20.0,2,1.0,False,,Android,16.0
+realme,Realme P4R 5G (6GB RAM + 128GB),20999,57.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,8000.0,45.0,True,6.81,720 x 1570 ,144.0, Punch Hole,50.0,8.0,1,1.0,False,,Android,16.0
+oppo,OPPO Find X9 Ultra,169999,,True,True,True,True,True,Snapdragon 8 Elite Gen5,8.0,4.6,12.0,512.0,7050.0,100.0,True,6.82,1440 x 3168 ,144.0, Punch Hole,200.0,50.0,1,1.0,False,,Android,16.0
+oneplus,OnePlus Nord CE 6 Lite 5G (8GB RAM + 256GB),29999,66.0,True,True,True,False,False,Dimensity 7400 Apex,8.0,2.6,8.0,256.0,7000.0,45.0,True,6.72,1080 x 2400 ,144.0, Punch Hole,50.0,8.0,2,1.0,True,2048.0,Android,16.0
+vivo,Vivo T5 Pro 5G (8GB RAM + 256GB),39999,74.0,True,True,True,False,False,Snapdragon 7s Gen4,8.0,2.7,8.0,256.0,9020.0,90.0,True,6.83,1260 x 2800 ,144.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,16.0
+iqoo,iQOO Z11 Lite 5G (6GB RAM + 256GB),24499,58.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,256.0,6500.0,44.0,True,6.74,720 x 1600 ,120.0, Water Drop Notch,50.0,5.0,2,1.0,True,2048.0,Android,16.0
+iqoo,iQOO Z11x 5G (8GB RAM + 256GB),30999,66.0,True,True,True,False,False,Dimensity 7400 Turbo,8.0,2.6,8.0,256.0,7200.0,44.0,True,6.76,1080 x 2344 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,16.0
+poco,Poco C85x,13833,53.0,True,True,False,False,False,Unisoc T8300,8.0,2.2,4.0,64.0,6300.0,15.0,True,6.9,720 x 1600 ,120.0, Punch Hole,32.0,8.0,1,1.0,True,2048.0,Android,16.0
+nothing,Nothing Phone 4a (8GB RAM + 256GB),38328,71.0,True,True,False,False,False,Snapdragon 7s Gen4,8.0,2.7,8.0,256.0,5400.0,50.0,True,6.78,1224 x 2720 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,16.0
+xiaomi,Xiaomi 17 Ultra,139998,,True,True,True,True,True,Snapdragon 8 Elite Gen 5,8.0,4.6,16.0,512.0,6000.0,90.0,True,6.9,1200 x 2608 ,120.0, Punch Hole,200.0,50.0,3,1.0,False,,Android,16.0
+realme,Realme Narzo Power 5G (8GB RAM +256GB),29998,75.0,True,True,True,False,False,Dimensity 7400 Ultra,8.0,2.6,8.0,256.0,10001.0,80.0,True,6.8,1280 x 2800 ,144.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,16.0
+iqoo,iQOO 15R (12GB RAM + 256GB),54999,,True,True,True,True,False,Snapdragon 8 Gen5,8.0,3.8,12.0,256.0,7600.0,100.0,True,6.59,1260 x 2750 ,144.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,16.0
+motorola,Motorola Edge 70 Max 5G (12GB RAM+ 256GB),59668,,True,True,False,True,True,Snapdragon 8 Gen5,8.0,3.8,12.0,256.0,7100.0,90.0,True,6.8,1440 x 3168 ,144.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,16.0
+samsung,Samsung Galaxy A07 5G (6GB RAM + 128GB),19499,57.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,6000.0,25.0,True,6.74,720 x 1600 ,120.0, Water Drop Notch,50.0,8.0,2,1.0,True,2048.0,Android,16.0
+xiaomi,Xiaomi Redmi Note 15 5G (256GB),28976,71.0,True,True,True,True,False,Snapdragon 6 Gen3,8.0,2.4,8.0,256.0,5520.0,45.0,True,6.77,1080 x 2392 ,120.0, Punch Hole,108.0,20.0,2,1.0,True,1024.0,Android,15.0
+realme,Realme C85 5G,16499,54.0,True,True,False,True,False,Dimensity 6300,8.0,2.4,4.0,128.0,7000.0,45.0,True,6.8,720 x 1570 ,144.0, Punch Hole,50.0,8.0,1,1.0,True,,Android,15.0
+oppo,Oppo F31 Pro Plus 5G,32999,70.0,True,True,False,False,False,Snapdragon 7 Gen3,8.0,2.63,8.0,256.0,7000.0,80.0,True,6.8,1280 x 2800 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,15.0
+oppo,Oppo F31 Pro 5G (8GB RAM + 256GB),27999,67.0,True,True,False,False,False,Dimensity 7300 Energy,8.0,2.5,8.0,256.0,7000.0,80.0,True,6.57,1080 x 2372 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,15.0
+realme,Realme 15T 5G,24999,66.0,True,True,True,False,False,Dimensity 6400 Max,8.0,2.5,8.0,128.0,7000.0,60.0,True,6.57,1080 x 2372 ,120.0, Punch Hole,50.0,50.0,2,1.0,True,2048.0,Android,15.0
+xiaomi,Xiaomi Redmi 15 5G (8GB RAM + 256GB),24999,62.0,True,True,True,False,False,Snapdragon 6s Gen3,8.0,2.3,8.0,256.0,7000.0,33.0,True,6.9,1080 x 2340 ,144.0, Punch Hole,50.0,8.0,2,1.0,True,1024.0,Android,15.0
+oppo,Oppo K13 Turbo,29999,68.0,True,True,True,False,False,Dimensity 8450,8.0,3.25,8.0,128.0,7000.0,80.0,True,6.8,1280 x 2800 ,120.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,15.0
+realme,Realme 15 Pro 5G,30880,72.0,True,True,False,False,False,Snapdragon 7 Gen4,8.0,2.8,8.0,128.0,7000.0,80.0,True,6.8,1280 x 2800 ,144.0, Punch Hole,50.0,50.0,2,1.0,False,,Android,15.0
+infinix,Infinix Hot 60 5G,17999,57.0,True,True,False,False,False,Dimensity 7020,8.0,2.2,6.0,128.0,5200.0,18.0,True,6.7,720 x 1600 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,2048.0,Android,15.0
+vivo,Vivo T4 Lite 5G,18799,52.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,6000.0,15.0,True,6.74,720 x 1600 ,90.0, Water Drop Notch,50.0,5.0,2,1.0,True,2048.0,Android,15.0
+infinix,Infinix Smart 8 HD,6699,,True,False,False,False,False,Unisoc T606,8.0,1.6,3.0,64.0,5000.0,10.0,True,6.6,720 x 1612 ,90.0, Punch Hole,13.0,8.0,2,1.0,True,2048.0,Android,13.0
+google,Google Pixel 8 5G,37799,66.0,True,True,False,True,False,Tensor G3,9.0,3.0,8.0,128.0,4575.0,30.0,True,6.2,1080 x 2400 ,120.0, Punch Hole,50.0,10.5,2,1.0,False,,Android,14.0
+google,Google Pixel 7A,27999,63.0,True,True,False,True,False,Tensor G2,8.0,2.85,8.0,128.0,4385.0,18.0,True,6.1,1080 x 2400 ,90.0, Punch Hole,64.0,13.0,2,1.0,False,,Android,13.0
+nothing,Nothing Phone 4(b),32199,67.0,True,True,False,False,False,Snapdragon 6 Gen4,8.0,2.3,8.0,128.0,6000.0,33.0,True,6.77,1080 x 2344 ,120.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,16.0
+oppo,OPPO Reno 16C 5G (8GB RAM + 256GB),48490,75.0,True,True,False,False,False,Dimensity 7300 Energy,8.0,2.5,8.0,256.0,7000.0,80.0,True,6.57,2372 x 1080 ,120.0, Punch Hole,50.0,50.0,3,1.0,True,,Android,16.0
+motorola,Motorola Moto G67 Power 5G (12GB RAM + 256GB),26886,63.0,True,True,False,False,False,Snapdragon 7s Gen2,8.0,2.4,12.0,256.0,7000.0,30.0,True,6.7,1080 x 2400 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,15.0
+vivo,Vivo X300 FE (12GB RAM + 512GB),96999,,True,True,True,True,True,Snapdragon 8 Gen5,8.0,3.8,12.0,512.0,6500.0,90.0,True,6.31,1216 x 2640 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,16.0
+lava,Lava Virat V1 4G,9999,,True,False,False,False,False,Unisoc 9863a,,,4.0,64.0,5000.0,10.0,True,6.75,720 x 1600 ,90.0, Punch Hole,13.0,5.0,2,1.0,True,256.0,Android,15.0
+samsung,Samsung Galaxy Z Fold 8 Ultra (16GB RAM + 1TB),259999,,True,True,False,True,True,Snapdragon 8 Elite Gen 5,8.0,4.74,16.0,1024.0,5000.0,45.0,True,8.0,2256 x 2504 ,120.0, Punch Hole,200.0,10.0,3,2.0,False,,Android,17.0
+xiaomi,Xiaomi Redmi Note 15 SE 5G (8GB RAM + 256GB),27999,67.0,True,True,True,False,False,Snapdragon 6 Gen3,8.0,2.4,8.0,256.0,5800.0,45.0,True,6.77,2392 x 1080 ,120.0, Punch Hole,50.0,20.0,2,1.0,True,1024.0,Android,15.0
+samsung,Samsung Galaxy S26 Ultra (16GB RAM + 1TB),189999,,True,True,False,True,True,Snapdragon 8 Elite Gen 5 for Galaxy,8.0,4.74,16.0,1024.0,5000.0,60.0,True,6.9,1440 x 3120 ,120.0, Punch Hole,200.0,12.0,4,1.0,False,,Android,16.0
+samsung,Samsung Galaxy S26 Ultra (12GB RAM + 512GB),159999,,True,True,False,True,True,Snapdragon 8 Elite Gen 5 for Galaxy,8.0,4.74,12.0,512.0,5000.0,60.0,True,6.9,1440 x 3120 ,120.0, Punch Hole,200.0,12.0,4,1.0,False,,Android,16.0
+realme,Realme P4 Power 5G (12GB RAM + 256GB),34999,75.0,True,True,True,False,False,Dimensity 7400 Ultra,8.0,2.6,12.0,256.0,10001.0,80.0,True,6.8,1280 x 2800 ,144.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,16.0
+oppo,Oppo Reno 15c,41999,68.0,True,True,True,False,False,Snapdragon 6 Gen1,8.0,2.2,8.0,256.0,7000.0,80.0,True,6.57,1080 x 2372 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,16.0
+xiaomi,Xiaomi Redmi Note 15 Pro 5G (8GB RAM + 256GB),33999,74.0,True,True,True,False,True,Dimensity 7400 Ultra,8.0,2.6,8.0,256.0,6580.0,45.0,True,6.83,1280 x 2772 ,120.0, Punch Hole,200.0,20.0,2,1.0,False,,Android,15.0
+realme,Realme Narzo 90x,19498,58.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,7000.0,60.0,True,6.8,720 x 1570 ,144.0, Punch Hole,50.0,8.0,2,1.0,True,2048.0,Android,15.0
+oppo,OPPO A6x 5G (6GB RAM + 128GB),22999,53.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,6500.0,45.0,True,6.75,720 x 1570 ,120.0, Punch Hole,13.0,5.0,1,1.0,True,,Android,15.0
+vivo,Vivo X300 (12GB RAM + 512GB),81999,,True,True,True,True,True,Dimensity 9500,8.0,4.21,12.0,512.0,6040.0,90.0,True,6.31,1216 x 2640 ,120.0, Punch Hole,200.0,50.0,3,1.0,False,,Android,16.0
+lava,Lava Agni 4 5G,26999,70.0,True,True,False,False,False,Dimensity 8350,8.0,3.35,8.0,256.0,5000.0,66.0,True,6.67,1220 x 2712 ,120.0, Punch Hole,50.0,50.0,2,1.0,False,,Android,15.0
+hmd,HMD Vibe 5G,9999,,True,True,False,False,False,Unisoc T760,8.0,,4.0,128.0,5000.0,18.0,True,6.67,720 x 1604 ,90.0, Punch Hole,50.0,8.0,2,1.0,False,,Android,15.0
+apple,Apple iPhone Air,97900,64.0,True,True,False,True,True,Apple A19 Pro,6.0,,8.0,256.0,3149.0,,True,6.5,1260 x 2736 ,60.0,,48.0,18.0,1,1.0,False,,iOS,26.0
+samsung,Samsung Galaxy A17 5G (8GB RAM + 256GB),27999,61.0,True,True,False,True,False,Exynos 1330,8.0,2.4,8.0,256.0,5000.0,25.0,True,6.7,1080 x 2340 ,90.0, Water Drop Notch,50.0,13.0,3,1.0,True,2048.0,Android,15.0
+realme,Realme 15 Pro 5G (12GB RAM + 256GB),33499,76.0,True,True,False,False,False,Snapdragon 7 Gen4,8.0,2.8,12.0,256.0,7000.0,80.0,True,6.8,1280 x 2800 ,144.0, Punch Hole,50.0,50.0,2,1.0,False,,Android,15.0
+poco,POCO C71,8999,,True,False,False,False,False,Unisoc T7250,8.0,1.8,4.0,64.0,5200.0,15.0,True,6.88,720 x 1640 ,120.0, Water Drop Notch,32.0,8.0,2,1.0,True,2048.0,Android,15.0
+samsung,Samsung Galaxy A26 5G,24999,64.0,True,True,False,True,False,Exynos 1380,8.0,2.4,8.0,128.0,5000.0,25.0,True,6.7,1080 x 2340 ,120.0, Water Drop Notch,50.0,13.0,3,1.0,True,2048.0,Android,15.0
+oppo,OPPO Reno 13 5G,41999,71.0,True,True,True,True,False,Dimensity 8350,8.0,3.35,8.0,128.0,5600.0,80.0,True,6.59,1256 x 2760 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,15.0
+google,Google Pixel 9,69690,75.0,True,True,False,True,True,Tensor G4,8.0,3.1,12.0,256.0,4700.0,27.0,True,6.3,1080 x 2424 ,120.0, Punch Hole,50.0,10.5,2,1.0,False,,Android,14.0
+xiaomi,Xiaomi Redmi 13 5G (8GB RAM + 128GB),20990,59.0,True,True,True,False,False,Snapdragon 4 Gen 2 AE,8.0,2.3,8.0,128.0,5030.0,33.0,True,6.79,1080 x 2460 ,120.0, Punch Hole,108.0,13.0,2,1.0,True,1024.0,Android,14.0
+samsung,Samsung Galaxy A35 5G (8GB RAM + 256GB),36999,64.0,True,True,False,True,False,Exynos 1380,8.0,2.4,8.0,256.0,5000.0,25.0,True,6.6,1080 x 2340 ,120.0, Punch Hole,50.0,13.0,3,1.0,True,1024.0,Android,14.0
+oppo,OPPO Reno 11,32899,70.0,True,True,True,True,False,Dimensity 7050,8.0,2.6,8.0,128.0,5000.0,67.0,True,6.7,1080 x 2412 ,120.0, Punch Hole,50.0,32.0,3,1.0,True,2048.0,Android,14.0
+xiaomi,Xiaomi Redmi Note 13 5G,26499,64.0,True,True,True,False,False,Dimensity 6080,8.0,2.4,6.0,128.0,5000.0,33.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,108.0,16.0,3,1.0,True,1024.0,Android,13.0
+oneplus,OnePlus 10 Pro 5G,39000,74.0,True,True,False,True,False,Snapdragon 8 Gen1,8.0,3.0,8.0,128.0,5000.0,80.0,True,6.7,1440 x 3216 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,12.0
+nothing,Nothing Phone 4b (8GB RAM + 256GB),35785,68.0,True,True,False,False,False,Snapdragon 6 Gen4,8.0,2.3,8.0,256.0,6000.0,33.0,True,6.77,1080 x 2344 ,120.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,16.0
+peace,Peace i17 Air,8499,,True,False,False,False,False,,,,4.0,128.0,5000.0,,False,6.56,1640 x 720 ,60.0,,20.0,8.0,1,1.0,True,128.0,Android,14.0
+samsung,Samsung Galaxy M47 5G (8GB RAM + 128 GB),29999,67.0,True,True,False,True,False,Snapdragon 6 Gen3,8.0,2.4,8.0,128.0,6000.0,45.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,True,1024.0,Android,16.0
+oppo,OPPO Reno 16 5G (12GB RAM + 256GB),67999,,True,True,True,False,False,Snapdragon 7 Gen4,8.0,2.8,12.0,256.0,6700.0,80.0,True,6.32,1216 x 2640 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,16.0
+oneplus,OnePlus Nord CE 6 Lite 5G (8GB RAM + 128GB),26999,64.0,True,True,True,False,False,Dimensity 7400 Apex,8.0,2.6,8.0,128.0,7000.0,45.0,True,6.72,1080 x 2400 ,144.0, Punch Hole,50.0,8.0,2,1.0,True,2048.0,Android,16.0
+oppo,OPPO F33 Pro 5G,36990,67.0,True,True,True,False,False,Dimensity 6360 MAX,8.0,2.4,8.0,128.0,7000.0,80.0,True,6.57,1080 x 2372 ,120.0, Punch Hole,50.0,50.0,2,1.0,True,,Android,16.0
+tecno,Tecno Spark 50 5G,18999,54.0,True,True,True,False,False,Dimensity 6400,8.0,2.5,4.0,128.0,6500.0,45.0,True,6.78,720 x 1576 ,120.0, Punch Hole,50.0,8.0,1,1.0,True,,Android,16.0
+poco,Poco X8 Pro Max 5G (12GB RAM + 512GB),49999,,True,True,True,False,False,Dimensity 9500s,8.0,3.73,12.0,512.0,9000.0,100.0,True,6.83,1280 x 2772 ,120.0, Punch Hole,50.0,20.0,2,1.0,False,,Android,16.0
+nothing,Nothing Phone (4a) Pro (12GB RAM + 256GB),52240,77.0,True,True,False,True,False,Snapdragon 7 Gen 4,8.0,2.8,12.0,256.0,5400.0,50.0,True,6.83,1260 x 2800 ,144.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,16.0
+realme,Realme C83 5G,15999,52.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,64.0,7000.0,15.0,True,6.8,720 x 1570 ,144.0, Punch Hole,13.0,5.0,1,1.0,True,2048.0,Android,16.0
+samsung,Samsung Galaxy S26 Plus,89499,,True,True,False,True,True,Exynos 2600,10.0,3.8,12.0,256.0,4900.0,45.0,True,6.7,1440 x 3120 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,16.0
+infinix,Infinix Note Edge 5G,24999,66.0,True,True,True,True,False,Dimensity 7100,8.0,2.4,6.0,128.0,6500.0,45.0,True,6.78,1208 x 2644 ,120.0, Punch Hole,50.0,13.0,2,1.0,False,,Android,16.0
+iqoo,iQOO 15R (12GB RAM + 512GB),61998,,True,True,True,True,False,Snapdragon 8 Gen5,8.0,3.8,12.0,512.0,7600.0,100.0,True,6.59,1260 x 2750 ,144.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,16.0
+tecno,Tecno Pova Curve 2,28299,63.0,True,True,True,False,False,Dimensity 7100,8.0,2.4,8.0,128.0,8000.0,45.0,True,6.78,1208 x 2644 ,144.0, Punch Hole,50.0,13.0,2,1.0,False,,Android,16.0
+realme,Realme 16 Pro Plus 5G,46499,79.0,True,True,True,True,False,Snapdragon 7 Gen4,8.0,2.8,8.0,128.0,7000.0,80.0,True,6.8,1280 x 2800 ,144.0, Punch Hole,200.0,50.0,3,1.0,False,,Android,16.0
+poco,Poco C85 5G,15120,57.0,True,True,False,True,False,Dimensity 6300,8.0,2.4,4.0,128.0,6000.0,33.0,True,6.9,720 x 1600 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,1024.0,Android,15.0
+samsung,Samsung Galaxy M17 5G (6GB RAM + 128GB),18999,55.0,True,True,False,True,False,Exynos 1330,8.0,2.4,6.0,128.0,5000.0,25.0,True,6.7,1080 x 2340 ,90.0, Water Drop Notch,50.0,13.0,3,1.0,True,2048.0,Android,15.0
+motorola,Motorola Moto G35 5G (8GB RAM + 128GB),18799,59.0,True,True,False,False,False,Unisoc T760,8.0,2.2,8.0,128.0,5000.0,18.0,True,6.72,1080 x 2400 ,120.0, Punch Hole,50.0,16.0,2,1.0,True,1024.0,Android,14.0
+vivo,Vivo Y31 Pro 5G (8GB RAM + 256GB),25499,58.0,True,True,True,False,False,Dimensity 7300,8.0,,8.0,256.0,6500.0,44.0,True,6.72,1080 x 2408 ,120.0, Punch Hole,50.0,8.0,2,1.0,False,,Android,15.0
+oppo,Oppo F31 Pro 5G (12GB RAM + 256GB),29999,68.0,True,True,False,False,False,Dimensity 7300 Energy,8.0,2.5,12.0,256.0,7000.0,80.0,True,6.57,1080 x 2372 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,15.0
+apple,Apple iPhone 17 (512GB),101900,77.0,True,True,False,True,True,Apple A19,6.0,,8.0,512.0,3692.0,,True,6.3,1206 x 2622 ,120.0, Small Notch,48.0,18.0,2,1.0,False,,iOS,26.0
+samsung,Samsung Galaxy S24 5G (Snapdragon +256GB),55999,72.0,True,True,False,True,True,Snapdragon 8 Gen3,8.0,3.3,8.0,256.0,4000.0,25.0,True,6.2,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,15.0
+realme,Realme P4 5G (8GB RAM + 128GB),25990,66.0,True,True,True,False,False,Dimensity 7400 Ultra,8.0,2.6,8.0,128.0,7000.0,80.0,True,6.77,1080 x 2392 ,144.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,15.0
+vivo,Vivo Y400 5G (8GB RAM + 256GB),27999,64.0,True,True,False,False,False,Snapdragon 4 Gen2,8.0,2.2,8.0,256.0,6000.0,90.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,15.0
+oneplus,OnePlus Nord CE 5 5G (8GB RAM + 256GB),36936,72.0,True,True,True,False,False,Dimensity 8350 Apex,8.0,3.35,8.0,256.0,7100.0,80.0,True,6.77,1080 x 2392 ,120.0, Punch Hole,50.0,16.0,2,1.0,True,1024.0,Android,15.0
+infinix,Infinix GT 30 Pro 5G (12GB RAM + 256GB),32999,76.0,True,True,True,True,False,Dimensity 8350 Ultimate,8.0,3.35,12.0,256.0,5500.0,45.0,True,6.78,1224 x 2720 ,144.0, Punch Hole,108.0,13.0,2,1.0,False,,Android,15.0
+realme,Realme GT 7 (12GB RAM + 256GB),42999,,True,True,True,True,False,Dimensity 9400e,8.0,3.4,12.0,256.0,7000.0,120.0,True,6.78,1264 x 2780 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,15.0
+realme,Realme GT 7 (12GB RAM + 512GB),46999,,True,True,True,True,False,Dimensity 9400e,8.0,3.4,12.0,512.0,7000.0,120.0,True,6.78,1264 x 2780 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,15.0
+samsung,Samsung Galaxy F56 5G,29299,64.0,True,True,False,False,False,Exynos 1480,8.0,2.7,8.0,128.0,5000.0,45.0,True,6.74,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,15.0
+realme,Realme 14 Pro Lite 5G,21999,63.0,True,True,False,False,False,Snapdragon 7s Gen 2,8.0,2.4,8.0,128.0,5200.0,45.0,True,6.7,1080 x 2412 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,14.0
+samsung,Samsung Galaxy A06 5G (4GB RAM + 128GB),12999,52.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,5000.0,25.0,True,6.7,720 x 1600 ,90.0, Water Drop Notch,50.0,8.0,2,1.0,True,1024.0,Android,15.0
+realme,Realme 14 Pro Plus (12GB RAM + 256GB),34999,70.0,True,True,False,False,False,Snapdragon 7s Gen3,8.0,2.5,12.0,256.0,6000.0,80.0,True,6.83,1272 x 2800 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,15.0
+oneplus,OnePlus 13 (16GB RAM+ 512GB),76999,,True,True,True,True,True,Snapdragon 8 Elite,8.0,4.32,16.0,512.0,6000.0,100.0,True,6.82,1440 x 3168 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,15.0
+samsung,Samsung Galaxy S24 FE (256GB),45999,71.0,True,True,False,True,True,Exynos 2400e,10.0,3.11,8.0,256.0,4700.0,25.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,10.0,3,1.0,False,,Android,14.0
+vivo,Vivo V40 Pro,49999,75.0,True,True,False,False,False,Dimensity 9200 Plus,8.0,3.35,8.0,256.0,5500.0,80.0,True,6.78,1260 x 2800 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,14.0
+oppo,Oppo F27 Pro Plus 5G,34999,64.0,True,True,False,False,False,Dimensity 7050,8.0,2.6,8.0,256.0,5000.0,67.0,True,6.7,1080 x 2412 ,120.0, Punch Hole,64.0,8.0,2,1.0,False,,Android,14.0
+samsung,Samsung Galaxy F55 5G,24999,64.0,True,True,False,True,False,Snapdragon 7 Gen1,8.0,2.4,8.0,128.0,5000.0,45.0,True,6.7,1080 x 2400 ,120.0, Punch Hole,50.0,50.0,3,1.0,True,1024.0,Android,14.0
+infinix,Infinix Smart 8,7299,,True,False,False,False,False,Helio G36,8.0,2.2,4.0,64.0,5000.0,10.0,True,6.6,720 x 1612 ,90.0, Punch Hole,50.0,8.0,2,1.0,True,2048.0,Android,13.0
+samsung,Samsung Galaxy S24 Ultra (12GB RAM + 512GB),98999,,True,True,False,True,True,Snapdragon 8 Gen3,8.0,3.3,12.0,512.0,5000.0,45.0,True,6.8,1440 x 3120 ,120.0, Punch Hole,200.0,12.0,4,1.0,False,,Android,14.0
+realme,Realme Narzo 100x 5G (6GB RAM + 256GB),23999,61.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,256.0,8000.0,45.0,True,6.81,720 x 1570 ,144.0, Punch Hole,50.0,8.0,2,1.0,True,,Android,16.0
+samsung,Samsung Galaxy S23 FE 5G,44990,72.0,True,True,False,True,False,Exynos 2200,8.0,2.8,8.0,128.0,4500.0,25.0,True,6.4,1080 x 2340 ,120.0, Punch Hole,50.0,10.0,3,1.0,False,,Android,13.0
+vivo,Vivo T5 Lite 5G (6GB RAM + 256GB),24999,58.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,256.0,6500.0,44.0,True,6.74,720 x 1600 ,120.0, Water Drop Notch,50.0,5.0,2,1.0,True,2048.0,Android,16.0
+infinix,Infinix Note 30 5G (8GB RAM + 256GB),15999,62.0,True,True,False,True,False,Dimensity 6080,8.0,2.4,8.0,256.0,5000.0,45.0,True,6.78,1080 x 2460 ,120.0, Punch Hole,108.0,16.0,3,1.0,True,2048.0,Android,13.0
+google,Google Pixel 6,25499,64.0,True,True,False,True,False,Tensor ,8.0,2.8,8.0,128.0,4614.0,30.0,True,6.4,1080 x 2400 ,90.0, Punch Hole,50.0,8.0,2,1.0,False,,Android,12.0
+realme,Realme GT 2 Pro 5G (12GB RAM + 256GB),27990,70.0,True,True,False,True,False,Snapdragon 8 Gen1,8.0,3.0,12.0,256.0,5000.0,65.0,True,6.7,1440 x 3216 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,12.0
+iqoo,iQOO Z11 Lite 5G (6GB RAM + 128GB),21499,57.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,6500.0,44.0,True,6.74,720 x 1600 ,120.0, Water Drop Notch,50.0,5.0,2,1.0,True,2048.0,Android,16.0
+oppo,OPPO Reno 16C 5G (12GB RAM + 256GB),55999,77.0,True,True,False,False,False,Dimensity 7300 Energy,8.0,2.5,12.0,256.0,7000.0,80.0,True,6.57,2372 x 1080 ,120.0, Punch Hole,50.0,50.0,3,1.0,True,,Android,16.0
+ai+,Ai+ Nova 2 Pro 5G (8GB RAM + 128GB),16999,57.0,True,True,False,False,False,Dimensity 7100,8.0,2.4,8.0,128.0,6000.0,18.0,True,6.9,2340 x 1080 ,144.0, Punch Hole,48.0,13.0,2,1.0,True,2048.0,Android,16.0
+oneplus,OnePlus 15R (16GB RAM + 512GB),66998,,True,True,True,True,False,Snapdragon 8 Gen5,8.0,3.8,16.0,512.0,7400.0,80.0,True,6.83,1272 x 2800 ,165.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,16.0
+vivo,Vivo Y21 5G (4GB RAM + 64GB),18999,55.0,True,True,True,True,False,Dimensity 6300,8.0,2.4,4.0,64.0,6500.0,44.0,True,6.74,720 x 1600 ,120.0, Water Drop Notch,50.0,5.0,2,1.0,True,,Android,16.0
+oppo,Oppo Find X9s,79999,,True,True,True,True,True,Dimensity 9500s,8.0,3.73,12.0,256.0,7025.0,80.0,True,6.59,1216 x 2640 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,16.0
+vivo,Vivo Y31 5G (6GB RAM + 256GB),26999,61.0,True,True,False,False,False,Snapdragon 4 Gen2,8.0,2.2,6.0,256.0,6500.0,44.0,True,6.68,720 x 1608 ,120.0, Water Drop Notch,50.0,8.0,1,1.0,True,,Android,15.0
+ai+,Ai+ Nova 2 Ultra 5G (8GB RAM + 128GB),19999,61.0,True,True,False,False,False,Dimensity 7400,8.0,2.6,8.0,128.0,6000.0,,True,6.78,2772 x 1272 ,120.0, Punch Hole,50.0,13.0,2,1.0,True,1024.0,Android,16.0
+xiaomi,Xiaomi Redmi 15A 5G (6GB RAM + 128GB),18690,59.0,True,True,True,False,False,Unisoc T8300,8.0,2.2,6.0,128.0,6300.0,33.0,True,6.9,720 x 1600 ,120.0, Punch Hole,32.0,8.0,1,1.0,True,1024.0,Android,16.0
+vivo,Vivo Y21 5G (8GB RAM + 128GB),22999,59.0,True,True,True,True,False,Dimensity 6300,8.0,2.4,8.0,128.0,6500.0,44.0,True,6.74,720 x 1600 ,120.0, Water Drop Notch,50.0,5.0,2,1.0,True,,Android,16.0
+vivo,Vivo Y11 5G (4GB RAM + 128GB),18991,50.0,True,True,True,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,6500.0,15.0,True,6.74,720 x 1600 ,120.0, Water Drop Notch,13.0,5.0,2,1.0,True,2048.0,Android,16.0
+poco,Poco X8 Pro 5G (12GB RAM + 256GB),39999,77.0,True,True,True,False,False,Dimensity 8500 Ultra,8.0,3.4,12.0,256.0,6500.0,100.0,True,6.59,2756 x 1268 ,120.0, Punch Hole,50.0,20.0,2,1.0,False,,Android,16.0
+oppo,OPPO K14 5G (8GB RAM + 256GB),27699,63.0,True,True,True,True,False,Dimensity 6300,8.0,2.4,8.0,256.0,7000.0,45.0,True,6.75,720 x 1570 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,,Android,15.0
+nothing,Nothing Phone 4a (12GB RAM + 256GB),41279,74.0,True,True,False,False,False,Snapdragon 7s Gen4,8.0,2.7,12.0,256.0,5400.0,50.0,True,6.78,1224 x 2720 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,16.0
+vivo,Vivo Y51 Pro 5G (256GB),30999,62.0,True,True,True,False,False,Dimensity 7360 Turbo,8.0,2.5,8.0,256.0,7200.0,44.0,True,6.75,720 x 1570 ,120.0, Punch Hole,50.0,8.0,2,1.0,False,,Android,16.0
+oppo,Oppo Reno 15 Pro Mini (12GB RAM + 512GB),64999,,True,True,True,False,False,Dimensity 8450,8.0,3.25,12.0,512.0,6200.0,80.0,True,6.32,1216 x 2640 ,120.0, Punch Hole,200.0,50.0,3,1.0,False,,Android,16.0
+motorola,Motorola Moto G06 Power,12649,,True,False,False,False,False,Helio G81,8.0,2.0,4.0,64.0,7000.0,,False,6.88,720 x 1640 ,120.0, Water Drop Notch,50.0,8.0,1,1.0,True,1024.0,Android,15.0
+samsung,Samsung Galaxy A07 4G,10999,,True,False,False,False,False,Helio G99,8.0,2.2,4.0,64.0,5000.0,25.0,True,6.7,720 x 1600 ,90.0, Water Drop Notch,50.0,8.0,2,1.0,True,,Android,15.0
+samsung,Samsung Galaxy S25 FE (8GB RAM + 512GB),63999,77.0,True,True,False,True,True,Exynos 2400,10.0,3.2,8.0,512.0,4900.0,45.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,16.0
+samsung,Samsung Galaxy F07,10949,,True,False,False,False,False,Helio G99,8.0,2.2,4.0,64.0,5000.0,25.0,True,6.7,720 x 1600 ,60.0,,50.0,8.0,2,1.0,True,,Android,15.0
+apple,Apple iPhone 17 Pro Max (512GB),161390,,True,True,False,True,True,Apple A19 Pro,6.0,,12.0,512.0,4832.0,,True,6.9,1320 x 2868 ,120.0, Dynamic Island,48.0,18.0,3,1.0,False,,iOS,26.0
+apple,Apple iPhone 17 Pro Max (2TB),199900,,True,True,False,True,True,Apple A19 Pro,6.0,,12.0,2048.0,4832.0,,True,6.9,1320 x 2868 ,120.0, Dynamic Island,48.0,18.0,3,1.0,False,,iOS,26.0
+samsung,Samsung Galaxy F17 5G (6GB RAM + 128GB),20820,57.0,True,True,False,True,False,Exynos 1330,8.0,2.4,6.0,128.0,5000.0,25.0,True,6.7,1080 x 2340 ,90.0, Water Drop Notch,50.0,13.0,3,1.0,True,2048.0,Android,15.0
+realme,Realme P4 Pro 5G (12GB RAM + 256GB),32749,74.0,True,True,True,False,False,Snapdragon 7 Gen 4,8.0,,12.0,256.0,7000.0,80.0,True,6.8,1280 x 2800 ,144.0, Punch Hole,50.0,50.0,2,1.0,False,,Android,15.0
+realme,Realme P4 5G (8GB RAM + 256GB),29999,67.0,True,True,True,False,False,Dimensity 7400 Ultra,8.0,2.6,8.0,256.0,7000.0,80.0,True,6.77,1080 x 2392 ,144.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,15.0
+infinix,Infinix GT 30 5G (8GB RAM+ 256GB),23999,66.0,True,True,True,False,False,Dimensity 7400,8.0,2.6,8.0,256.0,5500.0,45.0,True,6.78,1224 x 2720 ,144.0, Punch Hole,64.0,13.0,2,1.0,False,,Android,15.0
+samsung,Samsung Galaxy M36 5G (8GB RAM + 128GB),22858,59.0,True,True,False,False,False,Exynos 1380,8.0,2.4,8.0,128.0,5000.0,25.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,13.0,3,1.0,True,,Android,15.0
+oppo,OPPO Reno 14 5G (12GB RAM + 256GB),43999,76.0,True,True,True,False,False,Dimensity 8350,8.0,3.35,12.0,256.0,6000.0,80.0,True,6.59,1256 x 2760 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,15.0
+iqoo,iQOO Z10 Lite,18999,52.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,6000.0,15.0,True,6.74,720 x 1600 ,90.0,,50.0,5.0,2,1.0,False,,Android,15.0
+motorola,Motorola Edge 60 5G,31966,75.0,True,True,False,True,False,Dimensity 7400,8.0,2.6,12.0,256.0,5500.0,68.0,True,6.7,1220 x 2712 ,120.0, Punch Hole,50.0,50.0,3,1.0,True,1024.0,Android,15.0
+iqoo,iQOO Z10x,23449,57.0,True,True,True,False,False,Dimensity 7300,8.0,2.5,6.0,128.0,6500.0,44.0,True,6.72,1080 x 2408 ,120.0, Punch Hole,50.0,8.0,2,1.0,False,,Android,15.0
+oppo,Oppo F29 Pro 5G,26999,63.0,True,True,False,False,False,Dimensity 7300,8.0,2.5,8.0,128.0,6000.0,80.0,True,6.7,1080 x 2412 ,120.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,14.0
+samsung,Samsung Galaxy M06 5G,13498,,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,5000.0,25.0,True,6.74,720 x 1600 ,90.0, Water Drop Notch,50.0,8.0,2,1.0,True,1536.0,Android,15.0
+samsung,Samsung Galaxy A06 5G,13880,52.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,64.0,5000.0,25.0,True,6.7,720 x 1600 ,90.0, Water Drop Notch,50.0,8.0,2,1.0,True,1024.0,Android,15.0
+xiaomi,Xiaomi Redmi Note 14 Pro Plus (8GB RAM + 256GB),30999,71.0,True,True,True,False,False,Snapdragon 7s Gen3,8.0,2.5,8.0,256.0,6200.0,90.0,True,6.67,1220 x 2712 ,120.0, Punch Hole,50.0,20.0,3,1.0,False,,Android,14.0
+vivo,Vivo X200 5G,65999,,True,True,True,True,False,Dimensity 9400,8.0,3.63,12.0,256.0,5800.0,90.0,True,6.67,1260 x 2800 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,15.0
+apple,Apple iPhone 16 Plus (256GB),89900,70.0,True,True,False,True,True,Bionic A18,6.0,4.04,,256.0,4674.0,,True,6.7,1290 x 2796 ,60.0,,48.0,12.0,2,1.0,False,,iOS,18.0
+samsung,Samsung Galaxy M35 5G,16999,61.0,True,True,False,True,False,Exynos 1380,8.0,2.4,6.0,128.0,6000.0,25.0,True,6.6,1080 x 2340 ,120.0, Punch Hole,50.0,13.0,3,1.0,True,1024.0,Android,14.0
+oppo,OPPO Reno 12 Pro 5G (12GB RAM + 512GB),37078,75.0,True,True,True,True,False,Dimensity 7300 Energy,8.0,2.5,12.0,512.0,5000.0,80.0,True,6.7,1080 x 2412 ,120.0, Punch Hole,50.0,50.0,3,1.0,True,,Android,14.0
+motorola,Motorola Moto G04s,9999,,True,False,False,False,False,Unisoc T606,8.0,1.6,4.0,64.0,5000.0,15.0,True,6.6,720 x 1612 ,90.0, Punch Hole,50.0,5.0,1,1.0,True,1024.0,Android,14.0
+tecno,Tecno Camon 30 Premier 5G,34999,72.0,True,True,True,True,False,Dimensity 8200,8.0,3.1,12.0,512.0,5000.0,70.0,True,6.77,1264 x 2780 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,14.0
+samsung,Samsung Galaxy A55 5G,39999,64.0,True,True,False,True,True,Exynos 1480,8.0,2.7,8.0,128.0,5000.0,25.0,True,6.6,1080 x 2340 ,120.0, Punch Hole,50.0,32.0,3,1.0,True,1024.0,Android,14.0
+oneplus,OnePlus 12 5G,52999,79.0,True,True,True,True,True,Snapdragon 8 Gen3,8.0,3.3,12.0,256.0,5400.0,100.0,True,6.82,1440 x 3168 ,120.0, Punch Hole,64.0,32.0,3,1.0,False,,Android,14.0
+iqoo,iQOO 12 5G (16GB RAM + 512GB),50999,79.0,True,True,True,True,False,Snapdragon 8 Gen3,8.0,3.3,16.0,512.0,5000.0,120.0,True,6.78,1260 x 2800 ,144.0, Punch Hole,64.0,16.0,3,1.0,False,,Android,14.0
+motorola,Motorola Moto G54 5G (12GB RAM +256GB),21999,62.0,True,True,False,False,False,Dimensity 7020,8.0,2.2,12.0,256.0,6000.0,33.0,True,6.5,1080 x 2400 ,120.0, Punch Hole,50.0,16.0,2,1.0,True,1024.0,Android,13.0
+oneplus,OnePlus Nord 3 5G,29999,67.0,True,True,True,True,False,Dimensity 9000,8.0,3.05,8.0,128.0,5000.0,80.0,True,6.74,1240 x 2772 ,120.0, Punch Hole,50.0,16.0,3,1.0,False,,Android,13.0
+samsung,Samsung Galaxy S23 5G,51999,74.0,True,True,False,True,False,Snapdragon 8 Gen 2,8.0,3.36,8.0,128.0,3900.0,25.0,True,6.1,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,13.0
+xiaomi,Xiaomi Redmi K50i 5G,20599,63.0,True,True,True,False,False,Dimensity  8100,8.0,2.85,6.0,128.0,5080.0,67.0,True,6.6,1080 x 2460 ,144.0, Punch Hole,64.0,16.0,3,1.0,False,,Android,12.0
+google,Google Pixel 6A,22999,,True,True,False,True,True,Tensor ,8.0,,6.0,128.0,4410.0,,True,6.14,1080 x 2400 ,60.0,,12.2,8.0,2,1.0,False,,Android,12.0
+samsung,Samsung Galaxy S22 Ultra 5G,76739,,True,True,False,True,False,Snapdragon 8 Gen1,8.0,3.0,12.0,256.0,5000.0,45.0,True,6.8,1440 x 3080 ,120.0, Punch Hole,108.0,40.0,4,1.0,False,,Android,12.0
+samsung,Samsung Galaxy S21 FE 5G,49999,68.0,True,True,False,True,False,Exynos 2100,8.0,2.9,8.0,128.0,4500.0,25.0,True,6.4,1080 x 2340 ,120.0, Punch Hole,12.0,32.0,3,1.0,False,,Android,12.0
+realme,Realme C2,6999,,True,False,False,False,False,Helio P22,8.0,2.0,2.0,16.0,4000.0,,False,6.1,1560 x 720 ,60.0,,13.0,5.0,2,1.0,True,256.0,Android,9.0
+ai+,Ai+ Nova 2 5G (4GB RAM + 128GB),13999,53.0,True,True,False,False,False,Unisoc T8200,8.0,2.3,4.0,128.0,6000.0,18.0,True,6.74,720 x 1600 ,120.0, Punch Hole,50.0,8.0,1,1.0,True,1024.0,Android,16.0
+tecno,Tecno Pova 8 5G,29999,63.0,True,True,True,True,False,Dimensity 7100,8.0,2.4,6.0,128.0,8000.0,,True,6.76,1080 x 2344 ,144.0, Punch Hole,50.0,13.0,2,1.0,True,1024.0,Android,16.0
+lava,Lava Shark 2 5G,11999,,True,True,False,False,False,Unisoc T8200,8.0,,4.0,64.0,6000.0,18.0,True,6.75,720 x 1600 ,120.0, Punch Hole,13.0,5.0,2,1.0,True,1024.0,Android,16.0
+vivo,Vivo Y21 5G (6GB RAM + 128GB),23991,59.0,True,True,True,True,False,Dimensity 6300,8.0,2.4,6.0,128.0,6500.0,44.0,True,6.74,720 x 1600 ,120.0, Water Drop Notch,50.0,5.0,2,1.0,True,,Android,16.0
+realme,Realme Narzo 100 Lite,15499,50.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,64.0,7000.0,15.0,True,6.8,720 x 1570 ,144.0, Water Drop Notch,13.0,5.0,2,1.0,True,2048.0,Android,16.0
+vivo,Vivo Y05,14999,,True,False,False,False,False,Unisoc T7225,8.0,2.0,4.0,64.0,6500.0,15.0,True,6.74,720 x 1600 ,120.0, Water Drop Notch,8.0,5.0,1,1.0,True,2048.0,Android,16.0
+xiaomi,Xiaomi Redmi A7 Pro 5G (4GB RAM + 128GB),15499,54.0,True,True,False,False,False,Unisoc T8300,8.0,2.2,4.0,128.0,6300.0,15.0,True,6.9,720 x 1600 ,120.0, Water Drop Notch,32.0,8.0,2,1.0,True,2048.0,Android,16.0
+ai+,Ai+ Nova 2 5G (6GB RAM + 128GB),14999,54.0,True,True,False,False,False,Unisoc T8200,8.0,2.3,6.0,128.0,6000.0,18.0,True,6.74,720 x 1600 ,120.0, Punch Hole,50.0,8.0,1,1.0,True,1024.0,Android,16.0
+samsung,Samsung Galaxy A37 5G (8GB RAM + 256 GB),38789,67.0,True,True,False,True,False,Exynos 1480,8.0,2.7,8.0,256.0,5000.0,45.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,16.0
+samsung,Samsung Galaxy A57 (12GB RAM + 256GB),53499,75.0,True,True,False,True,True,Exynos 1680,8.0,2.9,12.0,256.0,5000.0,45.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,16.0
+realme,Realme P4 Lite 5G (4GB RAM + 128GB),17240,50.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,7000.0,15.0,True,6.81,720 x 1570 ,144.0, Punch Hole,13.0,5.0,1,1.0,True,,Android,16.0
+poco,Poco X8 Pro Iron Man Edition,41999,77.0,True,True,True,False,False,Dimensity 8500 Ultra,8.0,3.4,12.0,256.0,6500.0,100.0,True,6.59,2756 x 1268 ,120.0, Punch Hole,50.0,20.0,2,1.0,False,,Android,16.0
+oppo,Oppo A6s 5G,20447,54.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,6500.0,45.0,True,6.75,720 x 1570 ,120.0, Punch Hole,50.0,5.0,2,1.0,True,,Android,15.0
+iqoo,iQOO Z11x 5G (8GB RAM + 128GB),27999,66.0,True,True,True,False,False,Dimensity 7400 Turbo,8.0,2.6,8.0,128.0,7200.0,44.0,True,6.76,1080 x 2344 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,16.0
+poco,Poco C85x 5G (4GB RAM + 128GB),15124,53.0,True,True,False,False,False,Unisoc T8300,8.0,2.2,4.0,128.0,6300.0,15.0,True,6.9,720 x 1600 ,120.0, Punch Hole,32.0,8.0,1,1.0,True,2048.0,Android,16.0
+nothing,Nothing Phone (4a) Pro (8GB RAM + 256GB),48785,76.0,True,True,False,True,False,Snapdragon 7 Gen 4,8.0,2.8,8.0,256.0,5400.0,50.0,True,6.83,1260 x 2800 ,144.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,16.0
+realme,Realme Narzo Power 5G,27998,74.0,True,True,True,False,False,Dimensity 7400 Ultra,8.0,2.6,8.0,128.0,10001.0,80.0,True,6.8,1280 x 2800 ,144.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,16.0
+xiaomi,Xiaomi Redmi Note 15 Pro Plus (12GB RAM + 512GB),47998,,True,True,True,True,True,Snapdragon 7s Gen4,8.0,2.7,12.0,512.0,6500.0,100.0,True,6.83,1280 x 2772 ,120.0, Punch Hole,200.0,32.0,2,1.0,False,,Android,15.0
+oppo,Oppo A6 5G (6GB RAM + 128GB),25999,59.0,True,True,False,True,False,Dimensity 6300,8.0,2.4,6.0,128.0,7000.0,45.0,True,6.75,720 x 1570 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,,Android,15.0
+realme,Realme 16 Pro 5G (8GB RAM + 256GB),41836,79.0,True,True,False,False,False,Dimensity 7300 Max,8.0,2.5,8.0,256.0,7000.0,80.0,True,6.78,1272 x 2772 ,144.0, Punch Hole,200.0,50.0,2,1.0,False,,Android,16.0
+oppo,Oppo A6 Pro 5G (8GB+256GB),28999,63.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,8.0,256.0,7000.0,80.0,True,6.75,720 x 1570 ,120.0, Punch Hole,50.0,16.0,2,1.0,True,,Android,15.0
+xiaomi,Xiaomi Redmi 15C 5G (6GB RAM + 128GB),18456,55.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,6000.0,33.0,True,6.9,720 x 1600 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,1024.0,Android,15.0
+oppo,OPPO A6x 5G (4GB RAM + 128GB),19999,52.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,6500.0,45.0,True,6.75,720 x 1570 ,120.0, Punch Hole,13.0,5.0,1,1.0,True,,Android,15.0
+samsung,Samsung Galaxy M17 5G (8GB RAM + 128GB),20999,57.0,True,True,False,True,False,Exynos 1330,8.0,2.4,8.0,128.0,5000.0,25.0,True,6.7,1080 x 2340 ,90.0, Water Drop Notch,50.0,13.0,3,1.0,True,2048.0,Android,15.0
+xiaomi,Xiaomi Redmi 15 5G (8GB RAM + 128GB),23498,62.0,True,True,True,False,False,Snapdragon 6s Gen3,8.0,2.3,8.0,128.0,7000.0,33.0,True,6.9,1080 x 2340 ,144.0, Punch Hole,50.0,8.0,2,1.0,True,1024.0,Android,15.0
+apple,Apple iPhone 17 Pro Max (1TB),179900,,True,True,False,True,True,Apple A19 Pro,6.0,,12.0,1024.0,4832.0,,True,6.9,1320 x 2868 ,120.0, Dynamic Island,48.0,18.0,3,1.0,False,,iOS,26.0
+apple,Apple iPhone 17 Pro (512GB),146900,75.0,True,True,False,True,True,Apple A19 Pro,6.0,,12.0,512.0,3988.0,,True,6.3,1206 x 2622 ,120.0, Dynamic Island,48.0,18.0,3,1.0,False,,iOS,26.0
+realme,Realme 15 5G,29999,64.0,True,True,False,False,False,Dimensity 7300 Plus,8.0,,8.0,128.0,7000.0,80.0,True,6.8,1280 x 2800 ,144.0, Punch Hole,50.0,50.0,2,1.0,False,,Android,15.0
+ai+,Ai+ Pulse (6GB RAM +128GB),9999,,True,False,False,False,False,Unisoc T615,8.0,1.8,6.0,128.0,5000.0,10.0,True,6.75,720 x 1600 ,90.0, Water Drop Notch,50.0,5.0,1,1.0,True,1024.0,Android,15.0
+samsung,Samsung Galaxy Z Fold 7,147999,,True,True,False,True,True,Snapdragon 8 Elite for Galaxy,8.0,4.47,12.0,256.0,4400.0,25.0,True,8.0,1968 x 2184 ,120.0, Punch Hole,200.0,10.0,3,2.0,False,,Android,16.0
+oppo,OPPO Reno 14 5G (12GB RAM + 512GB),47999,79.0,True,True,True,False,False,Dimensity 8350,8.0,3.35,12.0,512.0,6000.0,80.0,True,6.59,1256 x 2760 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,15.0
+oppo,OPPO K13x 5G,17999,54.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,6000.0,45.0,True,6.67,720 x 1604 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,2048.0,Android,15.0
+oneplus,OnePlus 13s (12GB RAM + 512GB),56999,,True,True,True,True,False,Snapdragon 8 Elite,8.0,4.32,12.0,512.0,5850.0,80.0,True,6.32,1216 x 2640 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,15.0
+samsung,Samsung Galaxy S25 Edge (12GB RAM + 512GB),81990,,True,True,False,True,True,Snapdragon 8 Elite,8.0,4.47,12.0,512.0,3900.0,25.0,True,6.7,1440 x 3120 ,120.0, Punch Hole,200.0,12.0,2,1.0,False,,Android,15.0
+oppo,Oppo A5 Pro 5G (8GB RAM + 256GB),20999,59.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,8.0,256.0,5800.0,45.0,True,6.67,720 x 1604 ,120.0, Punch Hole,50.0,8.0,2,1.0,False,,Android,15.0
+iqoo,iQOO Z10x 5G (8GB RAM + 256GB),29981,59.0,True,True,True,False,False,Dimensity 7300,8.0,2.5,8.0,256.0,6500.0,44.0,True,6.72,1080 x 2408 ,120.0, Punch Hole,50.0,8.0,2,1.0,False,,Android,15.0
+nothing,Nothing Phone 3a Pro (12GB RAM + 256GB),34999,68.0,True,True,False,True,False,Snapdragon 7s Gen 3,8.0,2.5,12.0,256.0,5000.0,50.0,True,6.77,1080 x 2392 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,15.0
+samsung,Samsung Galaxy A56 5G (12GB RAM + 256GB),45999,68.0,True,True,False,True,True,Exynos 1580,8.0,2.9,12.0,256.0,5000.0,45.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,15.0
+realme,Realme P3 Pro 5G (8GB RAM +256GB),30590,64.0,True,True,False,False,False,Snapdragon 7s Gen3,8.0,2.5,8.0,256.0,6000.0,80.0,True,6.83,1272 x 2800 ,120.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,15.0
+apple,Apple iPhone 16e,56490,63.0,True,True,False,True,True,Bionic A18,6.0,4.04,8.0,128.0,4005.0,,True,6.1,1170 x 2532 ,60.0,,48.0,12.0,1,1.0,False,,iOS,18.0
+oppo,OPPO Reno 13 Pro 5G (12GB RAM + 512GB),47059,,True,True,True,True,False,Dimensity 8350,8.0,3.35,12.0,512.0,5800.0,80.0,True,6.83,1272 x 2800 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,15.0
+xiaomi,Xiaomi Redmi Note 14 Pro (8GB RAM + 256GB),25780,63.0,True,True,True,False,False,Dimensity 7300 Ultra,8.0,2.5,8.0,256.0,5500.0,45.0,True,6.67,1220 x 2712 ,120.0, Punch Hole,50.0,20.0,3,1.0,False,,Android,14.0
+motorola,Motorola Edge 50 Pro (12GB RAM + 256GB),32990,75.0,True,True,False,True,False,Snapdragon 7 Gen3,8.0,2.63,12.0,256.0,4500.0,125.0,True,6.7,1220 x 2712 ,144.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,14.0
+samsung,Samsung Galaxy M15 5G,15999,54.0,True,True,False,False,False,Dimensity 6100 Plus,8.0,2.2,4.0,128.0,6000.0,25.0,True,6.45,1080 x 2340 ,90.0, Water Drop Notch,50.0,13.0,3,1.0,True,1024.0,Android,14.0
+motorola,Motorola Moto G04 (8 GB RAM + 128GB),10999,,True,False,False,False,False,Unisoc T606,8.0,1.6,8.0,128.0,5000.0,15.0,True,6.56,720 x 1600 ,90.0, Punch Hole,16.0,5.0,1,1.0,True,1024.0,Android,14.0
+oppo,Oppo F25 Pro 5G,28999,66.0,True,True,False,False,False,Dimensity 7050,8.0,2.6,8.0,128.0,5000.0,67.0,True,6.7,1080 x 2412 ,120.0, Punch Hole,64.0,32.0,3,1.0,True,2048.0,Android,14.0
+lava,Lava O1,6999,,True,False,False,False,False,Unisoc T606,8.0,2.0,4.0,64.0,5000.0,18.0,True,6.56,1600 x 720 ,90.0, Water Drop Notch,13.0,5.0,2,1.0,True,256.0,Android,13.0
+lava,Lava Blaze Pro 5G,12998,53.0,True,True,False,False,False,Dimensity 6020,8.0,2.2,8.0,128.0,5000.0,33.0,True,6.78,1080 x 2460 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,1024.0,Android,13.0
+motorola,Motorola Moto G54 5G,17999,59.0,True,True,False,False,False,Dimensity 7020,8.0,2.2,8.0,128.0,6000.0,33.0,True,6.5,1080 x 2400 ,120.0, Punch Hole,50.0,16.0,2,1.0,True,1024.0,Android,13.0
+oppo,OPPO Reno 10,32990,67.0,True,True,True,True,False,Dimensity 7050,8.0,2.6,8.0,256.0,5000.0,67.0,True,6.7,1080 x 2412 ,120.0, Punch Hole,64.0,32.0,3,1.0,True,,Android,13.0
+vivo,Vivo T2x 5G (6GB RAM + 128GB),23990,50.0,True,True,False,False,False,Dimensity 6020,8.0,2.2,6.0,128.0,5000.0,18.0,True,6.58,1080 x 2408 ,60.0,,50.0,8.0,2,1.0,True,1024.0,Android,13.0
+samsung,Samsung Galaxy A54 5G,39999,70.0,True,True,False,True,False,Exynos 1380,8.0,2.4,8.0,128.0,5000.0,25.0,True,6.4,1080 x 2340 ,120.0, Punch Hole,50.0,32.0,3,1.0,True,1024.0,Android,13.0
+samsung,Samsung Galaxy A54 5G (8GB RAM + 256GB),44990,70.0,True,True,False,True,False,Exynos 1380,8.0,2.4,8.0,256.0,5000.0,25.0,True,6.4,1080 x 2340 ,120.0, Punch Hole,50.0,32.0,3,1.0,True,1024.0,Android,13.0
+google,Google Pixel 7 Pro 5G,38990,72.0,True,True,False,True,False,Tensor G2,8.0,2.85,12.0,128.0,5000.0,30.0,True,6.7,1440 x 3120 ,120.0, Punch Hole,50.0,10.8,3,1.0,False,,Android,13.0
+xiaomi,Xiaomi 12 Pro 5G,39990,75.0,True,True,True,True,False,Snapdragon 8 Gen1,8.0,3.0,8.0,256.0,4600.0,120.0,True,6.73,1440 x 3200 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,12.0
+motorola,Motorola Edge 20 Pro 5G,20750,67.0,True,True,False,True,False,Snapdragon  870 ,8.0,3.2,8.0,128.0,4500.0,30.0,True,6.7,1080 x 2400 ,144.0, Punch Hole,108.0,32.0,3,1.0,False,,Android,11.0
+samsung,Samsung Galaxy Z Flip 8 5G,124999,,True,True,False,True,True,Exynos 2600,10.0,3.8,12.0,256.0,4300.0,25.0,True,6.9,1080 x 2520 ,120.0, Punch Hole,50.0,10.0,2,1.0,False,,,
+samsung,Samsung Galaxy Z Fold 8 (16GB RAM + 1TB),239999,,True,True,False,True,True,Snapdragon 8 Elite Gen 5,8.0,4.74,16.0,1024.0,4800.0,45.0,True,7.6,1828 x 2448 ,120.0, Punch Hole,50.0,10.0,2,2.0,False,,Android,17.0
+samsung,Samsung Galaxy Z Fold 8 Ultra (12GB RAM + 512GB),214999,,True,True,False,True,True,Snapdragon 8 Elite Gen 5,8.0,4.74,12.0,512.0,5000.0,45.0,True,8.0,2256 x 2504 ,120.0, Punch Hole,200.0,10.0,3,2.0,False,,Android,17.0
+realme,Realme Narzo 100x 5G (6GB RAM + 128GB),21999,59.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,8000.0,45.0,True,6.81,720 x 1570 ,144.0, Punch Hole,50.0,8.0,2,1.0,True,,Android,16.0
+samsung,Samsung Galaxy A27 (8GB RAM + 128GB),34999,64.0,True,True,False,True,False,Snapdragon 6 Gen3,8.0,2.4,8.0,128.0,5000.0,25.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,True,2048.0,Android,16.0
+samsung,Samsung Galaxy A27 (8GB RAM + 256GB),40499,66.0,True,True,False,True,False,Snapdragon 6 Gen3,8.0,2.4,8.0,256.0,5000.0,25.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,True,2048.0,Android,16.0
+infinix,Infinix Note 60 Pro 5G Pininfarina limited Edition,40999,75.0,True,True,True,True,True,Snapdragon 7s Gen4,8.0,2.4,8.0,256.0,6500.0,90.0,True,6.78,1208 x 2644 ,144.0, Punch Hole,50.0,13.0,2,1.0,True,1024.0,Android,16.0
+ai+,Ai+ Nova 2 Neo,14999,53.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,6000.0,,True,6.75,720 x 1600 ,120.0, Water Drop Notch,48.0,8.0,1,1.0,True,2048.0,Android,16.0
+infinix,Infinix Smart 20,11970,,True,False,True,False,False,Helio G81 Ultimate,8.0,2.0,4.0,64.0,5200.0,15.0,True,6.78,720 x 1576 ,120.0, Punch Hole,8.0,8.0,1,1.0,True,2048.0,Android,16.0
+xiaomi,Xiaomi 17T 5G (12GB RAM + 512GB),69999,,True,True,True,True,True,Dimensity 8500 Ultra,8.0,3.4,12.0,512.0,6500.0,67.0,True,6.59,1268 x 2756 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,16.0
+lava,Lava Bold N2 5G,12998,,True,True,False,False,False,Unisoc T8200,8.0,,4.0,64.0,6000.0,18.0,True,6.75,720 x 1600 ,120.0, Water Drop Notch,13.0,5.0,2,1.0,True,1024.0,Android,16.0
+realme,Realme 16T 5G (8GB RAM + 128GB),28499,64.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,8.0,128.0,8000.0,45.0,True,6.8,720 x 1570 ,144.0, Punch Hole,50.0,16.0,2,1.0,True,2048.0,Android,16.0
+realme,Realme 16T 5G (8GB RAM + 256GB),30999,66.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,8.0,256.0,8000.0,45.0,True,6.8,720 x 1570 ,144.0, Punch Hole,50.0,16.0,2,1.0,True,2048.0,Android,16.0
+motorola,Motorola Razr Fold,149999,,True,True,False,True,True,Snapdragon 8 Gen5,8.0,3.8,12.0,256.0,6000.0,80.0,True,8.09,2232 x 2484 ,120.0, Punch Hole,50.0,32.0,3,2.0,False,,,
+lava,Lava Bold N2 Lite,8749,,True,False,False,False,False,Unisoc SC9863A,8.0,,3.0,64.0,5000.0,10.0,True,6.75,720 x 1600 ,90.0, Water Drop Notch,13.0,5.0,2,1.0,True,512.0,Android,15.0
+realme,Realme Narzo 100 Lite 5G (6GB RAM + 128GB),19999,52.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,7000.0,15.0,True,6.8,720 x 1570 ,144.0, Water Drop Notch,13.0,5.0,2,1.0,True,2048.0,Android,16.0
+infinix,Infinix Note 60 Pro 5G (8GB RAM + 256GB),38998,75.0,True,True,True,True,True,Snapdragon 7s Gen4,8.0,2.4,8.0,256.0,6500.0,90.0,True,6.78,1208 x 2644 ,144.0, Punch Hole,50.0,13.0,2,1.0,True,1024.0,Android,16.0
+xiaomi,Xiaomi Redmi 15A 5G (4GB RAM + 128GB),16570,58.0,True,True,True,False,False,Unisoc T8300,8.0,2.2,4.0,128.0,6300.0,33.0,True,6.9,720 x 1600 ,120.0, Punch Hole,32.0,8.0,1,1.0,True,1024.0,Android,16.0
+realme,Realme 16 5G (8GB RAM + 256GB),33999,70.0,True,True,False,False,False,Dimensity 6400 Turbo,8.0,2.5,8.0,256.0,7000.0,60.0,True,6.57,1080 x 2372 ,120.0, Punch Hole,50.0,50.0,2,1.0,True,,Android,16.0
+samsung,Samsung Galaxy A37 5G (12GB RAM + 256 GB),43999,71.0,True,True,False,True,False,Exynos 1480,8.0,2.7,12.0,256.0,5000.0,45.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,16.0
+realme,Realme P4 Lite 5G (6GB RAM + 128GB),20988,50.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,7000.0,15.0,True,6.81,720 x 1570 ,144.0, Punch Hole,13.0,5.0,1,1.0,True,,Android,16.0
+ai+,Ai+ Pulse 2,9199,,True,False,False,False,False,Unisoc T7250,8.0,1.8,4.0,64.0,6000.0,10.0,True,6.75,720 x 1600 ,120.0, Water Drop Notch,50.0,8.0,2,1.0,True,1024.0,Android,16.0
+oppo,OPPO K14x 5G (4GB RAM + 64GB),16899,54.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,64.0,6500.0,45.0,True,6.75,720 x 1570 ,120.0, Punch Hole,50.0,5.0,2,1.0,True,,Android,15.0
+realme,Realme C83 5G (6GB RAM + 128GB),20499,53.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,7000.0,15.0,True,6.8,720 x 1570 ,144.0, Punch Hole,13.0,5.0,1,1.0,True,2048.0,Android,16.0
+itel,itel Zeno 20 Max (4GB RAM + 128GB),6999,,True,False,False,False,False,UNISOC T7100,8.0,,4.0,128.0,5000.0,15.0,True,6.6,720 x 1612 ,90.0, Water Drop Notch,13.0,5.0,2,1.0,True,,Android,14.0
+xiaomi,Xiaomi Redmi Note 15 Pro Plus (12GB RAM + 256GB),41998,,True,True,True,True,True,Snapdragon 7s Gen4,8.0,2.7,12.0,256.0,6500.0,100.0,True,6.83,1280 x 2772 ,120.0, Punch Hole,200.0,32.0,2,1.0,False,,Android,15.0
+peace,Peace Honor 20 (4GB RAM + 64GB),5800,,True,False,False,False,False,Helio,1.0,0.0013,4.0,64.0,2000.0,,False,4.5,412 x 960 ,60.0,,8.0,5.0,1,1.0,False,,Android,12.0
+oppo,Oppo A6 5G (6GB RAM + 256GB),29999,59.0,True,True,False,True,False,Dimensity 6300,8.0,2.4,6.0,256.0,7000.0,45.0,True,6.75,720 x 1570 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,,Android,15.0
+lava,Lava Blaze Duo 3 5G,19999,59.0,True,True,True,False,False,Dimensity 7060,8.0,,6.0,128.0,5000.0,33.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,,,
+poco,Poco M8 5G (8GB RAM + 256GB),27190,62.0,True,True,True,False,False,Snapdragon 6 Gen3,8.0,,8.0,256.0,5520.0,45.0,True,6.77,1080 x 2392 ,120.0, Punch Hole,50.0,20.0,2,1.0,True,1024.0,Android,15.0
+oppo,OPPO Reno 15 Pro 5G (12GB RAM + 512GB),72999,,True,True,True,True,False,Dimensity 8450,8.0,3.25,12.0,512.0,6500.0,80.0,True,6.78,1272 x 2772 ,120.0, Punch Hole,200.0,50.0,3,1.0,False,,Android,16.0
+realme,Realme 16 Pro 5G (12GB RAM + 256GB),46315,,True,True,False,False,False,Dimensity 7300 Max,8.0,2.5,12.0,256.0,7000.0,80.0,True,6.78,1272 x 2772 ,144.0, Punch Hole,200.0,50.0,2,1.0,False,,Android,16.0
+lava,Lava Play Max,17799,54.0,True,True,False,False,False,Dimensity 7300,8.0,2.5,6.0,128.0,5000.0,33.0,True,6.72,1080 x 1920 ,120.0, Punch Hole,50.0,8.0,1,1.0,True,1024.0,Android,15.0
+samsung,Samsung Galaxy F17 5G (8GB RAM + 128GB),22999,59.0,True,True,False,True,False,Exynos 1330,8.0,2.4,8.0,128.0,5000.0,25.0,True,6.7,1080 x 2340 ,90.0, Water Drop Notch,50.0,13.0,3,1.0,True,2048.0,Android,15.0
+poco,POCO C85 5G (8GB RAM + 128GB),18499,58.0,True,True,False,True,False,Dimensity 6300,8.0,2.4,8.0,128.0,6000.0,33.0,True,6.9,720 x 1600 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,1024.0,Android,15.0
+poco,POCO C85 5G (6GB RAM + 128GB),17130,58.0,True,True,False,True,False,Dimensity 6300,8.0,2.4,6.0,128.0,6000.0,33.0,True,6.9,720 x 1600 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,1024.0,Android,15.0
+realme,Realme 15x 5G (8GB RAM + 128GB),22999,61.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,8.0,128.0,7000.0,60.0,True,6.81,720 x 1570 ,144.0, Punch Hole,50.0,50.0,2,1.0,True,,Android,15.0
+realme,Realme 15x 5G (8GB RAM + 256GB),24499,62.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,8.0,256.0,7000.0,60.0,True,6.81,720 x 1570 ,144.0, Punch Hole,50.0,50.0,2,1.0,True,,Android,15.0
+realme,Realme 15T (8GB RAM + 256GB),26499,67.0,True,True,True,False,False,Dimensity 6400 Max,8.0,2.5,8.0,256.0,7000.0,60.0,True,6.57,1080 x 2372 ,120.0, Punch Hole,50.0,50.0,2,1.0,True,2048.0,Android,15.0
+realme,Realme C71,11969,,True,False,False,False,False,Unisoc UMS9230E,8.0,1.8,4.0,64.0,6300.0,15.0,True,6.75,720 x 1600 ,90.0, Water Drop Notch,13.0,5.0,1,1.0,True,,Android,15.0
+realme,Realme C71 (6GB RAM + 128GB),13998,,True,False,False,False,False,Unisoc UMS9230E,8.0,1.8,6.0,128.0,6300.0,15.0,True,6.75,720 x 1600 ,90.0, Water Drop Notch,13.0,5.0,1,1.0,True,,Android,15.0
+vivo,Vivo T4 Lite 5G (6 GB RAM +128 GB),20999,53.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,6000.0,15.0,True,6.74,720 x 1600 ,90.0, Water Drop Notch,50.0,5.0,2,1.0,True,2048.0,Android,15.0
+iqoo,iQOO Neo 10 (12GB RAM + 256GB),46999,,True,True,True,True,False,Snapdragon 8s Gen4,8.0,3.2,12.0,256.0,7000.0,120.0,True,6.78,1260 x 2800 ,144.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,15.0
+itel,itel A95 5G (6GB RAM + 128GB),11009,,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,5000.0,18.0,True,6.67,720 x 1600 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,,Android,14.0
+samsung,Samsung Galaxy A26 (6GB RAM + 128GB),23490,64.0,True,True,False,True,False,Exynos 1380,8.0,2.4,6.0,128.0,5000.0,25.0,True,6.7,1080 x 2340 ,120.0, Water Drop Notch,50.0,13.0,3,1.0,True,2048.0,Android,15.0
+xiaomi,Xiaomi Redmi A5 4G,12280,,True,False,False,False,False,Unisoc T7250,8.0,1.8,3.0,64.0,5200.0,15.0,True,6.88,720 x 1650 ,120.0, Water Drop Notch,32.0,8.0,1,1.0,True,2048.0,Android,15.0
+vivo,Vivo Y19e,11995,,True,False,False,False,False,Unisoc T7225,8.0,1.8,4.0,64.0,5500.0,15.0,True,6.74,720 x 1600 ,60.0,,13.0,5.0,2,1.0,True,,Android,14.0
+oppo,Oppo F29 Pro (8GB RAM + 256GB),33999,64.0,True,True,False,False,False,Dimensity 7300,8.0,2.5,8.0,256.0,6000.0,80.0,True,6.7,1080 x 2412 ,120.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,14.0
+oppo,Oppo F29,27524,61.0,True,True,False,False,False,Snapdragon 6 Gen1,8.0,2.2,8.0,128.0,6500.0,45.0,True,6.7,1080 x 2412 ,120.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,15.0
+realme,Realme P3 Ultra (12GB RAM + 256GB),31999,68.0,True,True,True,False,False,Dimensity 8350 Ultra,8.0,3.35,12.0,256.0,6000.0,80.0,True,6.83,1272 x 2800 ,120.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,15.0
+xiaomi,Xiaomi 15,71999,,True,True,True,True,False,Snapdragon 8 Elite,8.0,4.32,12.0,512.0,5240.0,90.0,True,6.36,1200 x 2670 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,15.0
+samsung,Samsung Galaxy A36 5G (12GB RAM + 256GB),38999,67.0,True,True,False,True,False,Snapdragon 6 Gen3,8.0,2.4,12.0,256.0,5000.0,45.0,True,6.7,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,15.0
+samsung,Samsung Galaxy F06 5G,14490,,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,5000.0,25.0,True,6.7,720 x 1600 ,60.0,,50.0,8.0,2,1.0,True,1024.0,Android,15.0
+samsung,Samsung Galaxy S25 Ultra (12GB RAM + 1TB),165999,,True,True,False,True,True,Snapdragon 8 Elite for Galaxy,8.0,4.47,12.0,1024.0,5000.0,45.0,True,6.9,1440 x 3120 ,120.0, Punch Hole,200.0,12.0,4,1.0,False,,Android,15.0
+oneplus,OnePlus 13R (16GB RAM + 512GB),55499,,True,True,True,True,False,Snapdragon 8 Gen3,8.0,3.3,16.0,512.0,6000.0,80.0,True,6.78,1264 x 2780 ,120.0, Punch Hole,50.0,16.0,3,1.0,False,,Android,15.0
+oppo,Oppo Find X8 5G,58399,,True,True,True,True,False,Dimensity 9400,8.0,3.63,12.0,256.0,5630.0,80.0,True,6.59,1256 x 2760 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,15.0
+google,Google Pixel 9 Pro,109999,,True,True,False,True,False,Tensor G4,8.0,3.1,16.0,256.0,4700.0,27.0,True,6.3,1280 x 2856 ,120.0, Punch Hole,50.0,42.0,3,1.0,False,,Android,14.0
+oppo,OPPO Reno 12 5G,43999,66.0,True,True,True,False,False,Dimensity 7300,8.0,2.5,8.0,256.0,5000.0,80.0,True,6.7,1080 x 2412 ,120.0, Punch Hole,50.0,32.0,3,1.0,True,,Android,14.0
+motorola,Motorola Razr 50 Ultra 5G,63996,,True,True,False,True,True,Snapdragon 8s Gen3,8.0,3.0,12.0,512.0,4000.0,45.0,True,6.9,1080 x 2640 ,165.0, Punch Hole,50.0,32.0,2,1.0,False,,,
+oppo,OPPO Reno 12 Pro 5G,41990,74.0,True,True,True,True,False,Dimensity 7300 Energy,8.0,2.5,12.0,256.0,5000.0,80.0,True,6.7,1080 x 2412 ,120.0, Punch Hole,50.0,50.0,3,1.0,True,,Android,14.0
+samsung,Samsung Galaxy Z Fold 6,149999,,True,True,False,True,True,Snapdragon 8 Gen 3,8.0,3.39,12.0,256.0,4400.0,25.0,True,7.6,1856 x 2160 ,120.0, Punch Hole,50.0,10.0,3,2.0,False,,Android,14.0
+samsung,Samsung Galaxy Z Flip 6 5G,69885,,True,True,False,True,True,Snapdragon 8 Gen3,8.0,3.3,12.0,256.0,4000.0,25.0,True,6.7,1080 x 2640 ,120.0, Punch Hole,50.0,10.0,2,1.0,False,,,
+realme,Realme GT 6 5G (12GB RAM + 256GB),41990,79.0,True,True,True,True,False,Snapdragon 8s Gen3,8.0,3.0,12.0,256.0,5500.0,120.0,True,6.78,1264 x 2780 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,14.0
+oppo,Oppo F27 Pro Plus 5G (8GB RAM +128GB),25616,64.0,True,True,False,False,False,Dimensity 7050,8.0,2.6,8.0,128.0,5000.0,67.0,True,6.7,1080 x 2412 ,120.0, Punch Hole,64.0,8.0,2,1.0,False,,Android,14.0
+xiaomi,Xiaomi 14 Civi (12GB RAM + 512GB),44999,75.0,True,True,True,True,False,Snapdragon 8s Gen3,8.0,3.0,12.0,512.0,4700.0,67.0,True,6.55,1236 x 2750 ,120.0, Punch Hole,50.0,32.0,3,2.0,False,,Android,14.0
+samsung,Samsung Galaxy F55 5G (8GB RAM + 256GB),29999,66.0,True,True,False,True,False,Snapdragon 7 Gen1,8.0,2.4,8.0,256.0,5000.0,45.0,True,6.7,1080 x 2400 ,120.0, Punch Hole,50.0,50.0,3,1.0,True,1024.0,Android,14.0
+realme,Realme GT 6T (12GB RAM + 512GB),37999,72.0,True,True,True,True,False,Snapdragon 7+ Gen3,8.0,2.8,12.0,512.0,5500.0,120.0,True,6.78,1264 x 2780 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,14.0
+vivo,Vivo Y200 Pro 5G,29900,59.0,True,True,False,False,False,Snapdragon 695,8.0,2.2,8.0,128.0,5000.0,44.0,True,6.78,2400 x 1080 ,120.0, Punch Hole,64.0,16.0,2,1.0,False,,Android,14.0
+realme,Realme P1 5G (8GB RAM+ 128GB),32990,58.0,True,True,False,False,False,Dimensity 7050,8.0,2.6,8.0,128.0,5000.0,45.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,50.0,16.0,2,1.0,True,2048.0,Android,14.0
+samsung,Samsung Galaxy M55,28999,62.0,True,True,False,True,False,Snapdragon 7 Gen1,8.0,2.4,8.0,128.0,5000.0,45.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,50.0,50.0,3,1.0,True,1024.0,Android,14.0
+samsung,Samsung Galaxy S24 Plus,59999,79.0,True,True,False,True,True,Exynos 2400,10.0,3.2,12.0,256.0,4900.0,45.0,True,6.7,1440 x 3120 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,14.0
+oppo,OPPO Reno 11 (8GB RAM + 256GB),35400,71.0,True,True,True,True,False,Dimensity 7050,8.0,2.6,8.0,256.0,5000.0,67.0,True,6.7,1080 x 2412 ,120.0, Punch Hole,50.0,32.0,3,1.0,True,2048.0,Android,14.0
+xiaomi,Xiaomi Redmi Note 13 Pro Plus 5G,33999,74.0,True,True,True,True,False,Dimensity 7200 Ultra,8.0,2.8,8.0,256.0,5000.0,120.0,True,6.67,1220 x 2712 ,120.0, Punch Hole,200.0,16.0,3,1.0,False,,Android,13.0
+samsung,Samsung Galaxy S24 5G,61479,77.0,True,True,False,True,True,Exynos 2400,10.0,3.2,8.0,256.0,4000.0,25.0,True,6.2,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,14.0
+oppo,OPPO A59 5G,17900,,True,True,False,False,False,Dimensity 6020,8.0,2.2,4.0,128.0,5000.0,33.0,True,6.56,720 x 1612 ,90.0, Punch Hole,13.0,8.0,2,1.0,True,1024.0,Android,13.0
+motorola,Motorola Edge 40 Neo,27999,63.0,True,True,False,True,False,Dimensity 7030,8.0,2.5,8.0,128.0,5000.0,68.0,True,6.55,1080 x 2400 ,144.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,13.0
+apple,Apple iPhone 15 Pro Max (1TB),199900,74.0,True,True,False,True,False,Bionic A17 Pro,6.0,3.78,8.0,1024.0,4441.0,,True,6.7,1290 x 2796 ,120.0, Dynamic Island,48.0,12.0,3,1.0,False,,iOS,17.0
+vivo,Vivo V29e,26999,64.0,True,True,False,True,False,Snapdragon 695,8.0,2.2,8.0,128.0,5000.0,44.0,True,6.78,1080 x 2400 ,120.0, Punch Hole,64.0,50.0,2,1.0,True,,Android,13.0
+motorola,Motorola Edge 40 5G,29490,70.0,True,True,False,True,True,Dimensity 8020,8.0,2.6,8.0,256.0,4400.0,68.0,True,6.55,1080 x 2400 ,144.0,,50.0,32.0,2,1.0,False,,Android,13.0
+samsung,Samsung Galaxy A14 5G,18499,52.0,True,True,False,False,False,Exynos 1330,8.0,2.4,4.0,64.0,5000.0,15.0,True,6.6,1080 x 2408 ,90.0, Water Drop Notch,50.0,13.0,3,1.0,True,1024.0,Android,13.0
+xiaomi,Xiaomi Redmi Note 12 Pro 5G,22199,62.0,True,True,True,False,False,Dimensity 1080,8.0,2.6,6.0,128.0,5000.0,67.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,50.0,16.0,3,1.0,False,,Android,12.0
+google,Google Pixel 7 5G,30999,66.0,True,True,False,True,False,Tensor G2,8.0,2.85,8.0,128.0,4355.0,30.0,True,6.3,1080 x 2400 ,90.0, Punch Hole,50.0,10.8,2,1.0,False,,Android,13.0
+samsung,Samsung Galaxy S22 5G,62999,74.0,True,True,False,True,False,Snapdragon  8 Gen1,8.0,3.0,8.0,128.0,3700.0,25.0,True,6.1,1080 x 2340 ,120.0, Punch Hole,50.0,10.0,3,1.0,False,,Android,12.0
+realme,Realme 7,11999,52.0,True,False,False,False,False,Helio  G95,8.0,2.05,6.0,64.0,5000.0,30.0,True,6.5,1080 x 2400 ,90.0, Punch Hole,64.0,16.0,4,1.0,True,256.0,Android,10.0
+vivo,Vivo S1 (6GB RAM + 64GB),17990,,True,False,False,False,False,Helio  P65 ,8.0,2.0,6.0,64.0,4500.0,18.0,True,6.38,1080 x 2340 ,60.0,,16.0,32.0,3,1.0,True,256.0,Android,9.0
+ringme,Ringme Bold 16 Pro,9399,,True,False,False,False,False,,2.0,,4.0,64.0,3900.0,,False,6.61,128 x 160 ,60.0,,13.0,,1,,True,128.0,,
+itel,itel Zeno 100 Lite,7999,,True,False,True,False,False,,8.0,,2.0,64.0,5000.0,,True,6.6,720 x 1612 ,90.0, Water Drop Notch,8.0,5.0,1,1.0,True,,Android,15.0
+itel,Itel Zeno 100 Pro,8599,,True,False,True,False,False,Unisoc T7100,8.0,,3.0,64.0,5000.0,10.0,True,6.6,720 x 1612 ,90.0, Water Drop Notch,8.0,5.0,1,1.0,True,,Android,15.0
+samsung,Samsung Galaxy Z Fold 8 (12GB RAM + 512GB),199999,,True,True,False,True,True,Snapdragon 8 Elite Gen 5,8.0,4.74,12.0,512.0,4800.0,45.0,True,7.6,1828 x 2448 ,120.0, Punch Hole,50.0,10.0,2,2.0,False,,Android,17.0
+ai+,Ai+ Pulse 2 (4GB RAM + 128GB),10499,,True,False,False,False,False,Unisoc T7250,8.0,1.8,4.0,128.0,6000.0,10.0,True,6.75,720 x 1600 ,120.0, Water Drop Notch,50.0,8.0,2,1.0,True,1024.0,Android,16.0
+ai+,Ai+ Nova 2 Neo 5G (4GB RAM + 64GB),13999,53.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,64.0,6000.0,,True,6.75,720 x 1600 ,120.0, Water Drop Notch,48.0,8.0,1,1.0,True,2048.0,Android,16.0
+ai+,Ai+ Nova 2 Neo 5G (6GB RAM + 128GB),15999,53.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,6000.0,,True,6.75,720 x 1600 ,120.0, Water Drop Notch,48.0,8.0,1,1.0,True,2048.0,Android,16.0
+tecno,Tecno Pova 8 5G (8GB RAM + 128GB),31999,64.0,True,True,True,True,False,Dimensity 7100,8.0,2.4,8.0,128.0,8000.0,,True,6.76,1080 x 2344 ,144.0, Punch Hole,50.0,13.0,2,1.0,True,1024.0,Android,16.0
+oppo,Oppo A6c 4G (4GB RAM + 128GB),16999,,True,False,False,False,False,Unisoc T7250,8.0,1.8,4.0,128.0,7000.0,15.0,True,6.75,720 x 1570 ,120.0, Water Drop Notch,13.0,5.0,1,1.0,True,,Android,15.0
+hmd,HMD Vibe 2 5G,14999,,True,True,False,False,False,Unisoc T8200,8.0,2.3,4.0,64.0,6000.0,18.0,True,6.75,720 x 1600 ,120.0, Water Drop Notch,50.0,8.0,2,1.0,True,1024.0,Android,16.0
+oppo,Oppo Find X9s 5G (12GB RAM + 512GB),89999,,True,True,True,True,True,Dimensity 9500s,8.0,3.73,12.0,512.0,7025.0,80.0,True,6.59,1216 x 2640 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,16.0
+motorola,Motorola Razr Fold FIFA World Cup 26 Edition,169999,,True,True,False,True,True,Snapdragon 8 Gen5,8.0,3.8,16.0,512.0,6000.0,80.0,True,8.09,2232 x 2484 ,120.0, Punch Hole,50.0,32.0,3,2.0,False,,,
+ai+,Ai+ Nova Flip,39999,74.0,True,True,False,True,False,Dimensity 7300X,8.0,2.5,8.0,256.0,4325.0,,True,6.9,2790 x 1188 ,60.0,,50.0,32.0,2,1.0,False,,,
+lava,Lava Bold N1 5G (6GB RAM + 128GB),13249,,True,True,False,False,False,Unisoc T765,8.0,2.3,6.0,128.0,5000.0,10.0,True,6.75,720 x 1600 ,60.0,,13.0,5.0,1,1.0,True,,Android,15.0
+poco,POCO C81x,10879,,True,False,False,False,False,Unisoc T7250,8.0,1.8,3.0,64.0,5200.0,15.0,True,6.88,720 x 1640 ,120.0, Water Drop Notch,13.0,8.0,1,1.0,True,2048.0,Android,15.0
+poco,POCO C81,11585,,True,False,False,False,False,Unisoc T7250,8.0,1.8,4.0,64.0,6300.0,15.0,True,6.9,720 x 1600 ,120.0, Water Drop Notch,13.0,8.0,1,1.0,True,2048.0,Android,16.0
+tecno,Tecno POP X 5G,15999,52.0,True,True,True,False,False,Dimensity 6400,8.0,2.5,4.0,128.0,6500.0,45.0,True,6.78,720 x 1576 ,120.0, Punch Hole,13.0,8.0,1,1.0,True,1024.0,Android,16.0
+xiaomi,Xiaomi Redmi A7 Pro 4G,12479,,True,False,False,False,False,Unisoc T7250,8.0,1.8,4.0,64.0,6300.0,15.0,True,6.9,1600 x 720 ,120.0, Water Drop Notch,13.0,8.0,1,1.0,True,2048.0,Android,16.0
+realme,Realme Narzo 100 Lite 5G (4GB RAM + 128GB),17499,50.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,7000.0,15.0,True,6.8,720 x 1570 ,144.0, Water Drop Notch,13.0,5.0,2,1.0,True,2048.0,Android,16.0
+oppo,OPPO F33 Pro 5G (8GB RAM + 256GB),43999,68.0,True,True,True,False,False,Dimensity 6360 MAX,8.0,2.4,8.0,256.0,7000.0,80.0,True,6.57,1080 x 2372 ,120.0, Punch Hole,50.0,50.0,2,1.0,True,,Android,16.0
+oppo,Oppo F33 5G (8GB RAM + 256GB),39999,64.0,True,True,True,False,False,Dimensity 6360 MAX,8.0,,8.0,256.0,7000.0,80.0,True,6.57,1080 x 2372 ,120.0, Punch Hole,50.0,16.0,2,1.0,True,,Android,16.0
+oppo,Oppo F33 5G (8GB RAM + 128GB),35990,64.0,True,True,True,False,False,Dimensity 6360 MAX,8.0,,8.0,128.0,7000.0,80.0,True,6.57,1080 x 2372 ,120.0, Punch Hole,50.0,16.0,2,1.0,True,,Android,16.0
+ai+,Ai+ Nova 2,13999,53.0,True,True,False,False,False,Unisoc T8200,8.0,2.3,4.0,64.0,6000.0,18.0,True,6.74,720 x 1600 ,120.0, Punch Hole,50.0,8.0,1,1.0,True,1024.0,Android,16.0
+wobble,Wobble One 5G (8GB RAM + 256GB),27270,66.0,True,True,False,False,False,Dimensity 7400,8.0,2.6,8.0,256.0,5000.0,33.0,True,6.67,1080 x 1920 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,15.0
+realme,Realme 16 5G (12GB RAM + 256GB),38699,71.0,True,True,False,False,False,Dimensity 6400 Turbo,8.0,2.5,12.0,256.0,7000.0,60.0,True,6.57,1080 x 2372 ,120.0, Punch Hole,50.0,50.0,2,1.0,True,,Android,16.0
+oppo,Oppo A6s 5G (6GB RAM + 128GB),21999,54.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,6500.0,45.0,True,6.75,720 x 1570 ,120.0, Punch Hole,50.0,5.0,2,1.0,True,,Android,15.0
+lava,Lava Bold N2,9249,,True,False,False,False,False,UNISOC 9863a,8.0,,4.0,64.0,5000.0,10.0,True,6.75,720 x 1600 ,90.0, Water Drop Notch,13.0,5.0,2,1.0,True,256.0,Android,15.0
+ai+,Ai+ Pulse 2 (6GB RAM + 128GB),11499,,True,False,False,False,False,Unisoc T7250,8.0,1.8,6.0,128.0,6000.0,10.0,True,6.75,720 x 1600 ,120.0, Water Drop Notch,50.0,8.0,2,1.0,True,1024.0,Android,16.0
+tecno,Tecno POP X,8499,,True,False,True,False,False,Unisoc T7250,8.0,1.8,4.0,64.0,5000.0,15.0,True,6.74,720 x 1600 ,120.0, Punch Hole,13.0,8.0,1,1.0,True,1024.0,Android,15.0
+apple,Apple iPhone 17e (512GB),82490,64.0,True,True,False,True,True,Apple A19,6.0,,8.0,512.0,4005.0,,True,6.1,1170 x 2532 ,60.0,,48.0,12.0,1,1.0,False,,iOS,26.3
+samsung,Samsung Galaxy S26 Plus (12GB RAM + 512GB),104999,79.0,True,True,False,True,True,Exynos 2600,10.0,3.8,12.0,512.0,4900.0,45.0,True,6.7,1440 x 3120 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,16.0
+samsung,Samsung Galaxy S26 (12GB RAM + 512GB),99999,79.0,True,True,False,True,True,Exynos 2600,10.0,3.8,12.0,512.0,4300.0,25.0,True,6.3,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,16.0
+infinix,Infinix Note Edge 5G (8GB RAM + 256GB),28999,67.0,True,True,True,True,False,Dimensity 7100,8.0,2.4,8.0,256.0,6500.0,45.0,True,6.78,1208 x 2644 ,120.0, Punch Hole,50.0,13.0,2,1.0,False,,Android,16.0
+realme,Realme Narzo 90x (4GB+128GB),17498,57.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,7000.0,60.0,True,6.8,720 x 1570 ,144.0, Punch Hole,50.0,8.0,2,1.0,True,2048.0,Android,15.0
+tecno,Tecno Pova Curve 2 5G (8GB RAM +256GB),31999,63.0,True,True,True,False,False,Dimensity 7100,8.0,2.4,8.0,256.0,8000.0,45.0,True,6.78,1208 x 2644 ,144.0, Punch Hole,50.0,13.0,2,1.0,False,,Android,16.0
+oppo,Oppo Reno 15c 5G (12GB RAM + 256GB),44999,70.0,True,True,True,False,False,Snapdragon 6 Gen1,8.0,2.2,12.0,256.0,7000.0,80.0,True,6.57,1080 x 2372 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,16.0
+realme,Realme 15 Lite 5G,22999,59.0,True,True,False,False,False,Dimensity 7300 Energy,8.0,2.5,8.0,128.0,5000.0,80.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,50.0,16.0,2,1.0,True,,Android,15.0
+poco,Poco M8 5G (8GB RAM + 128GB),25999,61.0,True,True,True,False,False,Snapdragon 6 Gen3,8.0,,8.0,128.0,5520.0,45.0,True,6.77,1080 x 2392 ,120.0, Punch Hole,50.0,20.0,2,1.0,True,1024.0,Android,15.0
+vivo,Vivo T4 Lite 5G (4GB RAM + 64GB),16899,52.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,64.0,6000.0,15.0,True,6.74,720 x 1600 ,90.0, Water Drop Notch,50.0,5.0,2,1.0,True,2048.0,Android,15.0
+oppo,OPPO Reno 15 5G (12GB RAM + 256GB),48999,,True,True,True,False,False,Snapdragon 7 Gen4,8.0,2.8,12.0,256.0,6500.0,80.0,True,6.59,1256 x 2760 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,16.0
+iqoo,iQOO Z10 Lite 5G (4GB RAM + 64GB),16999,50.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,64.0,6000.0,15.0,True,6.74,720 x 1600 ,90.0,,50.0,5.0,2,1.0,False,,Android,15.0
+oppo,OPPO Reno 15 5G (12GB RAM + 512GB),55999,,True,True,True,False,False,Snapdragon 7 Gen4,8.0,2.8,12.0,512.0,6500.0,80.0,True,6.59,1256 x 2760 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,16.0
+realme,Realme 16 Pro Plus 5G (8GB+256GB),49295,,True,True,True,True,False,Snapdragon 7 Gen4,8.0,2.8,8.0,256.0,7000.0,80.0,True,6.8,1280 x 2800 ,144.0, Punch Hole,200.0,50.0,3,1.0,False,,Android,16.0
+realme,Realme 16 Pro Plus 5G (12GB+256GB),52516,,True,True,True,True,False,Snapdragon 7 Gen4,8.0,2.8,12.0,256.0,7000.0,80.0,True,6.8,1280 x 2800 ,144.0, Punch Hole,200.0,50.0,3,1.0,False,,Android,16.0
+realme,Realme Narzo 90x (8GB+128GB),21498,59.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,8.0,128.0,7000.0,60.0,True,6.8,720 x 1570 ,144.0, Punch Hole,50.0,8.0,2,1.0,True,2048.0,Android,15.0
+xiaomi,Xiaomi Redmi 15C 5G (8GB RAM + 128GB),22498,57.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,8.0,128.0,6000.0,33.0,True,6.9,720 x 1600 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,1024.0,Android,15.0
+realme,Realme C85 5G (6GB RAM + 128GB),22998,55.0,True,True,False,True,False,Dimensity 6300,8.0,2.4,6.0,128.0,7000.0,45.0,True,6.8,720 x 1570 ,144.0, Punch Hole,50.0,8.0,1,1.0,True,,Android,15.0
+mtr,MTR M16 Pro,5700,,True,False,False,False,False,Helio,,0.512,3.0,0.032,2000.0,,False,4.0,480 x 640 ,60.0,,5.0,,1,,False,,Android,13.0
+google,Google Pixel 10 Pro Fold,158999,,True,True,False,True,True,Tensor G5,8.0,3.78,16.0,256.0,5015.0,30.0,True,8.0,2076 x 2152 ,120.0, Punch Hole,48.0,10.0,3,2.0,False,,Android,16.0
+samsung,Samsung Galaxy M07 4G,11499,,True,False,False,False,False,Helio G99,8.0,2.2,4.0,64.0,5000.0,25.0,True,6.7,720 x 1600 ,60.0,,50.0,8.0,2,1.0,True,,Android,15.0
+oppo,Oppo F31 Pro Plus 5G (12GB RAM + 256GB),39499,71.0,True,True,False,False,False,Snapdragon 7 Gen3,8.0,2.63,12.0,256.0,7000.0,80.0,True,6.8,1280 x 2800 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,15.0
+lava,Lava Bold N1 5G,11999,,True,True,False,False,False,Unisoc T765,8.0,2.3,4.0,64.0,5000.0,10.0,True,6.75,720 x 1600 ,60.0,,13.0,5.0,1,1.0,True,,Android,15.0
+apple,Apple iPhone 17 Pro (1TB),166900,76.0,True,True,False,True,True,Apple A19 Pro,6.0,,12.0,1024.0,3988.0,,True,6.3,1206 x 2622 ,120.0, Dynamic Island,48.0,18.0,3,1.0,False,,iOS,26.0
+infinix,Infinix Hot 60i 5G,17499,57.0,True,True,True,False,False,Dimensity 6400,8.0,2.5,4.0,128.0,6000.0,45.0,True,6.75,720 x 1600 ,120.0, Water Drop Notch,50.0,5.0,1,1.0,True,2048.0,Android,15.0
+infinix,Infinix Smart 10,11799,,True,False,False,False,False,Unisoc T7250,8.0,1.8,4.0,64.0,5000.0,15.0,True,6.67,720 x 1600 ,120.0, Punch Hole,8.0,8.0,1,1.0,True,,Android,15.0
+iqoo,iQOO Z10R (12GB RAM + 256GB),32999,67.0,True,True,False,False,False,Dimensity 7400,8.0,2.6,12.0,256.0,5700.0,44.0,True,6.77,1080 x 2392 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,15.0
+realme,Realme Narzo 80 Lite 4G,12999,,True,False,False,False,False,Unisoc T7250,8.0,1.8,4.0,128.0,6300.0,15.0,True,6.74,720 x 1600 ,90.0, Punch Hole,13.0,5.0,1,1.0,True,,Android,15.0
+realme,Realme 15 5G (8GB RAM + 256GB),31999,66.0,True,True,False,False,False,Dimensity 7300 Plus,8.0,,8.0,256.0,7000.0,80.0,True,6.8,1280 x 2800 ,144.0, Punch Hole,50.0,50.0,2,1.0,False,,Android,15.0
+vivo,Vivo X Fold 5 5G,127400,,True,True,True,True,False,Snapdragon 8 Gen3,8.0,3.3,16.0,512.0,6000.0,80.0,True,8.03,2200 x 2480 ,120.0, Punch Hole,50.0,20.0,3,2.0,False,,Android,15.0
+samsung,Samsung Galaxy Z Flip 7 5G,99999,,True,True,False,True,True,Exynos 2500,10.0,3.3,12.0,256.0,4300.0,25.0,True,6.9,1080 x 2520 ,120.0, Punch Hole,50.0,10.0,2,1.0,False,,,
+samsung,Samsung Galaxy Z Flip 7 FE (8GB RAM + 256GB),81000,,True,True,False,True,True,Exynos 2400,8.0,3.2,8.0,256.0,4000.0,25.0,True,6.7,1080 x 2640 ,120.0, Punch Hole,50.0,10.0,2,1.0,False,,,
+vivo,Vivo T4 Lite 5G (8GB RAM +256GB),23999,54.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,8.0,128.0,6000.0,15.0,True,6.74,720 x 1600 ,90.0, Water Drop Notch,50.0,5.0,2,1.0,True,2048.0,Android,15.0
+oppo,Oppo A5 (2025),24490,57.0,True,True,False,True,False,Dimensity 6300,8.0,2.4,6.0,128.0,6000.0,45.0,True,6.67,720 x 1604 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,2048.0,Android,15.0
+realme,Realme Narzo 80 Lite 5G,18298,53.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,6000.0,15.0,True,6.67,720 x 1604 ,120.0, Punch Hole,32.0,8.0,2,1.0,True,2048.0,Android,15.0
+motorola,Motorola Razr 60 5G,72999,,True,True,False,True,True,Dimensity 7400X,8.0,2.6,8.0,256.0,4500.0,30.0,True,6.9,1080 x 2640 ,120.0, Punch Hole,50.0,32.0,2,1.0,False,,,
+alcatel,Alcatel V3 Ultra (8GB RAM + 128GB),18990,64.0,True,True,False,True,True,Dimensity 6300,8.0,2.4,8.0,128.0,5010.0,33.0,True,6.78,1080 x 2460 ,120.0, Punch Hole,108.0,32.0,3,1.0,True,2048.0,Android,14.0
+alcatel,Alcatel V3 Ultra,17879,63.0,True,True,False,True,True,Dimensity 6300,8.0,2.4,6.0,128.0,5010.0,33.0,True,6.78,1080 x 2460 ,120.0, Punch Hole,108.0,32.0,3,1.0,True,2048.0,Android,14.0
+alcatel,Alcatel V3 Pro,16499,59.0,True,True,False,True,False,Dimensity 6300,8.0,2.4,8.0,256.0,5200.0,18.0,True,6.67,720 x 1600 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,2048.0,Android,15.0
+acer,Acer Super ZX 5G  (6GB RAM + 128GB),15999,53.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,5000.0,33.0,True,6.8,1080 x 2400 ,120.0, Punch Hole,64.0,13.0,3,1.0,False,,Android,15.0
+oppo,Oppo A5x 5G,19990,52.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,6000.0,45.0,True,6.67,720 x 1604 ,120.0, Punch Hole,32.0,5.0,1,1.0,True,,Android,15.0
+realme,Realme C75 5G (6GB RAM + 128GB),18990,53.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,6000.0,45.0,True,6.67,720 x 1604 ,120.0, Punch Hole,32.0,8.0,1,1.0,True,,Android,15.0
+samsung,Samsung Galaxy M06 (4GB RAM + 64GB),13617,,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,64.0,5000.0,25.0,True,6.74,720 x 1600 ,90.0, Water Drop Notch,50.0,8.0,2,1.0,True,1536.0,Android,15.0
+samsung,Samsung Galaxy F06 5G (4GB RAM + 64GB),13215,,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,64.0,5000.0,25.0,True,6.7,720 x 1600 ,60.0,,50.0,8.0,2,1.0,True,1024.0,Android,15.0
+iqoo,iQOO Z10x 5G (8GB RAM + 128GB),29986,58.0,True,True,True,False,False,Dimensity 7300,8.0,2.5,8.0,128.0,6500.0,44.0,True,6.72,1080 x 2408 ,120.0, Punch Hole,50.0,8.0,2,1.0,False,,Android,15.0
+oppo,Oppo A5 Pro 5G,18995,58.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,8.0,128.0,5800.0,45.0,True,6.67,720 x 1604 ,120.0, Punch Hole,50.0,8.0,2,1.0,False,,Android,15.0
+vivo,Vivo Y39 5G,21999,55.0,True,True,False,False,False,Snapdragon 4 Gen2,8.0,2.2,8.0,128.0,6500.0,44.0,True,6.68,720 x 1608 ,120.0, Punch Hole,50.0,8.0,2,1.0,False,,Android,15.0
+oppo,Oppo F29 Pro (12GB RAM + 256GB),36999,66.0,True,True,False,False,False,Dimensity 7300,8.0,2.5,12.0,256.0,6000.0,80.0,True,6.7,1080 x 2412 ,120.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,14.0
+samsung,Samsung Galaxy M06 (6GB RAM + 128GB),15499,,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,5000.0,25.0,True,6.74,720 x 1600 ,90.0, Water Drop Notch,50.0,8.0,2,1.0,True,1536.0,Android,15.0
+xiaomi,Xiaomi Redmi 14C 5G (4GB RAM + 128GB),16382,53.0,True,True,False,False,False,Snapdragon 4 Gen2,8.0,2.2,4.0,128.0,5160.0,18.0,True,6.88,720 x 1640 ,120.0, Water Drop Notch,50.0,8.0,2,1.0,True,1024.0,Android,14.0
+oppo,OPPO Reno 13 Pro 5G,39542,79.0,True,True,True,True,False,Dimensity 8350,8.0,3.35,12.0,256.0,5800.0,80.0,True,6.83,1272 x 2800 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,15.0
+oppo,OPPO Reno 13 5G (8GB+256GB),43890,72.0,True,True,True,True,False,Dimensity 8350,8.0,3.35,8.0,256.0,5600.0,80.0,True,6.59,1256 x 2760 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,15.0
+xiaomi,Xiaomi Redmi A4 5G (4GB RAM + 128GB),15998,50.0,True,True,False,False,False,Snapdragon 4s Gen2,8.0,2.0,4.0,128.0,5160.0,18.0,True,6.88,720 x 1640 ,120.0, Water Drop Notch,50.0,5.0,2,1.0,True,1024.0,Android,14.0
+oppo,Oppo Find X8 Pro 5G,97900,,True,True,True,True,False,Dimensity 9400,8.0,3.63,16.0,512.0,5910.0,80.0,True,6.78,1264 x 2780 ,120.0, Punch Hole,50.0,32.0,4,1.0,False,,Android,15.0
+vivo,Vivo Y300 5G,25999,61.0,True,True,False,False,False,Snapdragon 4 Gen2,8.0,2.2,8.0,128.0,5000.0,80.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,50.0,32.0,2,1.0,True,2048.0,Android,14.0
+samsung,Samsung Galaxy A16 5G,21499,58.0,True,True,False,True,False,Dimensity 6300,8.0,2.4,8.0,128.0,5000.0,25.0,True,6.7,1080 x 2340 ,90.0, Water Drop Notch,50.0,13.0,3,1.0,True,1536.0,Android,14.0
+vivo,Vivo Y300 Plus,25999,59.0,True,True,False,False,False,Snapdragon 695,8.0,2.2,8.0,128.0,5000.0,44.0,True,6.78,2400 x 1080 ,120.0, Punch Hole,50.0,32.0,2,1.0,True,1024.0,Android,14.0
+google,Google Pixel 9 Pro Fold,135900,,True,True,False,True,False,Tensor G4,8.0,3.1,16.0,256.0,4650.0,,True,8.03,2152 x 2076 ,120.0, Punch Hole,48.0,10.0,3,2.0,False,,Android,14.0
+samsung,Samsung Galaxy A06,11285,,True,False,False,False,False,Helio G85,8.0,2.0,4.0,64.0,5000.0,25.0,True,6.74,720 x 1600 ,60.0,,50.0,8.0,2,1.0,True,1024.0,Android,14.0
+oppo,OPPO F27 (8GB RAM + 256GB),28999,62.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,8.0,256.0,5000.0,45.0,True,6.67,1080 x 2412 ,120.0, Punch Hole,50.0,32.0,2,1.0,True,2048.0,Android,14.0
+oppo,OPPO F27 5G,24999,61.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,8.0,128.0,5000.0,45.0,True,6.67,1080 x 2412 ,120.0, Punch Hole,50.0,32.0,2,1.0,True,2048.0,Android,14.0
+oneplus,OnePlus Open 5G Apex Edition,149999,,True,True,True,True,False,Snapdragon 8 Gen2,8.0,3.2,16.0,1024.0,4805.0,67.0,True,7.82,2268 x 2440 ,120.0, Punch Hole,64.0,32.0,3,2.0,False,,,
+oppo,OPPO A3x 5G,15998,,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,5100.0,45.0,True,6.67,720 x 1604 ,120.0, Punch Hole,8.0,5.0,1,1.0,True,,Android,14.0
+samsung,Samsung Galaxy M35 5G (8GB RAM + 128GB),29999,61.0,True,True,False,True,False,Exynos 1380,8.0,2.4,8.0,128.0,6000.0,25.0,True,6.6,1080 x 2340 ,120.0, Punch Hole,50.0,13.0,3,1.0,True,1024.0,Android,14.0
+vivo,Vivo X Fold 3 Pro,114849,,True,True,True,True,False,Snapdragon 8 Gen3,8.0,3.3,16.0,512.0,5700.0,100.0,True,8.03,2200 x 2480 ,120.0, Punch Hole,64.0,32.0,3,2.0,False,,,
+vivo,Vivo Y18,15999,,True,False,False,False,False,Helio G85,8.0,2.0,4.0,64.0,5000.0,15.0,True,6.56,720 x 1612 ,90.0, Water Drop Notch,50.0,8.0,2,1.0,True,,Android,14.0
+samsung,Samsung Galaxy A55 5G (12GB RAM + 256GB),48490,66.0,True,True,False,True,True,Exynos 1480,8.0,2.7,12.0,256.0,5000.0,25.0,True,6.6,1080 x 2340 ,120.0, Punch Hole,50.0,32.0,3,1.0,True,1024.0,Android,14.0
+samsung,Samsung Galaxy A55 5G (8GB RAM + 256GB),45890,64.0,True,True,False,True,True,Exynos 1480,8.0,2.7,8.0,256.0,5000.0,25.0,True,6.6,1080 x 2340 ,120.0, Punch Hole,50.0,32.0,3,1.0,True,1024.0,Android,14.0
+motorola,Motorola Moto G34 5G,17999,54.0,True,True,False,False,False,Snapdragon 695,8.0,2.2,4.0,128.0,5000.0,18.0,True,6.5,720 x 1600 ,120.0, Punch Hole,50.0,16.0,2,1.0,True,1024.0,Android,14.0
+oppo,OPPO Reno 11 Pro 5G,44999,72.0,True,True,True,True,False,Dimensity 8200,8.0,3.1,12.0,256.0,4600.0,80.0,True,6.7,1080 x 2412 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,14.0
+xiaomi,Xiaomi Redmi Note 13 5G (8GB RAM + 256GB),24999,66.0,True,True,True,False,False,Dimensity 6080,8.0,2.4,8.0,256.0,5000.0,33.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,108.0,16.0,3,1.0,True,1024.0,Android,13.0
+oppo,OPPO Find N3 Flip,64999,,True,True,False,True,False,Dimensity 9200,8.0,3.05,12.0,256.0,4300.0,44.0,True,6.8,1080 x 2520 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,,
+samsung,Samsung Galaxy S23 FE 5G (8GB RAM + 256GB),84999,70.0,True,True,False,True,False,Exynos 2200,8.0,2.8,8.0,256.0,4500.0,25.0,True,6.4,1080 x 2340 ,120.0, Punch Hole,50.0,10.0,3,1.0,False,,Android,13.0
+samsung,Samsung Galaxy S21 FE (Snapdragon + 8GB RAM + 128GB),49999,70.0,True,True,False,True,False,Snapdragon 888,8.0,2.84,8.0,128.0,4500.0,25.0,True,6.4,1080 x 2340 ,120.0, Punch Hole,12.0,32.0,3,1.0,False,,Android,13.0
+motorola,Motorola Edge 40 Neo (12GB RAM + 256GB),29999,66.0,True,True,False,True,False,Dimensity 7030,8.0,2.5,12.0,256.0,5000.0,68.0,True,6.55,1080 x 2400 ,144.0, Punch Hole,50.0,32.0,2,1.0,False,,Android,13.0
+motorola,Motorola Moto G84 5G,22999,62.0,True,True,False,True,False,Snapdragon 695,8.0,2.2,12.0,256.0,5000.0,30.0,True,6.55,1080 x 2400 ,120.0, Punch Hole,50.0,16.0,2,1.0,True,,Android,13.0
+samsung,Samsung Galaxy F34 5G,24499,61.0,True,True,False,True,False,Exynos 1280,8.0,2.4,6.0,128.0,6000.0,25.0,True,6.5,1080 x 2340 ,120.0, Water Drop Notch,50.0,13.0,3,1.0,True,1024.0,Android,13.0
+samsung,Samsung Galaxy Z Flip 5,62999,76.0,False,True,False,True,False,Snapdragon 8 Gen 2,8.0,3.2,8.0,256.0,3700.0,25.0,True,6.7,1080 x 2640 ,120.0, Punch Hole,12.0,10.0,2,1.0,False,,,
+oppo,Oppo Reno 10 Pro Plus,59999,74.0,True,True,True,True,False,Snapdragon 8+ Gen1,8.0,3.2,12.0,256.0,4700.0,100.0,True,6.74,1240 x 2772 ,120.0, Punch Hole,64.0,32.0,3,1.0,False,,Android,13.0
+samsung,Samsung Galaxy F54,35999,68.0,True,True,False,True,False,Exynos 1380,8.0,2.4,8.0,256.0,6000.0,25.0,True,6.7,1080 x 2408 ,120.0, Punch Hole,108.0,32.0,3,1.0,True,1024.0,Android,13.0
+infinix,Infinix Hot 30i,9499,,True,False,False,False,False,Helio G37,8.0,2.3,8.0,128.0,5000.0,10.0,True,6.6,720 x 1612 ,90.0, Water Drop Notch,50.0,8.0,2,1.0,True,1024.0,Android,12.0
+samsung,Samsung Galaxy A34 5G (8GB RAM + 128GB),35499,66.0,True,True,False,True,False,Dimensity 1080,8.0,2.6,8.0,128.0,5000.0,25.0,True,6.6,1080 x 2340 ,120.0, Water Drop Notch,48.0,13.0,3,1.0,True,1024.0,Android,13.0
+samsung,Samsung Galaxy A34 5G (8GB RAM + 256GB),39499,67.0,True,True,False,True,False,Dimensity 1080,8.0,2.6,8.0,256.0,5000.0,25.0,True,6.6,1080 x 2340 ,120.0, Water Drop Notch,48.0,13.0,3,1.0,True,1024.0,Android,13.0
+motorola,Motorola Moto E13 (4GB RAM + 64GB),10999,,True,False,False,False,False,Tiger T606,8.0,1.6,4.0,64.0,5000.0,10.0,True,6.5,720 x 1600 ,60.0,,13.0,5.0,1,1.0,True,1024.0,Android,13.0
+poco,Poco X5 Pro (8GB RAM + 256GB),24999,64.0,True,True,True,False,False,Snapdragon 778G,8.0,2.4,8.0,256.0,5000.0,67.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,108.0,16.0,3,1.0,False,,Android,12.0
+realme,Realme C30s (4GB RAM + 64GB),8499,,True,False,False,False,False,Unisoc SC9863A,8.0,1.6,4.0,64.0,5000.0,10.0,True,6.5,720 x 1600 ,60.0,,8.0,5.0,1,1.0,True,1024.0,Android,12.0
+google,Google Pixel 6 Pro,47889,70.0,True,True,False,True,False,Tensor ,8.0,2.8,12.0,128.0,5003.0,30.0,True,6.71,1440 x 3120 ,120.0, Punch Hole,50.0,11.1,3,1.0,False,,Android,12.0
+google,Google Pixel 6 Pro (12GB RAM + 256GB),52181,71.0,True,True,False,True,False,Tensor ,8.0,2.8,12.0,256.0,5003.0,30.0,True,6.71,1440 x 3120 ,120.0, Punch Hole,50.0,11.1,3,1.0,False,,Android,12.0
+vivo,Vivo V25 Pro 5G,29999,66.0,True,True,False,False,False,Dimensity 1300,8.0,3.0,8.0,128.0,4830.0,66.0,True,6.56,1080 x 2376 ,120.0, Punch Hole,64.0,32.0,3,1.0,False,,Android,12.0
+samsung,Samsung Galaxy Z Fold 4,89999,,True,True,False,True,False,Snapdragon  8+ Gen1,8.0,3.2,12.0,256.0,4400.0,25.0,True,7.6,1812 x 2176 ,120.0, Punch Hole,50.0,10.0,3,2.0,False,,Android,12.0
+vivo,Vivo V25 Pro (12GB RAM + 256GB),39999,68.0,True,True,False,False,False,Dimensity 1300,8.0,3.0,12.0,256.0,4830.0,66.0,True,6.56,1080 x 2376 ,120.0, Punch Hole,64.0,32.0,3,1.0,False,,Android,12.0
+poco,Poco F4 5G,22990,62.0,True,True,False,True,False,Snapdragon  870,8.0,3.2,6.0,128.0,4500.0,67.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,64.0,20.0,3,1.0,False,,Android,12.0
+poco,Poco F4 5G (8GB RAM + 128GB),22990,63.0,True,True,False,True,False,Snapdragon  870,8.0,3.2,8.0,128.0,4500.0,67.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,64.0,20.0,3,1.0,False,,Android,12.0
+motorola,Motorola Edge 30 5G (8GB RAM + 128GB),34999,64.0,True,True,False,True,False,Snapdragon 778G+,8.0,2.5,8.0,128.0,4020.0,33.0,True,6.5,1080 x 2400 ,144.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,12.0
+poco,Poco M4 5G,13899,53.0,True,True,True,False,False,Dimensity 700 5G,8.0,2.2,4.0,64.0,5000.0,18.0,True,6.58,1080 x 2400 ,90.0, Water Drop Notch,50.0,8.0,2,1.0,True,512.0,Android,12.0
+xiaomi,Xiaomi 12 Pro 5G (12GB RAM + 256GB),39990,75.0,True,True,True,True,False,Snapdragon 8 Gen1,8.0,3.0,12.0,256.0,4600.0,120.0,True,6.73,1440 x 3200 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,12.0
+oneplus,OnePlus 10R 5G,30999,63.0,True,True,False,True,False,Dimensity 8100 Max,8.0,2.85,8.0,128.0,5000.0,80.0,True,6.7,1080 x 2412 ,120.0, Punch Hole,50.0,16.0,3,1.0,False,,Android,12.0
+realme,Realme GT 2 Pro 5G,32490,68.0,True,True,False,True,False,Snapdragon 8 Gen1,8.0,3.0,8.0,128.0,5000.0,65.0,True,6.7,1440 x 3216 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,12.0
+poco,POCO M4 Pro 4G,15490,53.0,True,False,True,False,False,Helio G96,8.0,2.05,6.0,64.0,5000.0,33.0,True,6.43,1080 x 2400 ,90.0, Punch Hole,64.0,16.0,3,1.0,True,1024.0,Android,11.0
+realme,Realme 9 Pro Plus 5G,24750,59.0,True,True,False,False,False,Dimensity  920 5G,8.0,2.5,6.0,128.0,4500.0,60.0,True,6.4,1080 x 2400 ,90.0, Punch Hole,50.0,16.0,3,1.0,False,,Android,12.0
+xiaomi,Xiaomi Mi 11i 5G,20300,59.0,True,True,True,False,False,Dimensity  920 5G,8.0,2.5,6.0,128.0,5160.0,67.0,True,6.67,2400 x 1080 ,120.0, Punch Hole,108.0,16.0,3,1.0,True,1024.0,Android,11.0
+xiaomi,Xiaomi Mi 11 Lite NE 5G,22005,59.0,True,True,True,True,False,Snapdragon  778G ,8.0,2.4,6.0,128.0,4250.0,33.0,True,6.55,1080 x 2400 ,90.0, Punch Hole,64.0,20.0,3,1.0,True,,Android,11.0
+xiaomi,Xiaomi Mi 11 Lite,15990,55.0,True,False,True,False,False,Snapdragon 732G,8.0,2.3,6.0,128.0,4250.0,33.0,True,6.55,1080 x 2400 ,90.0, Punch Hole,64.0,16.0,3,1.0,True,512.0,Android,11.0
+oppo,OPPO A74 5G,17990,54.0,True,True,False,False,False,Snapdragon  480 ,8.0,2.0,6.0,128.0,5000.0,18.0,True,6.5,1080 x 2400 ,90.0, Punch Hole,48.0,8.0,3,1.0,True,,Android,11.0
+motorola,Motorola Moto G60,17999,58.0,True,False,False,True,False,Snapdragon  732G,8.0,2.3,6.0,128.0,6000.0,20.0,True,6.78,1080 x 2460 ,120.0, Punch Hole,108.0,32.0,3,1.0,True,1024.0,Android,11.0
+realme,Realme C25,9999,,True,False,False,False,False,Helio G70,8.0,2.0,4.0,64.0,6000.0,18.0,True,6.5,1600 x 720 ,60.0,,13.0,8.0,3,1.0,True,256.0,Android,11.0
+realme,Realme C21 (4GB RAM + 64GB),9999,,True,False,False,False,False,Helio G35,8.0,2.3,4.0,64.0,5000.0,,False,6.5,1600 x 720 ,60.0,,13.0,5.0,3,1.0,True,256.0,Android,10.0
+oneplus,OnePlus 9 Pro (12GB RAM + 256GB),54999,77.0,True,True,False,True,False,Snapdragon 888,8.0,2.84,12.0,256.0,4500.0,65.0,True,6.7,1440 x 3216 ,120.0, Punch Hole,48.0,16.0,4,1.0,False,,Android,11.0
+samsung,Samsung Galaxy A52 (8GB RAM + 128GB),24999,63.0,True,False,False,False,False,Snapdragon  720G,8.0,2.3,8.0,128.0,4500.0,25.0,True,6.5,1080 x 2400 ,90.0, Punch Hole,64.0,32.0,4,1.0,True,1024.0,Android,11.0
+vivo,Vivo V20 Pro,29990,58.0,True,True,False,False,False,Snapdragon 765G ,8.0,2.4,8.0,128.0,4000.0,33.0,True,6.44,1080 x 2400 ,60.0,,64.0,44.0,3,2.0,False,,Android,10.0
+realme,Realme Narzo 20A,8499,,True,False,False,False,False,Snapdragon 665,8.0,2.0,3.0,32.0,5000.0,,False,6.5,720 x 1600 ,60.0,,12.0,8.0,3,1.0,True,256.0,Android,10.0
+realme,Realme Narzo 20,10499,,True,False,False,False,False,Helio G85 ,8.0,2.0,4.0,64.0,6000.0,18.0,True,6.5,720 x 1600 ,60.0,,48.0,8.0,3,1.0,True,256.0,Android,10.0
+xiaomi,Xiaomi Redmi 9i (4GB RAM + 128GB),9299,,True,False,False,False,False,Helio G25,8.0,2.0,4.0,128.0,5000.0,10.0,True,6.53,720 x 1600 ,60.0,,13.0,5.0,1,1.0,True,512.0,Android,10.0
+samsung,Samsung Galaxy Note 20 Ultra 5G,116000,75.0,True,True,False,True,False,Exynos 990,8.0,2.73,12.0,256.0,4500.0,25.0,True,6.9,1440 x 3088 ,120.0, Punch Hole,108.0,10.0,3,1.0,True,1024.0,Android,10.0
+realme,Realme X3 SuperZoom Edition (12GB RAM + 256GB),26499,54.0,True,False,False,False,False,Snapdragon 855+,8.0,2.96,12.0,256.0,4200.0,30.0,True,6.57,1080 x 2400 ,120.0, Dual Punch Hole,64.0,32.0,4,2.0,False,,Android,10.0
+xiaomi,Xiaomi Redmi 6,7999,,True,False,False,False,False,Helio P22,8.0,2.0,3.0,32.0,3000.0,,False,5.45,1440 x 720 ,60.0,,12.0,5.0,2,1.0,True,256.0,Android,8.1
+ringme,Ringme Bold 26 Ultra,9499,,True,False,False,False,False,,2.0,,4.0,64.0,5000.0,,False,6.79,1640 x 720 ,60.0,,13.0,,1,,False,,Android,12.0
+ringme,Ringme Bold 17 Pro,9480,,True,False,False,False,False,,2.0,1.7,4.0,64.0,4000.0,,False,6.68,1640 x 720 ,60.0,,13.0,,1,,False,,Android,12.0
+samsung,Samsung Galaxy Z Flip 8 5G (12GB RAM + 512GB),144999,,True,True,False,True,True,Exynos 2600,10.0,3.8,12.0,512.0,4300.0,25.0,True,6.9,1080 x 2520 ,120.0, Punch Hole,50.0,10.0,2,1.0,False,,,
+hmd,HMD Vibe 2 5G (6GB RAM + 128GB),18999,52.0,True,True,False,False,False,Unisoc T8200,8.0,2.3,6.0,128.0,6000.0,18.0,True,6.75,720 x 1600 ,120.0, Water Drop Notch,50.0,8.0,2,1.0,True,1024.0,Android,16.0
+infinix,Infinix Smart 20 (4GB RAM + 128GB),13135,,True,False,True,False,False,Helio G81 Ultimate,8.0,2.0,4.0,128.0,5200.0,15.0,True,6.78,720 x 1576 ,120.0, Punch Hole,8.0,8.0,1,1.0,True,2048.0,Android,16.0
+peace,Peace Nova 17 Pro 4G (6GB RAM + 64GB),10500,,True,False,False,False,False,MTK6739,1.0,,6.0,64.0,5000.0,,False,6.56,1640 x 720 ,60.0,,20.0,8.0,1,1.0,True,128.0,,
+hmd,HMD Vibe 2 5G (4GB RAM + 128GB),16999,50.0,True,True,False,False,False,Unisoc T8200,8.0,2.3,4.0,128.0,6000.0,18.0,True,6.75,720 x 1600 ,120.0, Water Drop Notch,50.0,8.0,2,1.0,True,1024.0,Android,16.0
+motorola,Motorola Razr Fold (16GB RAM + 512GB),159999,,True,True,False,True,True,Snapdragon 8 Gen5,8.0,3.8,16.0,512.0,6000.0,80.0,True,8.09,2232 x 2484 ,120.0, Punch Hole,50.0,32.0,3,2.0,False,,,
+itel,Itel Zeno 200,9999,,True,False,True,False,False,Unisoc T7100,8.0,1.8,4.0,128.0,5000.0,,True,6.75,720 x 1600 ,120.0, Water Drop Notch,13.0,,1,1.0,True,,Android,15.0
+lava,Lava Yuva Star 3,11499,,True,False,False,False,False,UNISOC 9863a,8.0,,4.0,64.0,5000.0,10.0,True,6.75,720 x 1600 ,90.0, Punch Hole,13.0,5.0,2,1.0,True,256.0,Android,15.0
+xiaomi,Xiaomi Redmi A7 4G,12499,,True,False,False,False,False,Unisoc T7250,8.0,1.8,3.0,64.0,5200.0,15.0,True,6.88,1640 x 720 ,120.0, Water Drop Notch,13.0,8.0,1,1.0,True,2048.0,Android,15.0
+tecno,Tecno POP X 5G (6GB RAM + 128GB),17999,53.0,True,True,True,False,False,Dimensity 6400,8.0,2.5,6.0,128.0,6500.0,45.0,True,6.78,720 x 1576 ,120.0, Punch Hole,13.0,8.0,1,1.0,True,1024.0,Android,16.0
+peace,Peace Honor 10 (4GB RAM + 64GB),8999,,True,False,False,False,False,Helio,1.0,0.0013,4.0,64.0,3000.0,,False,4.5,412 x 960 ,60.0,,8.0,,1,,False,,Android,14.0
+wobble,Wobble One 5G (12GB RAM + 256GB),29999,68.0,True,True,False,False,False,Dimensity 7400,8.0,2.6,12.0,256.0,5000.0,33.0,True,6.67,1080 x 1920 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,15.0
+wobble,Wobble One,26999,66.0,True,True,False,False,False,Dimensity 7400,8.0,2.6,8.0,128.0,5000.0,33.0,True,6.67,1080 x 1920 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,15.0
+tecno,Tecno Spark 50 5G (6GB RAM + 128GB),21999,55.0,True,True,True,False,False,Dimensity 6400,8.0,2.5,6.0,128.0,6500.0,45.0,True,6.78,720 x 1576 ,120.0, Punch Hole,50.0,8.0,1,1.0,True,,Android,16.0
+itel,itel Zeno 100,8899,,True,False,True,False,False,Unisoc T7100,8.0,1.8,3.0,64.0,5000.0,,True,6.6,720 x 1612 ,90.0, Water Drop Notch,8.0,5.0,1,1.0,True,,Android,15.0
+itel,itel Zeno 100 (4GB RAM + 64GB),10999,,True,False,True,False,False,Unisoc T7100,8.0,1.8,4.0,64.0,5000.0,,True,6.6,720 x 1612 ,90.0, Water Drop Notch,8.0,5.0,1,1.0,True,,Android,15.0
+realme,Realme C83 5G (4GB RAM + 128GB),17999,52.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,7000.0,15.0,True,6.8,720 x 1570 ,144.0, Punch Hole,13.0,5.0,1,1.0,True,2048.0,Android,16.0
+infinix,Infinix Note Edge 5G (8GB RAM + 128GB),26999,66.0,True,True,True,True,False,Dimensity 7100,8.0,2.4,8.0,128.0,6500.0,45.0,True,6.78,1208 x 2644 ,120.0, Punch Hole,50.0,13.0,2,1.0,False,,Android,16.0
+realme,Realme P4 Lite 4G (4GB RAM + 128GB),13719,,True,False,False,False,False,Unisoc T7250,8.0,1.8,4.0,128.0,6300.0,15.0,True,6.74,720 x 1600 ,60.0,,13.0,5.0,1,1.0,True,,Android,15.0
+realme,Realme P4 Lite 4G,12719,,True,False,False,False,False,Unisoc T7250,8.0,1.8,4.0,64.0,6300.0,15.0,True,6.74,720 x 1600 ,60.0,,13.0,5.0,1,1.0,True,,Android,15.0
+tecno,Tecno Spark GO 3,11829,,True,False,True,False,False,Unisoc T7250,8.0,1.8,4.0,64.0,5000.0,15.0,True,6.74,720 x 1600 ,120.0, Punch Hole,13.0,8.0,1,1.0,True,1024.0,Android,15.0
+foneme,Foneme F17 Pro,5900,,True,False,False,False,False,Helio,,0.512,2.0,16.0,2000.0,,True,4.0,480 x 320 ,60.0,,5.0,2.0,1,1.0,False,,Android,8.1
+peace,Peace Nova 17 Pro 4G (6GB RAM + 128GB),11999,,True,False,False,False,False,MTK6739,1.0,,6.0,128.0,5000.0,,False,6.56,1640 x 720 ,60.0,,20.0,8.0,1,1.0,True,128.0,,
+itel,itel Zeno 20 Max,7990,,True,False,False,False,False,UNISOC T7100,8.0,,4.0,64.0,5000.0,15.0,True,6.6,720 x 1612 ,90.0, Water Drop Notch,13.0,5.0,2,1.0,True,,Android,14.0
+peace,Peace Nova 17 Pro 4G,9999,,True,False,False,False,False,MTK6739,1.0,,4.0,64.0,5000.0,,False,6.56,1640 x 720 ,60.0,,20.0,8.0,1,1.0,True,128.0,,
+peace,Peace Honor 20,6600,,True,False,False,False,False,Helio,1.0,0.0013,3.0,32.0,2000.0,,False,4.5,412 x 960 ,60.0,,8.0,5.0,1,1.0,False,,Android,12.0
+ikall,iKall Z10 4G 2025,7999,,True,False,False,False,False,,8.0,2.0,4.0,64.0,4000.0,,False,6.53,720 x 1600 ,60.0,,20.0,8.0,1,1.0,True,,Android,14.0
+lava,Lava Shark 5G (4GB RAM + 128GB),14229,,True,True,False,False,False,Unisoc T765,8.0,,4.0,128.0,5000.0,,True,6.75,720 x 1600 ,90.0, Punch Hole,13.0,5.0,1,1.0,True,1024.0,Android,15.0
+lava,Lava Shark 2,11799,,True,False,False,False,False,Unisoc T2750,8.0,1.8,4.0,64.0,5000.0,18.0,True,6.75,720 x 1612 ,60.0,,50.0,8.0,1,1.0,True,256.0,Android,15.0
+apple,Apple iPhone Air (512GB),121900,66.0,True,True,False,True,True,Apple A19 Pro,6.0,,8.0,512.0,3149.0,,True,6.5,1260 x 2736 ,60.0,,48.0,18.0,1,1.0,False,,iOS,26.0
+apple,Apple iPhone Air (1TB),141900,67.0,True,True,False,True,True,Apple A19 Pro,6.0,,8.0,1024.0,3149.0,,True,6.5,1260 x 2736 ,60.0,,48.0,18.0,1,1.0,False,,iOS,26.0
+oppo,Oppo A5x 5G (6GB RAM + 128GB),21990,53.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,6000.0,45.0,True,6.67,720 x 1604 ,120.0, Punch Hole,32.0,5.0,1,1.0,True,,Android,15.0
+realme,Realme 15 5G (12GB RAM + 256GB),33999,67.0,True,True,False,False,False,Dimensity 7300 Plus,8.0,,12.0,256.0,7000.0,80.0,True,6.8,1280 x 2800 ,144.0, Punch Hole,50.0,50.0,2,1.0,False,,Android,15.0
+samsung,Samsung Galaxy Z Flip 7 FE 5G,79999,,True,True,False,True,True,Exynos 2400,8.0,3.2,8.0,128.0,4000.0,25.0,True,6.7,1080 x 2640 ,120.0, Punch Hole,50.0,10.0,2,1.0,False,,,
+samsung,Samsung Galaxy Z Fold 7 (12GB RAM + 512GB),186999,,True,True,False,True,True,Snapdragon 8 Elite for Galaxy,8.0,4.47,12.0,512.0,4400.0,25.0,True,8.0,1968 x 2184 ,120.0, Punch Hole,200.0,10.0,3,2.0,False,,Android,16.0
+samsung,Samsung Galaxy Z Flip 7 5G (12GB RAM+512GB),121999,,True,True,False,True,True,Exynos 2500,10.0,3.3,12.0,512.0,4300.0,25.0,True,6.9,1080 x 2520 ,120.0, Punch Hole,50.0,10.0,2,1.0,False,,,
+iqoo,iQOO Z10 Lite 5G (6GB RAM + 128GB),23891,52.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,6000.0,15.0,True,6.74,720 x 1600 ,90.0,,50.0,5.0,2,1.0,False,,Android,15.0
+realme,Realme Narzo 80 Lite (6GB RAM + 128GB),19780,53.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,6000.0,15.0,True,6.67,720 x 1604 ,120.0, Punch Hole,32.0,8.0,2,1.0,True,2048.0,Android,15.0
+blackzone,BlackZone Aviator,11999,,True,False,False,False,False,Snapdragon 710,8.0,2.2,12.0,128.0,5000.0,,False,6.3,1560 x 720 ,60.0,,12.0,20.0,2,1.0,False,,Android,14.0
+alcatel,Alcatel V3 Classic (6GB RAM + 128GB),14990,55.0,True,True,False,True,False,Dimensity 6300,8.0,2.4,6.0,128.0,5200.0,18.0,True,6.67,720 x 1600 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,2048.0,Android,15.0
+lava,Lava Shark 5G,13420,,True,True,False,False,False,Unisoc T765,8.0,,4.0,64.0,5000.0,,True,6.75,720 x 1600 ,90.0, Punch Hole,13.0,5.0,1,1.0,True,1024.0,Android,15.0
+alcatel,Alcatel V3 Classic,13480,55.0,True,True,False,True,False,Dimensity 6300,8.0,2.4,4.0,128.0,5200.0,18.0,True,6.67,720 x 1600 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,2048.0,Android,15.0
+acer,Acer Super ZX 5G  (8GB RAM + 128GB),18999,53.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,8.0,128.0,5000.0,33.0,True,6.8,1080 x 2400 ,120.0, Punch Hole,64.0,13.0,3,1.0,False,,Android,15.0
+realme,Realme C75 5G,17990,52.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,6000.0,45.0,True,6.67,720 x 1604 ,120.0, Punch Hole,32.0,8.0,1,1.0,True,,Android,15.0
+itel,itel A95 5G,10989,,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,5000.0,18.0,True,6.67,720 x 1600 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,,Android,14.0
+oppo,OPPO Reno 13 5G (12GB RAM + 512GB),49990,74.0,True,True,True,True,False,Dimensity 8350,8.0,3.35,12.0,512.0,5600.0,80.0,True,6.59,1256 x 2760 ,120.0, Punch Hole,50.0,50.0,3,1.0,False,,Android,15.0
+apple,Apple iPhone 16e (256GB),69900,64.0,True,True,False,True,True,Bionic A18,6.0,4.04,8.0,256.0,4005.0,,True,6.1,1170 x 2532 ,60.0,,48.0,12.0,1,1.0,False,,iOS,18.0
+samsung,Samsung Galaxy F06 5G (6GB RAM + 128GB),16439,,True,True,False,False,False,Dimensity 6300,8.0,2.4,6.0,128.0,5000.0,25.0,True,6.7,720 x 1600 ,60.0,,50.0,8.0,2,1.0,True,1024.0,Android,15.0
+apple,Apple iPhone 16e (512GB),89900,66.0,True,True,False,True,True,Bionic A18,6.0,4.04,8.0,512.0,4005.0,,True,6.1,1170 x 2532 ,60.0,,48.0,12.0,1,1.0,False,,iOS,18.0
+realme,Realme 14 Pro 5G (8GB RAM + 256GB),37990,63.0,True,True,False,False,False,Dimensity 7300 Energy,8.0,2.5,8.0,256.0,6000.0,45.0,True,6.77,1080 x 2392 ,120.0, Punch Hole,50.0,16.0,2,1.0,False,,Android,15.0
+lava,Lava Blaze Duo (8GB RAM + 128GB),19767,63.0,True,True,False,False,False,Dimensity 7025,8.0,2.5,8.0,128.0,5000.0,33.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,64.0,16.0,2,1.0,False,,,
+lava,Lava Blaze Duo,18899,62.0,True,True,False,False,False,Dimensity 7025,8.0,2.5,6.0,128.0,5000.0,33.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,64.0,16.0,2,1.0,False,,,
+oppo,Oppo Find X8 5G (16GB RAM + 512GB),89999,,True,True,True,True,False,Dimensity 9400,8.0,3.63,16.0,512.0,5630.0,80.0,True,6.59,1256 x 2760 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,15.0
+realme,Realme P1 Speed 5G,23990,63.0,True,True,False,False,False,Dimensity 7300 E,8.0,2.5,8.0,128.0,5000.0,45.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,50.0,16.0,2,1.0,True,2048.0,Android,14.0
+lava,Lava Agni 3 5G,22999,67.0,True,True,False,False,False,Dimensity 7300X,8.0,2.5,8.0,128.0,5000.0,66.0,True,6.78,1200 x 2652 ,120.0, Punch Hole,50.0,16.0,3,1.0,False,,,
+samsung,Samsung Galaxy M05,11999,,True,False,False,False,False,Helio G85,8.0,2.0,4.0,64.0,5000.0,25.0,True,6.7,720 x 1600 ,60.0,,50.0,8.0,2,1.0,True,1024.0,Android,14.0
+realme,Realme 13 Plus 5G (8GB RAM + 256GB),27970,66.0,True,True,False,True,False,Dimensity 7300 E,8.0,2.5,8.0,256.0,5000.0,80.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,50.0,16.0,2,1.0,True,2048.0,Android,14.0
+realme,Realme C63 5G,24999,53.0,True,True,False,False,False,Dimensity 6300,8.0,2.4,4.0,128.0,5000.0,10.0,True,6.67,720 x 1604 ,120.0, Punch Hole,32.0,8.0,2,1.0,True,2048.0,Android,14.0
+samsung,Samsung Galaxy Z Flip 6 (512GB),101999,,True,True,False,True,True,Snapdragon 8 Gen3,8.0,3.3,12.0,512.0,4000.0,25.0,True,6.7,1080 x 2640 ,120.0, Punch Hole,50.0,10.0,2,1.0,False,,,
+samsung,Samsung Galaxy Z Fold 6 (12GB RAM + 512GB),161999,,True,True,False,True,True,Snapdragon 8 Gen 3,8.0,3.39,12.0,512.0,4400.0,25.0,True,7.6,1856 x 2160 ,120.0, Punch Hole,50.0,10.0,3,2.0,False,,Android,14.0
+samsung,Samsung Galaxy M55 (8GB RAM + 256GB),31999,66.0,True,True,False,True,False,Snapdragon 7 Gen1,8.0,2.4,8.0,256.0,5000.0,45.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,50.0,50.0,3,1.0,True,1024.0,Android,14.0
+tecno,Tecno Pova 6 Pro (12GB RAM + 256GB),29990,67.0,True,True,True,True,False,Dimensity 6080,8.0,2.4,12.0,256.0,6000.0,70.0,True,6.78,1080 x 2436 ,120.0, Punch Hole,108.0,32.0,3,1.0,True,1024.0,Android,14.0
+motorola,Motorola Moto G24 Power,14999,52.0,True,False,False,False,False,Helio G85,8.0,2.0,4.0,128.0,6000.0,30.0,True,6.6,720 x 1612 ,90.0, Punch Hole,50.0,16.0,2,1.0,True,1024.0,Android,14.0
+samsung,Samsung Galaxy S24 (8GB RAM + 128GB),53899,74.0,True,True,False,True,True,Exynos 2400,10.0,3.2,8.0,128.0,4000.0,25.0,True,6.2,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,14.0
+samsung,Samsung Galaxy S24 (8GB RAM + 512GB),69999,76.0,True,True,False,True,True,Exynos 2400,10.0,3.2,8.0,512.0,4000.0,25.0,True,6.2,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,14.0
+xiaomi,Xiaomi Redmi Note 13 Pro 5G (8GB RAM + 256GB),30537,67.0,True,True,True,False,False,Snapdragon 7s Gen 2,8.0,2.4,8.0,256.0,5100.0,67.0,True,6.67,1220 x 2712 ,120.0, Punch Hole,200.0,16.0,3,1.0,False,,Android,13.0
+xiaomi,Xiaomi Redmi Note 13 5G (12GB RAM + 256GB),29999,66.0,True,True,True,False,False,Dimensity 6080,8.0,2.4,12.0,256.0,5000.0,33.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,108.0,16.0,3,1.0,True,1024.0,Android,13.0
+itel,itel A70 4G (4GB RAM + 256GB),8989,,True,False,False,False,False,Unisoc T603,8.0,,4.0,256.0,5000.0,10.0,True,6.6,720 x 1612 ,60.0,,13.0,8.0,2,1.0,True,2048.0,Android,13.0
+oppo,OPPO A79 5G,22999,55.0,True,True,False,False,False,Dimensity 6020,8.0,2.2,8.0,128.0,5000.0,33.0,True,6.72,1080 x 2400 ,90.0, Punch Hole,50.0,8.0,2,1.0,True,1024.0,Android,13.0
+apple,Apple iPhone 15 Pro Max (512GB),179900,74.0,True,True,False,True,False,Bionic A17 Pro,6.0,3.78,8.0,512.0,4441.0,,True,6.7,1290 x 2796 ,120.0, Dynamic Island,48.0,12.0,3,1.0,False,,iOS,17.0
+oppo,OPPO A38,15999,,True,False,False,False,False,Helio G85,8.0,2.0,4.0,128.0,5000.0,33.0,True,6.56,720 x 1612 ,90.0, Water Drop Notch,50.0,5.0,2,1.0,True,1024.0,Android,13.0
+oppo,OPPO A58 4G,18170,,True,False,True,False,False,Helio G85,8.0,2.0,6.0,128.0,5000.0,33.0,True,6.72,1080 x 2400 ,60.0,,50.0,8.0,2,1.0,True,1024.0,Android,13.0
+samsung,Samsung Galaxy F34 5G (8GB RAM + 128GB),25999,62.0,True,True,False,True,False,Exynos 1280,8.0,2.4,8.0,128.0,6000.0,25.0,True,6.5,1080 x 2340 ,120.0, Water Drop Notch,50.0,13.0,3,1.0,True,1024.0,Android,13.0
+samsung,Samsung Galaxy Z Fold 5,154999,,True,True,False,True,False,Snapdragon 8 Gen 2,8.0,3.36,12.0,256.0,4400.0,25.0,True,7.6,1812 x 2176 ,120.0, Punch Hole,50.0,10.0,3,2.0,False,,Android,13.0
+samsung,Samsung Galaxy Z Flip 5 (8GB RAM + 512GB),64999,77.0,False,True,False,True,False,Snapdragon 8 Gen 2,8.0,3.2,8.0,512.0,3700.0,25.0,True,6.7,1080 x 2640 ,120.0, Punch Hole,12.0,10.0,2,1.0,False,,,
+samsung,Samsung Galaxy Z Fold 5 (12GB RAM + 512GB),164999,,True,True,False,True,False,Snapdragon 8 Gen 2,8.0,3.36,12.0,512.0,4400.0,25.0,True,7.6,1812 x 2176 ,120.0, Punch Hole,50.0,10.0,3,2.0,False,,Android,13.0
+motorola,Motorola Razr 40,44990,77.0,True,True,False,True,False,Snapdragon 7 Gen1,8.0,2.4,8.0,256.0,4200.0,30.0,True,6.9,1080 x 2640 ,144.0, Punch Hole,64.0,32.0,2,1.0,False,,,
+samsung,Samsung Galaxy S21 FE (Snapdragon),74999,66.0,True,True,False,True,False,Snapdragon 888,8.0,2.84,8.0,256.0,4500.0,25.0,True,6.4,1080 x 2340 ,120.0, Punch Hole,12.0,32.0,3,1.0,False,,Android,13.0
+motorola,Motorola Razr 40 Ultra,54999,74.0,True,True,False,True,False,Snapdragon  8+ Gen1,8.0,3.2,8.0,256.0,3800.0,30.0,True,6.9,1080 x 2640 ,165.0, Punch Hole,13.0,32.0,2,1.0,False,,,
+oppo,OPPO F23,26950,63.0,True,True,False,False,False,Snapdragon  695,8.0,2.2,8.0,256.0,5000.0,67.0,True,6.72,1080 x 2400 ,120.0, Punch Hole,64.0,32.0,3,1.0,True,1024.0,Android,13.0
+xiaomi,Xiaomi Redmi 12C,13999,,True,False,False,False,False,Helio G85,8.0,2.0,4.0,64.0,5000.0,,False,6.71,720 x 1650 ,60.0,,50.0,5.0,2,1.0,True,1024.0,Android,12.0
+motorola,Motorola Moto G13,15999,,True,False,False,False,False,Helio G85,8.0,2.0,4.0,128.0,5000.0,10.0,True,6.5,720 x 1600 ,90.0, Punch Hole,50.0,8.0,3,1.0,True,512.0,Android,13.0
+samsung,Samsung Galaxy F14 5G (6GB RAM + 128GB),18490,52.0,True,True,False,False,False,Exynos 1330,8.0,,6.0,128.0,6000.0,25.0,True,6.6,2408 x 1080 ,60.0,,50.0,13.0,2,1.0,True,1024.0,Android,13.0
+motorola,Motorola Moto G32 (8GB RAM + 128GB),18999,53.0,True,False,False,False,False,Snapdragon 680,8.0,2.4,8.0,128.0,5000.0,33.0,True,6.55,1080 x 2400 ,90.0, Punch Hole,50.0,16.0,3,1.0,True,1024.0,Android,12.0
+poco,POCO X5 5G (8GB RAM + 256GB),23999,62.0,True,True,True,False,False,Snapdragon 695,8.0,2.2,8.0,256.0,5000.0,33.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,48.0,13.0,3,1.0,True,1024.0,Android,12.0
+poco,POCO X5 5G,20999,61.0,True,True,True,False,False,Snapdragon 695,8.0,2.2,6.0,128.0,5000.0,33.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,48.0,13.0,3,1.0,True,1024.0,Android,12.0
+motorola,Motorola Moto G73,21999,57.0,True,True,False,True,False,Dimensity 930,8.0,2.2,8.0,128.0,5000.0,30.0,True,6.5,1080 x 2400 ,120.0, Punch Hole,50.0,16.0,2,1.0,True,1024.0,Android,13.0
+samsung,Samsung Galaxy S23 (8GB RAM + 256GB),95999,75.0,True,True,False,True,False,Snapdragon 8 Gen 2,8.0,3.36,8.0,256.0,3900.0,25.0,True,6.1,1080 x 2340 ,120.0, Punch Hole,50.0,12.0,3,1.0,False,,Android,13.0
+poco,Poco X5 Pro,24999,63.0,True,True,True,False,False,Snapdragon 778G,8.0,2.4,6.0,128.0,5000.0,67.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,108.0,16.0,3,1.0,False,,Android,12.0
+samsung,Samsung Galaxy A23 5G,28990,55.0,True,True,False,False,False,Snapdragon 695,8.0,2.2,6.0,128.0,5000.0,25.0,True,6.6,1080 x 2408 ,120.0, Water Drop Notch,50.0,8.0,4,1.0,True,1024.0,Android,12.0
+oppo,Oppo A78,16999,54.0,True,True,False,False,False,Dimensity 700 5G,8.0,2.2,8.0,128.0,5000.0,33.0,True,6.56,720 x 1612 ,90.0, Water Drop Notch,50.0,8.0,2,1.0,True,,Android,12.0
+xiaomi,Xiaomi Redmi Note 12 (6GB RAM + 128GB),22990,59.0,True,True,True,False,False,Snapdragon 4 Gen 1,8.0,2.0,6.0,128.0,5000.0,33.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,48.0,13.0,3,1.0,True,1024.0,Android,12.0
+xiaomi,Xiaomi Redmi Note 12 Pro (8GB RAM + 128GB),28500,63.0,True,True,True,False,False,Dimensity 1080,8.0,2.6,8.0,128.0,5000.0,67.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,50.0,16.0,3,1.0,False,,Android,12.0
+xiaomi,Xiaomi Redmi Note 12 Pro Plus,36999,68.0,True,True,True,False,False,Dimensity 1080,8.0,2.6,8.0,256.0,4980.0,120.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,200.0,16.0,3,1.0,False,,Android,12.0
+samsung,Samsung Galaxy F04,11499,,True,False,False,False,False,Helio P35,8.0,2.3,4.0,64.0,5000.0,15.0,True,6.5,720 x 1600 ,60.0,,13.0,5.0,2,1.0,True,1024.0,Android,12.0
+tecno,Tecno Pova Neo 5G,17999,,True,False,False,False,False,Dimensity 810 5G,8.0,2.4,4.0,128.0,6000.0,18.0,True,6.8,1080 x 2400 ,120.0, Punch Hole,50.0,8.0,2,1.0,True,1024.0,Android,12.0
+oppo,OPPO A17K,12999,,True,False,False,False,False,Helio G35,8.0,2.3,3.0,64.0,5000.0,,False,6.56,720 x 1612 ,60.0,,8.0,5.0,1,1.0,True,1024.0,Android,12.0
+motorola,Motorola Moto G72 4G,18999,57.0,True,False,False,False,False,Helio  G99,8.0,2.2,6.0,128.0,5000.0,33.0,True,6.55,1080 x 2400 ,120.0, Punch Hole,108.0,16.0,3,1.0,True,,Android,12.0
+motorola,Motorola Moto E32,10499,,True,False,False,False,False,Helio G37,8.0,2.3,4.0,64.0,5000.0,10.0,True,6.5,720 x 1600 ,90.0, Punch Hole,50.0,8.0,2,1.0,True,1024.0,Android,12.0
+motorola,Motorola Edge 30 Fusion 5G,39990,68.0,True,True,False,True,False,Snapdragon 888+,8.0,2.9,8.0,128.0,4400.0,68.0,True,6.55,1080 x 2400 ,144.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,12.0
+samsung,Samsung Galaxy A53 (8GB RAM + 256GB),42999,64.0,True,True,False,True,False,Exynos 1280,8.0,2.4,8.0,256.0,5000.0,25.0,True,6.5,1080 x 2400 ,120.0, Punch Hole,64.0,32.0,4,1.0,True,1024.0,Android,12.0
+oppo,OPPO A77 (4GB RAM + 128 GB),15998,,True,False,False,False,False,Helio G35,8.0,2.3,4.0,128.0,5000.0,33.0,True,6.56,720 x 1600 ,60.0,,50.0,8.0,2,1.0,True,,Android,12.0
+motorola,Motorola Moto G62 5G,21999,57.0,True,True,False,False,False,Snapdragon  695,8.0,2.2,6.0,128.0,5000.0,,True,6.55,1080 x 2400 ,120.0, Punch Hole,50.0,16.0,3,1.0,True,1024.0,Android,12.0
+samsung,Samsung Galaxy Z Fold 4 (12GB RAM + 512GB),94999,,True,True,False,True,False,Snapdragon  8+ Gen1,8.0,3.2,12.0,512.0,4400.0,25.0,True,7.6,1812 x 2176 ,120.0, Punch Hole,50.0,10.0,3,2.0,False,,Android,12.0
+motorola,Motorola Moto G32,16999,,True,False,False,False,False,Snapdragon 680,8.0,2.4,4.0,64.0,5000.0,33.0,True,6.55,1080 x 2400 ,90.0, Punch Hole,50.0,16.0,3,1.0,True,1024.0,Android,12.0
+oneplus,OnePlus 10T (12GB RAM + 256GB),54999,68.0,True,True,False,True,False,Snapdragon 8+ Gen1,8.0,3.2,12.0,256.0,4800.0,150.0,True,6.7,1080 x 2412 ,120.0, Punch Hole,50.0,16.0,3,1.0,False,,Android,12.0
+samsung,Samsung Galaxy M13 5G (4GB RAM + 64GB),16999,50.0,True,True,False,False,False,Dimensity 700,8.0,2.2,4.0,64.0,5000.0,15.0,True,6.5,720 x 1600 ,90.0, Water Drop Notch,50.0,5.0,2,1.0,True,1024.0,Android,12.0
+oppo,OPPO Reno 8 Pro 5G,31990,66.0,True,True,False,True,False,Dimensity 8100-Max,8.0,2.85,12.0,256.0,4500.0,80.0,True,6.7,1080 x 2412 ,120.0, Punch Hole,50.0,32.0,3,1.0,False,,Android,12.0
+motorola,Motorola Moto G42,15900,52.0,True,False,False,True,False,Snapdragon 680,8.0,2.4,4.0,64.0,5000.0,20.0,True,6.47,1080 x 2400 ,60.0,,50.0,16.0,3,1.0,True,1024.0,Android,12.0
+samsung,Samsung Galaxy F13,14999,,True,False,False,False,False,Exynos 850,8.0,2.0,4.0,64.0,6000.0,15.0,True,6.6,2408 x 1080 ,60.0,,50.0,8.0,3,1.0,True,1024.0,Android,12.0
+samsung,Samsung Galaxy F13 (4GB RAM + 128GB),16999,50.0,True,False,False,True,False,Exynos 850,8.0,2.0,4.0,128.0,6000.0,15.0,True,6.6,2408 x 1080 ,60.0,,50.0,8.0,3,1.0,True,1024.0,Android,12.0
+motorola,Motorola Moto G82 (8GB RAM + 128GB),23499,59.0,True,True,False,True,False,Snapdragon 695,8.0,2.2,8.0,128.0,5000.0,30.0,True,6.6,1080 x 2400 ,120.0, Punch Hole,50.0,16.0,3,1.0,True,1024.0,Android,12.0
+realme,Realme GT Neo 3 5G (12GB RAM + 256GB),29990,68.0,True,True,False,True,False,Dimensity  8100,8.0,2.85,12.0,256.0,4500.0,150.0,True,6.7,1080 x 2412 ,120.0, Punch Hole,50.0,16.0,3,1.0,False,,Android,12.0
+realme,Realme GT Neo 3 5G,29990,63.0,True,True,False,True,False,Dimensity  8100,8.0,2.85,8.0,128.0,5000.0,80.0,True,6.7,1080 x 2412 ,120.0, Punch Hole,50.0,16.0,3,1.0,False,,Android,12.0
+poco,Poco M4 5G (6GB RAM + 128GB),17999,54.0,True,True,True,False,False,Dimensity 700 5G,8.0,2.2,6.0,128.0,5000.0,18.0,True,6.58,1080 x 2400 ,90.0, Water Drop Notch,50.0,8.0,2,1.0,True,512.0,Android,12.0
+oppo,OPPO F21 Pro 4G,21999,55.0,True,False,False,False,False,Snapdragon  680,8.0,2.4,8.0,128.0,4500.0,33.0,True,6.5,1080 x 2400 ,90.0, Punch Hole,64.0,32.0,3,1.0,True,256.0,Android,12.0
+oppo,OPPO F21 Pro 5G,27999,58.0,True,True,False,False,False,Snapdragon 695,8.0,2.2,8.0,128.0,4500.0,33.0,True,6.43,1080 x 2400 ,60.0,,64.0,16.0,3,1.0,True,1024.0,Android,12.0
+poco,Poco X4 Pro 5G (6GB RAM + 128GB),19989,61.0,True,True,True,False,False,Snapdragon 695 ,8.0,2.2,6.0,128.0,5000.0,67.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,64.0,16.0,3,1.0,True,1024.0,Android,11.0
+samsung,Samsung Galaxy A33 5G (8GB RAM + 128GB),28999,59.0,True,True,False,True,False,Exynos  1280,8.0,2.4,8.0,128.0,5000.0,25.0,True,6.4,1080 x 2400 ,90.0, Punch Hole,48.0,13.0,4,1.0,True,1024.0,Android,12.0
+oppo,OPPO A16e,13990,,True,False,False,False,False,Helio P22,8.0,2.0,3.0,32.0,4230.0,,False,6.52,720 x 1600 ,60.0,,13.0,5.0,1,1.0,True,1024.0,Android,11.0
+xiaomi,Xiaomi Redmi Note 11 Pro 4G,21939,58.0,True,False,True,False,False,Helio  G96,8.0,2.05,6.0,128.0,5000.0,67.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,108.0,16.0,4,1.0,True,1024.0,Android,11.0
+poco,Poco X4 Pro 5G,18900,58.0,True,True,True,False,False,Snapdragon 695 ,8.0,2.2,6.0,64.0,5000.0,67.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,64.0,16.0,3,1.0,True,1024.0,Android,11.0
+poco,Poco X4 Pro 5G (8GB RAM + 128GB),24999,62.0,True,True,True,False,False,Snapdragon 695 ,8.0,2.2,8.0,128.0,5000.0,67.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,64.0,16.0,3,1.0,True,1024.0,Android,11.0
+realme,Realme C35 (4GB RAM + 128GB),10999,,True,False,False,False,False,Tiger  T616,8.0,2.0,4.0,128.0,5000.0,18.0,True,6.6,1080 x 2408 ,90.0, Water Drop Notch,50.0,8.0,3,1.0,True,1024.0,Android,11.0
+oppo,OPPO A76,21498,,True,False,False,False,False,Snapdragon  680 ,8.0,2.4,6.0,128.0,5000.0,33.0,True,6.56,720 x 1612 ,90.0, Punch Hole,13.0,8.0,2,1.0,True,,Android,11.0
+xiaomi,Xiaomi Redmi Note 11 Pro Plus 5G,20999,64.0,True,True,True,False,False,Snapdragon  695,8.0,2.2,6.0,128.0,5000.0,67.0,True,6.67,1080 x 2400 ,120.0, Punch Hole,108.0,16.0,3,1.0,True,1024.0,Android,11.0
+samsung,Samsung Galaxy S22 Plus 5G,84998,75.0,True,True,False,True,False,Snapdragon  8 Gen1,8.0,3.0,8.0,128.0,4500.0,45.0,True,6.6,1080 x 2340 ,120.0, Punch Hole,50.0,10.0,3,1.0,False,,Android,12.0
+samsung,Samsung Galaxy S22 Plus 5G (8GB RAM + 256GB),105999,76.0,True,True,False,True,False,Snapdragon  8 Gen1,8.0,3.0,8.0,256.0,4500.0,45.0,True,6.6,1080 x 2340 ,120.0, Punch Hole,50.0,10.0,3,1.0,False,,Android,12.0
+iqoo,iQOO 9 Pro 5G,41999,75.0,True,True,False,True,False,Snapdragon 8 Gen1,8.0,3.0,8.0,256.0,4700.0,120.0,True,6.78,1440 x 3200 ,120.0, Punch Hole,50.0,16.0,3,1.0,False,,Android,12.0
+poco,POCO M4 Pro 4G (6GB RAM + 128GB),17999,54.0,True,False,True,False,False,Helio G96,8.0,2.05,6.0,128.0,5000.0,33.0,True,6.43,1080 x 2400 ,90.0, Punch Hole,64.0,16.0,3,1.0,True,1024.0,Android,11.0
+realme,Realme 9i (4GB RAM + 128GB),19990,52.0,True,False,False,False,False,Snapdragon  680,8.0,2.4,4.0,128.0,5000.0,33.0,True,6.6,1080 x 2412 ,90.0, Punch Hole,50.0,16.0,3,1.0,True,1024.0,Android,11.0
