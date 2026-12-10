@@ -1,0 +1,7 @@
+.git
+.idea
+out
+results
+.mcp.json
+*.iml
+.DS_Store
