@@ -1,9 +1,7 @@
 package app;
 
 import com.sun.net.httpserver.HttpServer;
-import data.CsvPhoneRepository;
-import data.ReleaseYearTable;
-import data.UpdateSupportTable;
+import data.PhoneData;
 import history.CsvHistoryRepository;
 import history.HistoryRepository;
 import history.MongoHistoryRepository;
@@ -11,7 +9,6 @@ import service.PhoneService;
 import web.CompareHandler;
 import web.HomeHandler;
 import web.OptionsHandler;
-import web.StaticHandler;
 
 import java.io.File;
 import java.io.IOException;
@@ -37,11 +34,7 @@ public class Main {
         try {
             // ----- 1. 데이터 읽기와 병합 -----
             System.out.println("데이터를 읽는 중...");
-            ReleaseYearTable years = new ReleaseYearTable();
-            years.load(YEAR_FILE);
-            UpdateSupportTable updates = new UpdateSupportTable();
-            updates.load(UPDATE_FILE);
-            CsvPhoneRepository repository = new CsvPhoneRepository(SPEC_FILE, years, updates);
+            PhoneData repository = new PhoneData(SPEC_FILE, YEAR_FILE, UPDATE_FILE);
 
             int total = repository.findAll().size();
             System.out.println("스마트폰 " + total + "대를 읽었습니다.");
@@ -60,12 +53,9 @@ public class Main {
             PhoneService service = new PhoneService(repository);
             int port = readPort();
             HttpServer server = HttpServer.create(new InetSocketAddress(port), 0);
-            server.createContext("/", new HomeHandler(service, history));
+            server.createContext("/", new HomeHandler(service, history, WEB_FOLDER)); // /style.css, /app.js 포함
             server.createContext("/api/", new OptionsHandler(service));
             server.createContext("/compare", new CompareHandler(service, history));
-            StaticHandler files = new StaticHandler(WEB_FOLDER);
-            server.createContext("/style.css", files);
-            server.createContext("/app.js", files);
             server.start();
             System.out.println("서버가 시작되었습니다: http://localhost:" + port);
 

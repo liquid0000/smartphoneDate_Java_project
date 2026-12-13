@@ -1,6 +1,6 @@
 package service;
 
-import data.PhoneRepository;
+import data.PhoneData;
 import model.Phone;
 
 import java.util.ArrayList;
@@ -22,11 +22,11 @@ public class PhoneService {
     /** 검색 결과 최대 개수 */
     public static final int SEARCH_LIMIT = 50;
 
-    private final PhoneRepository repository;
+    private final PhoneData repository;
     // 한글 검색어 -> 영어 모델명 단어
     private final Map<String, String> koreanWords = new LinkedHashMap<String, String>();
 
-    public PhoneService(PhoneRepository repository) {
+    public PhoneService(PhoneData repository) {
         this.repository = repository;
         koreanWords.put("갤럭시", "galaxy");
         koreanWords.put("아이폰", "iphone");

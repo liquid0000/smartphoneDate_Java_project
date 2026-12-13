@@ -14,9 +14,9 @@ import java.util.List;
 /**
  * 비교 기록을 CSV 파일(compare_history.csv)에 한 줄씩 추가 저장하는 클래스 (결과 파일 2).
  * MONGODB_URI 환경 변수가 없을 때(내 컴퓨터에서 실행할 때) 사용한다.
- * 순위 계산은 부모 클래스(AbstractHistoryRepository)가 한다.
+ * 순위 계산은 부모 클래스(HistoryRepository)가 한다.
  */
-public class CsvHistoryRepository extends AbstractHistoryRepository {
+public class CsvHistoryRepository extends HistoryRepository {
     private final String fileName;
 
     public CsvHistoryRepository(String fileName) throws IOException {

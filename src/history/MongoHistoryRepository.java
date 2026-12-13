@@ -22,7 +22,7 @@ import java.util.List;
  *   컬렉션     : compare_history
  *   도큐먼트   : { time: "2026-12-02 15:50:00", phone_a: "...", phone_b: "..." }  (CSV 한 줄과 같은 내용)
  */
-public class MongoHistoryRepository extends AbstractHistoryRepository {
+public class MongoHistoryRepository extends HistoryRepository {
     static final String DATABASE_NAME = "smartphone";
     static final String COLLECTION_NAME = "compare_history";
 

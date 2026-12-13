@@ -1,5 +1,9 @@
 package model;
 
+import java.time.LocalDate;
+import java.time.format.DateTimeParseException;
+import java.time.temporal.ChronoUnit;
+
 /**
  * 스마트폰 한 대의 정보 (데이터 1: smartphones_v4.csv 한 행).
  * 값이 비어 있거나 숫자로 바꿀 수 없는 항목은 null로 둔다 (화면에는 "정보 없음").
@@ -41,8 +45,10 @@ public class Phone {
     private final Boolean irBlaster;
 
     // 다른 데이터에서 합쳐 넣는 값 (나중에 채워지므로 final이 아님)
-    private Integer releaseYear;       // 데이터 3: 출시 연도
-    private UpdateInfo updateInfo;     // 데이터 2: 업데이트 지원 정보
+    private Integer releaseYear;       // 출시 연도 파일에서
+    private String updateEnd;          // 업데이트 파일에서: 예 "2032-02-07" (없으면 null)
+    private String updateBasis;        // "종료일" 또는 "최소 보장일"
+    private boolean updateMonthOnly;   // 원본이 "월 단위"까지만 확인된 날짜인지
 
     public Phone(int id, String brand, String model, Integer price, String os, String osVersion,
                  String processor, Integer cores, Double cpuSpeed, Double ram, Double storage,
@@ -99,8 +105,44 @@ public class Phone {
         }
     }
 
-    public boolean isIos() {
-        return "iOS".equalsIgnoreCase(os);
+    // ===== 보안 업데이트 정보 =====
+
+    public boolean hasUpdateDate() {
+        return updateEnd != null;
+    }
+
+    /** 화면 표시용 날짜. 월 단위 자료면 "2033-06"처럼 일을 빼고 보여준다. */
+    public String getUpdateDisplayDate() {
+        if (updateEnd == null) {
+            return null;
+        }
+        return updateMonthOnly ? updateEnd.substring(0, 7) : updateEnd;
+    }
+
+    public String getUpdateBasis() {
+        return updateBasis;
+    }
+
+    /** 오늘 기준 남은 지원 기간을 "약 5년 2개월" 같은 문장으로 만든다. */
+    public String getUpdateRemaining(LocalDate today) {
+        if (updateEnd == null) {
+            return null;
+        }
+        try {
+            LocalDate end = LocalDate.parse(updateEnd);          // "2032-02-07" -> 날짜
+            long months = ChronoUnit.MONTHS.between(today, end); // 두 날짜 사이 개월 수
+            if (months < 0) {
+                return "지원 종료";
+            }
+            long years = months / 12;
+            long rest = months % 12;
+            if (years == 0) {
+                return "약 " + rest + "개월";
+            }
+            return rest == 0 ? "약 " + years + "년" : "약 " + years + "년 " + rest + "개월";
+        } catch (DateTimeParseException e) {
+            return null; // 날짜 형식이 아니면 남은 기간은 표시하지 않는다
+        }
     }
 
     // ===== Getter =====
@@ -134,11 +176,14 @@ public class Phone {
     public Boolean getDualSim() { return dualSim; }
     public Boolean getIrBlaster() { return irBlaster; }
     public Integer getReleaseYear() { return releaseYear; }
-    public UpdateInfo getUpdateInfo() { return updateInfo; }
 
     // ===== Setter (병합할 때만 사용) =====
     public void setReleaseYear(Integer releaseYear) { this.releaseYear = releaseYear; }
-    public void setUpdateInfo(UpdateInfo updateInfo) { this.updateInfo = updateInfo; }
+    public void setUpdate(String end, String basis, boolean monthOnly) {
+        this.updateEnd = end;
+        this.updateBasis = basis;
+        this.updateMonthOnly = monthOnly;
+    }
 
     @Override
     public String toString() {

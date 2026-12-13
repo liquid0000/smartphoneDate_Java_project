@@ -24,9 +24,9 @@ public class OptionsHandler extends BaseHandler {
     }
 
     @Override
-    protected Response process(String path, Params params) {
-        String os = params.get("os");
-        String brand = params.get("brand");
+    protected Response process(String path, Map<String, String> params) {
+        String os = param(params, "os");
+        String brand = param(params, "brand");
         String html;
 
         switch (path) {
@@ -37,10 +37,10 @@ public class OptionsHandler extends BaseHandler {
                 html = yearOptions(os, brand);
                 break;
             case "/api/models":
-                html = modelOptions(service.getModels(os, brand, params.get("year")), "모델 선택");
+                html = modelOptions(service.getModels(os, brand, param(params, "year")), "모델 선택");
                 break;
             case "/api/search":
-                html = searchOptions(params.get("q"));
+                html = searchOptions(param(params, "q"));
                 break;
             default:
                 throw new IllegalArgumentException("없는 주소입니다: " + path);
@@ -49,20 +49,20 @@ public class OptionsHandler extends BaseHandler {
     }
 
     private String brandOptions(String os) {
-        StringBuilder sb = new StringBuilder(Html.option("", "제조사 선택"));
+        StringBuilder sb = new StringBuilder(option("", "제조사 선택"));
         for (Map.Entry<String, String> e : service.getBrands(os).entrySet()) {
-            sb.append(Html.option(e.getKey(), e.getValue()));
+            sb.append(option(e.getKey(), e.getValue()));
         }
         return sb.toString();
     }
 
     private String yearOptions(String os, String brand) {
-        StringBuilder sb = new StringBuilder(Html.option("", "출시 연도 선택"));
+        StringBuilder sb = new StringBuilder(option("", "출시 연도 선택"));
         for (String year : service.getYears(os, brand)) {
             if (year.equals(PhoneService.UNKNOWN_YEAR)) {
-                sb.append(Html.option(year, "출시년도 확인 불가")); // 항상 맨 마지막
+                sb.append(option(year, "출시년도 확인 불가")); // 항상 맨 마지막
             } else {
-                sb.append(Html.option(year, year + "년"));
+                sb.append(option(year, year + "년"));
             }
         }
         return sb.toString();
@@ -71,7 +71,7 @@ public class OptionsHandler extends BaseHandler {
     private String searchOptions(String query) {
         List<Phone> found = service.search(query);
         if (found.isEmpty()) {
-            return Html.option("", "검색 결과가 없어요");
+            return option("", "검색 결과가 없어요");
         }
         String first = "검색 결과 " + found.size() + "개"
                 + (found.size() == PhoneService.SEARCH_LIMIT ? " (최대 " + PhoneService.SEARCH_LIMIT + "개까지 표시)" : "")
@@ -80,9 +80,9 @@ public class OptionsHandler extends BaseHandler {
     }
 
     private String modelOptions(List<Phone> phones, String firstText) {
-        StringBuilder sb = new StringBuilder(Html.option("", firstText));
+        StringBuilder sb = new StringBuilder(option("", firstText));
         for (Phone p : phones) {
-            sb.append(Html.option(String.valueOf(p.getId()), p.getModel()));
+            sb.append(option(String.valueOf(p.getId()), p.getModel()));
         }
         return sb.toString();
     }

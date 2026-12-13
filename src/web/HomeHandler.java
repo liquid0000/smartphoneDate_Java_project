@@ -1,29 +1,45 @@
 package web;
 
 import history.HistoryRepository;
-import history.RankItem;
 import service.PhoneService;
 
+import java.io.BufferedReader;
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.nio.charset.StandardCharsets;
 import java.util.List;
+import java.util.Map;
 
 /**
  * 첫 화면 ("/"): 비교할 스마트폰 두 대를 고르는 화면과 인기 순위.
+ * 화면에 필요한 디자인 파일(/style.css)과 스크립트(/app.js)도 여기서 보내 준다.
  */
 public class HomeHandler extends BaseHandler {
     private final PhoneService service;
     private final HistoryRepository history;
+    private final String webFolder;
 
-    public HomeHandler(PhoneService service, HistoryRepository history) {
+    public HomeHandler(PhoneService service, HistoryRepository history, String webFolder) {
         this.service = service;
         this.history = history;
+        this.webFolder = webFolder;
     }
 
     @Override
-    protected Response process(String path, Params params) {
+    protected Response process(String path, Map<String, String> params) throws IOException {
+        // 디자인 파일과 스크립트 파일은 web 폴더에서 그대로 읽어 보낸다
+        if (path.equals("/style.css")) {
+            return new Response(200, "text/css; charset=UTF-8", readText(webFolder + path));
+        }
+        if (path.equals("/app.js")) {
+            return new Response(200, "application/javascript; charset=UTF-8", readText(webFolder + path));
+        }
         // "/" 외의 알 수 없는 주소는 안내 페이지로
         if (!path.equals("/")) {
             return new Response(404, "text/html; charset=UTF-8",
-                    Html.errorPage("없는 주소입니다: " + path));
+                    errorPage("없는 주소입니다: " + path));
         }
         StringBuilder body = new StringBuilder();
         body.append("<h1>스마트폰 스펙 비교</h1>");
@@ -38,7 +54,7 @@ public class HomeHandler extends BaseHandler {
         body.append("</form>");
 
         body.append(ranking());
-        return Response.html(Html.page("스마트폰 스펙 비교", body.toString()));
+        return Response.html(page("스마트폰 스펙 비교", body.toString()));
     }
 
     /** 스마트폰 한 대를 고르는 영역 (slot은 "a" 또는 "b") */
@@ -55,23 +71,23 @@ public class HomeHandler extends BaseHandler {
 
         // 1단계: 운영체제 (목록은 서버가 처음부터 채워 둔다)
         sb.append("<label>운영체제<select class=\"step-os\">");
-        sb.append(Html.option("", "운영체제 선택"));
+        sb.append(option("", "운영체제 선택"));
         for (String os : service.getOsList()) {
-            sb.append(Html.option(os, os));
+            sb.append(option(os, os));
         }
         sb.append("</select></label>");
 
         // 2~3단계: 제조사, 출시 연도 (앞 단계를 고르면 JS가 서버에 목록을 받아와 채운다)
         sb.append("<label class=\"brand-row\">제조사<select class=\"step-brand\" disabled>");
-        sb.append(Html.option("", "운영체제를 먼저 고르세요"));
+        sb.append(option("", "운영체제를 먼저 고르세요"));
         sb.append("</select></label>");
         sb.append("<label>출시 연도<select class=\"step-year\" disabled>");
-        sb.append(Html.option("", "앞 단계를 먼저 고르세요"));
+        sb.append(option("", "앞 단계를 먼저 고르세요"));
         sb.append("</select></label>");
 
         // 4단계: 모델 (검색 결과도 이 목록에 들어간다). 이 값이 비교 화면으로 전달된다.
         sb.append("<label>모델<select class=\"step-model\" name=\"").append(slot).append("\" required>");
-        sb.append(Html.option("", "앞 단계를 고르거나 검색하세요"));
+        sb.append(option("", "앞 단계를 고르거나 검색하세요"));
         sb.append("</select></label>");
 
         sb.append("</section>");
@@ -96,14 +112,29 @@ public class HomeHandler extends BaseHandler {
         return sb.toString();
     }
 
-    private String rankList(String title, List<RankItem> items) {
+    private String rankList(String title, List<HistoryRepository.RankItem> items) {
         StringBuilder sb = new StringBuilder();
         sb.append("<div><h3>").append(title).append("</h3><ol>");
-        for (RankItem item : items) {
-            sb.append("<li>").append(Html.escape(item.getName()))
+        for (HistoryRepository.RankItem item : items) {
+            sb.append("<li>").append(escape(item.getName()))
               .append(" <span class=\"count\">").append(item.getCount()).append("회</span></li>");
         }
         sb.append("</ol></div>");
+        return sb.toString();
+    }
+
+    /** 텍스트 파일 전체를 문자열로 읽는다 (교안 14장 파일 입출력) */
+    private String readText(String fileName) throws IOException {
+        StringBuilder sb = new StringBuilder();
+        try (BufferedReader br = new BufferedReader(
+                new InputStreamReader(new FileInputStream(fileName), StandardCharsets.UTF_8))) {
+            String line;
+            while ((line = br.readLine()) != null) {
+                sb.append(line).append('\n');
+            }
+        } catch (FileNotFoundException e) {
+            throw new IllegalArgumentException("파일이 없습니다: " + fileName);
+        }
         return sb.toString();
     }
 }

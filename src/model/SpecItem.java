@@ -111,15 +111,13 @@ public enum SpecItem {
     // ----- 업데이트 (데이터 2) -----
     UPDATE_END("업데이트", "보안 업데이트 지원") {
         public String text(Phone p) {
-            UpdateInfo u = p.getUpdateInfo();
-            if (u == null || !u.hasEndDate()) return null;
-            return u.getDisplayDate() + "까지 (" + u.getBasis() + ")";
+            if (!p.hasUpdateDate()) return null;
+            return p.getUpdateDisplayDate() + "까지 (" + p.getUpdateBasis() + ")";
         }
     },
     UPDATE_REMAIN("업데이트", "남은 지원 기간") {
         public String text(Phone p) {
-            UpdateInfo u = p.getUpdateInfo();
-            return u == null ? null : u.remainingText(LocalDate.now());
+            return p.getUpdateRemaining(LocalDate.now());
         }
     };
 
